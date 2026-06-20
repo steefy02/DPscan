@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>DPscan</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Courier New', monospace;
+    background: #0a0a0a;
+    color: #e0e0e0;
+    min-height: 100vh;
+    padding: 16px;
+  }
+
+  .app { display: flex; gap: 0; background: #0a0a0a; border: 1px solid #1e1e1e; border-radius: 6px; overflow: hidden; height: calc(100vh - 32px); min-height: 520px; }
+
+  /* ── SIDEBAR ── */
+  .sidebar { width: 210px; flex-shrink: 0; background: #0d0d0d; border-right: 1px solid #1e1e1e; padding: 14px 12px; display: flex; flex-direction: column; gap: 0; overflow-y: auto; }
+
+  .dropzone {
+    border: 2px dashed #2a2a2a;
+    border-radius: 5px;
+    padding: 18px 8px;
+    text-align: center;
+    margin-bottom: 7px;
+    cursor: pointer;
+    transition: border-color 0.2s, background 0.2s;
+    position: relative;
+  }
+  .dropzone:hover, .dropzone.drag-over { border-color: #00ff88; background: #0a1a10; }
+  .dropzone input[type="file"] { position: absolute; inset: 0; opacity: 0; cursor: pointer; width: 100%; height: 100%; }
+  .dropzone .dz-text { font-size: 12px; color: #666; line-height: 1.6; pointer-events: none; }
+  .dropzone .dz-text span { color: #00ff88; }
+  .dropzone .dz-count { font-size: 12px; color: #00ff88; margin-top: 4px; pointer-events: none; }
+
+  .sb-btn {
+    font-size: 12px; font-weight: 600; text-align: center; padding: 8px;
+    border-radius: 4px; cursor: pointer; letter-spacing: 0.5px; margin-bottom: 7px;
+    background: transparent; color: #00ff88; border: 1px solid #00ff88;
+    font-family: 'Courier New', monospace; width: 100%;
+  }
+  .sb-btn:hover { background: #0a1a10; }
+  .sb-btn.danger { color: #666; border-color: #333; }
+  .sb-btn.danger:hover { background: #1a0a0a; color: #ff4444; border-color: #ff4444; }
+
+  .sb-sep { border: none; border-top: 1px solid #1e1e1e; margin: 10px 0; }
+  .sb-label { font-size: 14px; color: #aaa; margin-bottom: 3px; letter-spacing: 0.5px; }
+  .sb-input {
+    background: #111; border: 1px solid #2a2a2a; color: #aaa; font-size: 12px;
+    padding: 6px 8px; border-radius: 3px; width: 100%; font-family: 'Courier New', monospace;
+    margin-bottom: 8px;
+  }
+  .sb-input-sm { width: 90px; }
+  .sb-stat { font-size: 14px; color: #aaa; margin-bottom: 5px; display: flex; justify-content: space-between; }
+  .sb-stat .val { color: #00ff88; font-weight: 600; }
+  .sb-stat .val.err { color: #ff4444; }
+  .sb-export { margin-top: auto; padding-top: 10px; border-top: 1px solid #1e1e1e; }
+
+  .prompt-loaded { font-size: 11px; color: #00ff88; margin-bottom: 8px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .prompt-default { font-size: 11px; color: #666; margin-bottom: 8px; }
+
+  /* ── MAIN ── */
+  .main { flex: 1; padding: 14px; display: flex; flex-direction: column; gap: 10px; min-width: 0; overflow: hidden; }
+
+  .main-header { display: flex; justify-content: space-between; align-items: center; flex-shrink: 0; }
+  .main-title { font-size: 17px; color: #00ff88; letter-spacing: 2px; font-weight: 600; }
+
+  .run-btn {
+    font-size: 14px; font-weight: 700; padding: 9px 26px;
+    background: #00ff88; color: #000; border: none; border-radius: 4px;
+    cursor: pointer; letter-spacing: 1px; font-family: 'Courier New', monospace;
+  }
+  .run-btn:disabled { background: #333; color: #666; cursor: not-allowed; }
+  .run-btn.paused { background: transparent; color: #00ff88; border: 1px solid #00ff88; }
+  .reset-btn {
+    font-size: 14px; font-weight: 700; padding: 9px 18px;
+    background: transparent; color: #555; border: 1px solid #333;
+    border-radius: 4px; cursor: pointer; font-family: 'Courier New', monospace;
+    margin-right: 6px;
+  }
+  .reset-btn:hover { color: #ff4444; border-color: #ff4444; }
+
+  .progress-bar { height: 3px; background: #1a1a1a; border-radius: 2px; overflow: hidden; flex-shrink: 0; }
+  .progress-fill { height: 100%; background: #00ff88; transition: width 0.3s ease; }
+
+  .mid-row { display: flex; gap: 10px; flex-shrink: 0; min-height: 210px; }
+  .img-preview {
+    flex: 0 0 260px; height: 220px; background: #111; border: 1px solid #222; border-radius: 5px;
+    display: flex; align-items: center; justify-content: center; overflow: hidden; align-self: stretch;
+  }
+  .img-preview img { width: 100%; height: 100%; object-fit: contain; display: none; }
+  .img-preview .placeholder { font-size: 12px; color: #666; }
+
+  .current-info {
+    width: 100%; background: #111; border: 1px solid #222; border-radius: 5px;
+    padding: 10px 12px; display: flex; flex-direction: column; gap: 5px; overflow: hidden;
+  }
+  .ci-name { font-size: 14px; color: #00ff88; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .ci-dp { font-size: 14px; color: #aaa; }
+  .ci-reasoning { font-size: 14px; color: #aaa; line-height: 1.6; overflow-y: auto; flex: 1; }
+
+  .bottom-row { display: flex; gap: 10px; flex: 1; min-height: 0; }
+  .log {
+    flex: 1; background: #111; border: 1px solid #222; border-radius: 5px;
+    padding: 8px 10px; overflow-y: auto; font-size: 12px; line-height: 1.8;
+  }
+  .log-entry { color: #666; }
+  .log-entry.ok { color: #00ff88; }
+  .log-entry.err { color: #ff4444; }
+  .log-entry.info { color: #4488ff; }
+  .log-entry.warn { color: #ffaa00; }
+
+  .preview-col { flex: 1; display: flex; flex-direction: column; gap: 6px; min-width: 0; min-height: 0; }
+  .preview-col textarea {
+    flex: 1; background: #111; color: #aaa; border: 1px solid #222; border-radius: 5px;
+    padding: 8px 10px; font-family: 'Courier New', monospace; font-size: 12px;
+    resize: none; min-height: 0;
+  }
+  .preview-col .dl-btn {
+    align-self: flex-end; font-size: 12px; font-weight: 600; padding: 7px 16px;
+    background: transparent; color: #00ff88; border: 1px solid #00ff88;
+    border-radius: 4px; cursor: pointer; font-family: 'Courier New', monospace;
+  }
+  .preview-col .dl-btn:disabled { color: #333; border-color: #333; cursor: not-allowed; }
+</style>
+</head>
+<body>
+
+<div class="app">
+  <!-- SIDEBAR -->
+  <div class="sidebar">
+    <div class="dropzone" id="dropzone">
+      <input type="file" id="fileInput" multiple accept="image/*">
+      <div class="dz-text">drop images here<br>or <span>click to select</span></div>
+      <div class="dz-count" id="dzCount"></div>
+    </div>
+
+    <input type="file" id="folderInput" webkitdirectory multiple accept="image/*" style="display:none" onchange="onFilesAdded(this.files)">
+    <button class="sb-btn" onclick="document.getElementById('folderInput').click()">📂 select folder</button>
+
+    <hr class="sb-sep">
+
+    <div class="sb-label">Prompt</div>
+    <input type="file" id="promptInput" accept=".txt" style="display:none" onchange="onPromptUploaded(this)">
+    <button class="sb-btn" onclick="document.getElementById('promptInput').click()">📄 upload prompt</button>
+    <div class="prompt-default" id="promptStatus">using default prompt</div>
+
+    <hr class="sb-sep">
+
+    <div class="sb-label">Model</div>
+    <select class="sb-input" id="modelSelect">
+      <option value="gemini-2.5-flash">gemini 2.5 flash</option>
+      <option value="gemini-2.5-pro">gemini 2.5 pro</option>
+      <option value="gemini-3.1-flash-lite">gemini 3.1 flash lite</option>
+      <option value="gemini-3.5-flash">gemini 3.5 flash</option>
+      <option disabled>──────────</option>
+      <option value="claude-haiku-4-5-20251001">haiku 4.5</option>
+      <option value="claude-sonnet-4-5">sonnet 4.5</option>
+    </select>
+
+    <div class="sb-label">Concurrency</div>
+    <input class="sb-input sb-input-sm" type="number" id="concInput" value="1" min="1" max="10">
+
+    <div class="sb-label">Delay (ms)</div>
+    <input class="sb-input sb-input-sm" type="number" id="delayInput" value="1000" min="500" max="30000" step="500">
+
+    <hr class="sb-sep">
+
+    <div class="sb-stat"><span>Queued</span><span class="val" id="statTotal">0</span></div>
+    <div class="sb-stat"><span>Done</span><span class="val" id="statDone">0</span></div>
+    <div class="sb-stat"><span>Errors</span><span class="val err" id="statErrors">0</span></div>
+    <div class="sb-stat"><span>Remaining</span><span class="val" id="statRemaining">0</span></div>
+    <div class="sb-stat"><span>Rate</span><span class="val" id="statRate">—</span></div>
+
+    <div class="sb-export">
+      <div class="sb-label">Export format</div>
+      <select class="sb-input" id="formatSelect">
+        <option value="json">JSON</option>
+        <option value="txt">TXT</option>
+        <option value="csv">CSV</option>
+      </select>
+      <button class="sb-btn" onclick="downloadResults()" id="exportBtn" disabled>export output</button>
+    </div>
+  </div>
+
+  <!-- MAIN -->
+  <div class="main">
+    <div class="main-header">
+      <span class="main-title">DPscan</span>
+      <div>
+        <button class="reset-btn" id="resetBtn" onclick="clearFiles()" style="display:none">✕ reset</button>
+        <button class="run-btn" id="runBtn" onclick="handleRun()" disabled>▶ RUN</button>
+      </div>
+    </div>
+
+    <div class="progress-bar">
+      <div class="progress-fill" id="progressFill" style="width:0%"></div>
+    </div>
+
+    <div class="mid-row" id="midRow">
+      <div class="img-preview" id="imgPreview">
+        <img id="currentImg" src="" alt="">
+        <span class="placeholder" id="imgPlaceholder">image preview</span>
+      </div>
+      <div class="current-info">
+        <div class="ci-name" id="currentName">—</div>
+        <div class="ci-dp" id="currentDp">—</div>
+        <div class="ci-reasoning" id="currentReasoning">—</div>
+      </div>
+    </div>
+
+    <div class="bottom-row">
+      <div class="log" id="log"></div>
+      <div class="preview-col">
+        <textarea id="previewArea" placeholder="Results will appear here..." readonly></textarea>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="scanner.js"></script>
+</body>
+</html>
