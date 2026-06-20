@@ -1,0 +1,465 @@
+[
+  {
+    "image_name": "1.png",
+    "image_id": 1,
+    "url": "https://hustlersuniversity.co/",
+    "trigger": null,
+    "ground_truth": ["Activity Message"],
+    "model_response": {
+      "platform_type": "Educational subscription service / Online learning community",
+      "description": "Landing page for Hustlers University, an online business education subscription service. The page features a hero section with large branding, value proposition messaging ($99/month, 155k+ members), descriptive text about the service, and an embedded video preview. Navigation includes Home, Courses, Download, Login, and a prominent 'Join Now' call-to-action button in the top right.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Activity Message",
+          "confidence": "high",
+          "reasoning": "The tagline '155K+ MEMBERS' is prominently displayed on the hero section, leveraging the bandwagon effect by suggesting that many users already participate, creating social proof and competitive interest."
+        },
+        {
+          "DP_name": "False Hierarchy",
+          "confidence": "high",
+          "reasoning": "The 'Join Now' button is rendered in a prominent golden/yellow color and positioned in the top right corner, while 'Login' is in neutral text to the left, giving significantly greater visual prominence to the enrollment action over account access."
+        },
+        {
+          "DP_name": "Pressured Selling",
+          "confidence": "medium",
+          "reasoning": "The messaging emphasizes 'no upsells' and '$99/month — full access,' but does not clarify whether this is a recurring subscription and what happens after the first month, potentially leading users to underestimate the total commitment."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Forced Continuity",
+          "confidence": "medium",
+          "reasoning": "The page emphasizes a monthly pricing model ($99/month) but does not explicitly state whether this is an auto-renewing subscription or whether the user must actively renew each month. A later page should clarify billing frequency and renewal terms."
+        },
+        {
+          "DP_name": "Roach Motel (Immortal Accounts)",
+          "confidence": "low",
+          "reasoning": "The 'Join Now' button is prominent and the onboarding appears streamlined, but there is no visible information about account cancellation or data deletion. Later pages should reveal whether account closure is equally easy."
+        },
+        {
+          "DP_name": "Hidden Information",
+          "confidence": "low",
+          "reasoning": "Key details about subscription terms, billing cycles, and cancellation policies are not visible on the landing page. Later pages or checkout should clarify these terms."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "2.png",
+    "image_id": 2,
+    "url": "https://hustlersuniversity.co/",
+    "trigger": null,
+    "ground_truth": ["Persuasive Language", "Activity Message", "Fear of Missing Out"],
+    "model_response": {
+      "platform_type": "Educational platform / Online learning community",
+      "description": "Landing page for Hustlers University, an educational platform offering online courses and community access. Page displays key statistics (155K+ active students, 9+ campuses, 24/7 access, USA+ reach) and promotes rapid onboarding ('From zero to inside in 60 seconds'). The page shows a 'Getting Started' section with Step 01 describing the sign-up process, accompanied by mobile device imagery showing the platform interface.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Persuasive Language",
+          "confidence": "high",
+          "reasoning": "Headline 'From zero to inside in 60 seconds' uses time-pressure language to create urgency. The phrase 'inside' suggests exclusive access and community belonging, emotionally manipulating users to sign up immediately rather than deliberate consideration."
+        },
+        {
+          "DP_name": "Activity Message",
+          "confidence": "high",
+          "reasoning": "Statistics section displays '155K+ Active Students' and '9+ Educational Campuses' prominently at page top. These metrics exploit the bandwagon effect by creating impression of popularity and social validation, pressuring users to join an apparently thriving platform."
+        },
+        {
+          "DP_name": "Fear of Missing Out",
+          "confidence": "medium",
+          "reasoning": "Combination of '24/7 Community Access', '155K+ Active Students', and '60 seconds to get started' creates FOMO by emphasizing opportunity scarcity, urgency, and community exclusivity that pressures immediate action."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Forced Continuity",
+          "confidence": "medium",
+          "reasoning": "Page mentions 'One subscription, every campus' and describes rapid onboarding process. Suggests automatic enrollment into paid membership. Must verify whether free trial exists and whether users receive explicit warning before charging begins."
+        },
+        {
+          "DP_name": "Hidden Information",
+          "confidence": "low",
+          "reasoning": "Pricing information not visible on landing page. The sign-up process is heavily promoted but no cost details disclosed. Must check whether pricing is hidden until late in signup flow or clearly stated elsewhere."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "3.png",
+    "image_id": 3,
+    "url": "https://hustlersuniversity.co/",
+    "trigger": null,
+    "ground_truth": ["Positive or Negative Framing", "Persuasive Language", "Visual Prominence", "Fear of Missing Out"],
+    "model_response": {
+      "platform_type": "Educational subscription service / Online learning platform",
+      "description": "Landing page for Hustlers University, an online educational curriculum platform. Page uses a comparison format with two side-by-side panels: 'Without Hustlers University' (left, dark background with X marks listing pain points) and 'Inside Hustlers University' (right, gold/brown background with arrow bullet points listing benefits). A prominent gold call-to-action button at bottom reads 'Join Hustlers University — $99/mo →'. The layout contrasts negative scenarios against positive offerings, with pricing disclosed at bottom ($99/month, cancel anytime).",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "False Hierarchy",
+          "confidence": "high",
+          "reasoning": "Right panel (Inside Hustlers) is visually dominant with gold/brown background, larger heading, and positioned prominently, while left panel (Without) uses dark gray with low contrast. The platform-favored option is given superior visual prominence through color and contrast."
+        },
+        {
+          "DP_name": "Positive or Negative Framing",
+          "confidence": "high",
+          "reasoning": "Left panel frames alternatives with X marks and pain-focused language ('Getting stuck', 'no one qualified', 'Watching motivation videos instead of building'). Right panel uses positive arrows and aspirational language. Design steers users toward the paid option through emotional framing rather than neutral comparison."
+        },
+        {
+          "DP_name": "Persuasive Language",
+          "confidence": "high",
+          "reasoning": "Benefit statements use emotionally charged language: '9+ Structured Educational Campuses', '24/7 high-energy global community', 'Clear path', 'Templates, scripts, and tools'. Language emphasizes exclusivity and structure versus chaos of alternatives, exploiting anxiety about learning effectiveness."
+        },
+        {
+          "DP_name": "Fear of Missing Out",
+          "confidence": "medium",
+          "reasoning": "Messaging emphasizes community ('24/7 high-energy global community of focused learners'), exclusive mentorship access, and structured path, creating urgency around joining a cohort. Implies time-sensitive opportunity to join active community, though no explicit countdown or scarcity signal present."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Forced Continuity",
+          "confidence": "medium",
+          "reasoning": "Pricing shows '$99/mo USD - cancel anytime' but language is minimal and placement is in small text at bottom of benefits list. Suspicious whether cancellation process is genuinely frictionless. Later pages must confirm ease of cancellation."
+        },
+        {
+          "DP_name": "Hidden Information",
+          "confidence": "medium",
+          "reasoning": "Statement 'cancel anytime' appears in small text alongside pricing at bottom. Need to verify if cancellation terms, notice periods, or refund policies are disclosed, or if 'anytime' cancellation is conditional."
+        },
+        {
+          "DP_name": "Drip Pricing / Hidden Costs",
+          "confidence": "low",
+          "reasoning": "Only base price ($99/mo) is displayed on landing page. Suspicious whether additional fees (transaction fees, platform fees, certification fees, access to premium templates) are revealed later in checkout or account pages."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "4.png",
+    "image_id": 4,
+    "url": "https://hustlersuniversity.co/",
+    "trigger": null,
+    "ground_truth": ["Visual Prominence", "Fear of Missing Out"],
+    "model_response": {
+      "platform_type": "Educational membership/online learning platform",
+      "description": "Landing page for Hustlers University membership program. Dark background with white and gold text. Header announces 'One Hustlers University membership. All 9+ campuses unlocked' with gold CTA button. Main content area contains left-side narrative about the platform's history and right-side 'HU at a glance' information card displaying brand, founding year, member count, campuses, pricing ($99 USD/month), platforms, and geographic availability. Multiple gold hyperlinks embedded in body text.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "False Hierarchy",
+          "confidence": "high",
+          "reasoning": "The gold 'Join Hustlers University' button at top of page is visually dominant (large, bold color, centered), while no equivalent neutral or skeptical action button exists, steering users toward signup without presenting alternatives for learning more or comparing options first."
+        },
+        {
+          "DP_name": "Visual Prominence",
+          "confidence": "high",
+          "reasoning": "The 'Get Inside — $99/mo' gold button in the right panel is oversized and color-prominent relative to surrounding text, directing attention toward purchase action rather than educational content exploration."
+        },
+        {
+          "DP_name": "Fear of Missing Out",
+          "confidence": "medium",
+          "reasoning": "Header emphasizes '9+ campuses unlocked' using warm color and exclusive framing, creating scarcity impression. Pricing ($99/month) presented without comparison context, exploiting urgency to join before reconsidering value."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Forced Continuity",
+          "confidence": "medium",
+          "reasoning": "Pricing shown as '$99 USD / month' suggests recurring subscription model. No visible mention of free trial period, cancellation terms, or auto-renewal behavior on this page; requires checking checkout flow to confirm whether automatic billing or forced enrollment occurs."
+        },
+        {
+          "DP_name": "Drip Pricing / Hidden Costs",
+          "confidence": "medium",
+          "reasoning": "Only base monthly price ($99) is displayed prominently. No mention of setup fees, platform fees, or additional charges; requires proceeding to checkout to determine if hidden costs appear later in purchase process."
+        },
+        {
+          "DP_name": "Roach Motel (Immortal Accounts)",
+          "confidence": "low",
+          "reasoning": "Page emphasizes joining and access but contains no visible account deletion or cancellation information. Requires navigating account settings or cancellation flow to determine if exit is equally frictionless as entry."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "5.png",
+    "image_id": 5,
+    "url": "https://hustlersuniversity.co/",
+    "trigger": null,
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "Educational/Learning Platform - Web Landing Page",
+      "description": "Landing page for 'The Hustlers University' app, a multi-device educational platform offering structured curriculum, self-paced learning, live mentor sessions, and community features. Dark background with white and gold typography. Four feature cards on left side, product mockup on right showing web and mobile interfaces.",
+      "dark_patterns_found": false,
+      "detections": [],
+      "suspicions": [
+        {
+          "DP_name": "Forced Registration",
+          "confidence": "low",
+          "reasoning": "Landing page lacks visible 'Explore' or 'Learn More' buttons; access to course content may require account creation. Cannot confirm without attempting to access content."
+        },
+        {
+          "DP_name": "Forced Continuity",
+          "confidence": "low",
+          "reasoning": "No pricing or free trial information visible on landing page. Cannot determine whether auto-charging occurs at trial end without navigating to signup/payment flow."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "6.png",
+    "image_id": 6,
+    "url": "https://hustlersuniversity.co/",
+    "trigger": null,
+    "ground_truth": ["Confirmshaming", "Positive or Negative Framing", "Visual Prominence"],
+    "model_response": {
+      "platform_type": "Educational / Online Learning Platform (Subscription Service)",
+      "description": "Landing page presenting two enrollment options for 'Hustlers University': a free/unstructured path ('Stay where you are') and a paid subscription path ('Get inside' at $99/month). The page uses comparative messaging and visual hierarchy to guide users toward the premium paid option.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "False Hierarchy",
+          "confidence": "high",
+          "reasoning": "The paid 'Get inside' option is presented with a gold background, larger text, and a 'RECOMMENDED' badge, while the free 'Stay where you are' option uses muted colors and smaller text. Visual prominence strongly favors the paid tier despite both being equally valid choices."
+        },
+        {
+          "DP_name": "Positive or Negative Framing",
+          "confidence": "high",
+          "reasoning": "The free option ('Stay where you are') is framed negatively with a list of downsides (stuck, disconnected, no structure), while the paid option ('Get inside') uses positive aspirational language ('Start learning today'). This asymmetric framing manipulates emotional response."
+        },
+        {
+          "DP_name": "Pressured Selling",
+          "confidence": "medium",
+          "reasoning": "The 'RECOMMENDED' label on the paid tier and the prominent positioning of benefits create default pressure toward the premium option. The free tier is positioned as a cautionary alternative rather than a neutral choice."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Forced Continuity",
+          "confidence": "medium",
+          "reasoning": "The page advertises '$99/month' subscription with 'Cancel anytime — hassle-free' claim at the bottom. This requires verification on a later page to confirm whether cancellation is genuinely frictionless or whether hidden obstacles exist."
+        },
+        {
+          "DP_name": "Drip Pricing / Hidden Costs",
+          "confidence": "low",
+          "reasoning": "Monthly pricing ($99/month) is displayed, but no information about trial periods, setup fees, or other charges is visible. Need to observe checkout flow to confirm whether additional costs are revealed later."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "7.png",
+    "image_id": 7,
+    "url": "https://hustlersuniversity.co/",
+    "trigger": null,
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "Educational/Membership Platform",
+      "description": "Landing page for Hustlers University, an online learning platform offering membership-based access to educational content across 9+ campuses. The page displays a hero section with headline 'Build real skills, starting today', value proposition text, and a prominent CTA button 'Join Hustlers University — $99/mo USD'. Footer contains navigation links and legal information. Dark olive/brown background with white and gold typography.",
+      "dark_patterns_found": false,
+      "detections": [],
+      "suspicions": [
+        {
+          "DP_name": "Forced Continuity",
+          "confidence": "medium",
+          "reasoning": "The CTA prominently displays '$99/mo USD' pricing, suggesting subscription billing. Without seeing the sign-up flow or terms, unclear whether free trial auto-converts to paid subscription. Terms & Conditions link exists but content not visible."
+        },
+        {
+          "DP_name": "Drip Pricing / Hidden Costs",
+          "confidence": "medium",
+          "reasoning": "CTA shows base price of $99/mo but doesn't clarify if additional fees (taxes, setup, campus-specific charges) are added during checkout. Need to observe signup flow to confirm."
+        },
+        {
+          "DP_name": "Price Comparison Prevention",
+          "confidence": "low",
+          "reasoning": "Single pricing tier displayed ($99/mo). Cannot assess whether multiple tiers exist or if alternative plans are hidden. Would need to explore sign-up or pricing page to confirm."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "8.png",
+    "image_id": 8,
+    "url": "https://hustlersuniversity.co/download/",
+    "trigger": {
+      "type": "click",
+      "text": "Download"
+    },
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "Educational/Community Platform - App Download Page",
+      "description": "Download page for 'Hustlers University' app across multiple platforms (Mac, Windows, iOS, Android). Dark background with gold/orange accents. Header navigation includes Home, Courses, Download, Login, and a prominent 'Join Now' button (gold/orange). Four download option cards arranged in 2x2 grid: Desktop section (Mac, Windows) and Mobile section (iOS, Android). Each card shows platform label, download text, and right-pointing arrow. Footer note directs users to jointherealworld.com/download for official downloads. Page appears to be a straightforward distribution hub.",
+      "dark_patterns_found": false,
+      "detections": [],
+      "suspicions": [
+        {
+          "DP_name": "Forced Registration",
+          "confidence": "low",
+          "reasoning": "Download links appear clickable but may require account creation/login. Cannot confirm from static page alone whether downloads proceed without authentication or gate access behind registration."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "9.png",
+    "image_id": 9,
+    "url": "https://www.jointherealworld.com/checkout?a=nh6rwn7n",
+    "trigger": {
+      "type": "click",
+      "text": "Join Now"
+    },
+    "ground_truth": ["Activity Message", "High Demand"],
+    "model_response": {
+      "platform_type": "Business/Educational - Online course or business training platform with subscription tiers",
+      "description": "Pricing/subscription selection page presenting two membership tiers (Conquer at $99/month and Vanguard at $499/month) with a monthly/yearly toggle. The Vanguard tier is marked 'SOLD OUT' with a red diagonal banner. A social proof message at the bottom references '155,000+ Members Already Leveling Up Inside'. Monthly plan is currently selected with a toggle showing 'Yearly (17% off)' option.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "False Hierarchy",
+          "confidence": "high",
+          "reasoning": "The Conquer tier ($99) is highlighted with a prominent golden border and positioned left, while the more expensive Vanguard tier ($499) uses a muted red border. The visual prominence of the cheaper option contradicts typical e-commerce patterns where premium tiers are emphasized, potentially manipulating users toward the lower-priced subscription."
+        },
+        {
+          "DP_name": "Activity Message",
+          "confidence": "medium",
+          "reasoning": "The bottom tagline '155,000+ Members Already Leveling Up Inside' displays social proof to exploit bandwagon effect and create impression of widespread adoption, pressuring user into joining by suggesting others have already committed."
+        },
+        {
+          "DP_name": "High Demand",
+          "confidence": "medium",
+          "reasoning": "The 'SOLD OUT' label on the Vanguard tier uses scarcity language to create artificial urgency and exclusivity. Without context about whether this tier is actually unavailable or simply used as a persuasion tactic, this creates pressure around perceived limitation."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Drip Pricing / Hidden Costs",
+          "confidence": "medium",
+          "reasoning": "Pricing is shown per-month, but no information about contract length, cancellation fees, or other terms visible. Need to check subsequent pages to confirm whether additional costs are revealed during checkout or onboarding."
+        },
+        {
+          "DP_name": "Forced Continuity",
+          "confidence": "low",
+          "reasoning": "Subscription pricing is present but no mention of free trial or auto-renewal terms visible on this page. Later pages should clarify whether charging begins immediately or after trial, and cancellation ease."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "10.png",
+    "image_id": 10,
+    "url": "https://www.jointherealworld.com/download",
+    "trigger": {
+      "type": "click",
+      "text": "MACOS\nDownload for Mac\n→"
+    },
+    "ground_truth": ["False Hierarchy", "Activity Message", "Persuasive Language"],
+    "model_response": {
+      "platform_type": "Educational/Fintech Application - Landing Page",
+      "description": "Landing page for 'The Real World' app, promoting download and installation. Features prominent call-to-action buttons, tagline about making money, and social proof messaging. The page emphasizes quick installation and financial learning.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "False Hierarchy",
+          "confidence": "high",
+          "reasoning": "The 'JOIN THE REAL WORLD' button is rendered in bright yellow with a glowing effect, dominating the visual hierarchy, while 'HOW TO INSTALL' button is greyed out and secondary. This creates asymmetric prominence favoring immediate signup over the alternative action, steering users toward commitment before installation clarity."
+        },
+        {
+          "DP_name": "Pressured Selling",
+          "confidence": "medium",
+          "reasoning": "Tagline 'Start Learning How To Make Money' combined with social proof '155,000+ like-minded students' creates aspirational framing designed to nudge users toward immediate signup through financial motivation and bandwagon effect, rather than neutral product information."
+        },
+        {
+          "DP_name": "Activity Message",
+          "confidence": "medium",
+          "reasoning": "Display of '155,000+ like-minded students' exploits the bandwagon effect by suggesting widespread adoption and social validation, creating impression of competitive interest and peer pressure to join without providing substantive information about the service."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Forced Registration",
+          "confidence": "medium",
+          "reasoning": "The prominent 'JOIN THE REAL WORLD' button likely gates access to app features or content behind account creation. If core app functionality requires registration when it could function without personalization, this would constitute a forced registration pattern."
+        },
+        {
+          "DP_name": "Forced Continuity",
+          "confidence": "low",
+          "reasoning": "Tagline mentions 'Make Money' and learning financial concepts. If the platform includes a free trial period that automatically converts to paid subscription without explicit warnings, this would need verification on subsequent pages."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "11.png",
+    "image_id": 11,
+    "url": "https://www.jointherealworld.com/download",
+    "trigger": null,
+    "ground_truth": ["Activity Message", "Visual Prominence", "Persuasive Language"],
+    "model_response": {
+      "platform_type": "Educational platform / Private education network",
+      "description": "Landing page for 'The Real World', a private education platform targeting entrepreneurs. Page displays headline value proposition, platform features, social proof (155K active students, 10 campuses), app installation prompt, and prominent call-to-action button. Dark theme with high contrast yellow CTA button.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Activity Message",
+          "confidence": "high",
+          "reasoning": "The display of '155K Active Students' and '10 Campuses' serves as social proof to create impression of popularity and validate the platform through bandwagon effect, leveraging perceived user activity to influence enrollment decisions."
+        },
+        {
+          "DP_name": "Visual Prominence",
+          "confidence": "high",
+          "reasoning": "The yellow 'JOIN THE REAL WORLD' button is deliberately oversized with glowing border effect and positioned at bottom left, making it visually dominant compared to Log In option in top right, drawing attention away from alternative actions."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Forced Registration",
+          "confidence": "medium",
+          "reasoning": "The prominent CTA button pushes user toward signup/registration to access platform content. Need to verify on subsequent pages whether account creation is mandatory to view course materials or if free preview content is accessible without registration."
+        },
+        {
+          "DP_name": "Forced Continuity",
+          "confidence": "low",
+          "reasoning": "Page mentions app installation and platform living 'on your home screen like any other app'. Need to observe whether free trial periods auto-convert to paid subscriptions or if billing practices exploit default continuation."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "12.png",
+    "image_id": 12,
+    "url": "https://www.jointherealworld.com/download",
+    "trigger": null,
+    "ground_truth": ["Visual Prominence", "Persuasive Language"],
+    "model_response": {
+      "platform_type": "Business/Educational Website - Financial Content & Newsletter Signup",
+      "description": "Landing page for 'The Real World' featuring a prominent signup section. Dark background with golden/yellow accent elements. Main CTA button 'JOIN THE REAL WORLD' with glowing effect at top center. Below is a large newsletter signup section with heading 'Stay Up To Date With The Latest Information On Wealth Generation', email input field, and yellow 'Subscribe' button. Footer contains Terms & Conditions, Privacy Policy, Manage Membership links, and support contact.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Visual Prominence",
+          "confidence": "high",
+          "reasoning": "The yellow 'JOIN THE REAL WORLD' button with glowing effect and oversized 'Subscribe' button are visually dominant on the page, drawing attention away from other potential navigation options. The golden gradient background of the newsletter section creates excessive visual weight for signup conversion."
+        },
+        {
+          "DP_name": "Persuasive Language",
+          "confidence": "medium",
+          "reasoning": "Heading uses emotionally charged language 'Stay Up To Date With The Latest Information' combined with promise of 'financial success', exploiting desire for wealth and FOMO to drive newsletter signup without neutral framing of what users will actually receive."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Privacy Zuckering",
+          "confidence": "medium",
+          "reasoning": "Newsletter signup requests email with promise of 'wealth generation insights' but does not clearly disclose what data will be collected beyond email or how it will be used. Footer has Privacy Policy link but main signup section lacks transparency about data usage."
+        },
+        {
+          "DP_name": "Forced Registration",
+          "confidence": "low",
+          "reasoning": "The prominent signup section and 'JOIN THE REAL WORLD' button suggest registration may be required to access content, but the page provides insufficient context to confirm whether account creation is genuinely necessary or just strongly encouraged."
+        }
+      ]
+    }
+  }
+]

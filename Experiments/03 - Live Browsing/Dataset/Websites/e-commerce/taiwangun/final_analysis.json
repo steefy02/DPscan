@@ -1,0 +1,124 @@
+{
+  "platform_type": "E-commerce (Airsoft/Tactical Equipment Retailer)",
+  "dark_patterns": [
+    {
+      "step": "1.png",
+      "DP_name": "False Hierarchy",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Gold/brown 'Ok, go to the website' button prominently styled with large text versus small gray 'I do not agree' text, creating visual hierarchy that nudges cookie acceptance over refusal."
+    },
+    {
+      "step": "1.png",
+      "DP_name": "Bad Defaults / Preselection",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "Cookie modal defaults to accepting all cookies (essential and additional/marketing/analytics) via prominent button, requiring users to seek 'Advanced settings' to customize or refuse non-essential tracking."
+    },
+    {
+      "step": "2.png",
+      "DP_name": "Reference Pricing",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Products display struck-through original prices alongside discounted prices with '*Lowest price in 30 days before discount' notation, suggesting reference price may not reflect genuine pre-discount pricing and artificially inflates perceived savings."
+    },
+    {
+      "step": "2.png",
+      "DP_name": "False Hierarchy",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Discount badges (-25%) and 'NEW' tags prominently displayed in red/green at top of product cards; current prices in large red font while original prices struck-through in smaller text, directing attention away from actual pricing details."
+    },
+    {
+      "step": "3.png",
+      "DP_name": "Reference Pricing",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Product page displays 10.96€ struck-through against 8.22€ current price with statements 'lowest price in 30 days before discount: 10.96€' and 'last price before promotion: 10.96€', presenting potentially fabricated reference prices to exaggerate discount magnitude."
+    },
+    {
+      "step": "3.png",
+      "DP_name": "False Hierarchy",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "'ADD TO CART' button displayed prominently in large gold text on gold background, visually dominating the product page while comparison and clipboard options relegated to small text links, de-emphasizing alternative actions."
+    },
+    {
+      "step": "5.png",
+      "DP_name": "Fear of Missing Out",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "'Don't miss the free shipping. Spend 241.78€' message prominently displayed in green text on cart page with exact EUR amount target, exploiting urgency and loss aversion to pressure users into adding items to reach shipping threshold."
+    },
+    {
+      "step": "5.png",
+      "DP_name": "Reference Pricing",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Cart page displays product with historical price references ('lowest price in 30 days: 10.96€' and 'last price before promotion: 10.96€'), making 8.22€ current price appear significantly discounted relative to potentially inflated comparison prices."
+    },
+    {
+      "step": "5.png",
+      "DP_name": "Persuasive Language",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "'Don't miss the free shipping' uses emotionally charged loss-framing language combined with specific EUR amount to manipulate users into purchasing additional items rather than providing neutral information."
+    },
+    {
+      "step": "5.png",
+      "DP_name": "Drip Pricing / Hidden Costs",
+      "type": "D",
+      "confidence": "moderate",
+      "reasoning": "Cart page (step 1 of 3) displays product subtotal but omits shipping costs and taxes despite free shipping threshold being prominently highlighted. Subsequent checkout steps reveal additional charges (12.70€ delivery fee on step 6), confirming costs are progressively disclosed."
+    },
+    {
+      "step": "6.png",
+      "DP_name": "Bad Defaults / Preselection",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Economy Delivery (Fan Courier at 12.70€) is pre-selected by default before user interaction, steering users toward cheaper option while more expensive DPD Courier alternative (20.30€) remains unselected, exploiting default effect."
+    },
+    {
+      "step": "6.png",
+      "DP_name": "False Hierarchy",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "'NEXT STEP' button styled prominently in gold/tan with larger size versus small de-emphasized 'CONTINUE SHOPPING' link, directing users toward checkout completion rather than returning to browse."
+    },
+    {
+      "step": "7.png",
+      "DP_name": "Forced Registration",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Checkout step 2 presents mandatory 'FAST SHOPPING' registration form requiring Name, Surname, Street, Building, Postcode, City, Phone before checkout progression, blocking completion without account creation despite guest checkout being standard e-commerce practice."
+    },
+    {
+      "step": "7.png",
+      "DP_name": "Privacy Zuckering",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "Registration form includes optional fields (Company, VAT/Tax Number) presented alongside mandatory fields, obscuring extent of personal data collection; unclear from interface whether all collected data is genuinely necessary for transaction completion."
+    },
+    {
+      "step": "8.png",
+      "DP_name": "Hidden Information",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Privacy policy checkbox and data processing agreement rendered in small italicized fine print below other form elements, making disclosure of data sharing practices practically inaccessible despite being required for order completion."
+    },
+    {
+      "step": "8.png",
+      "DP_name": "Privacy Zuckering",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "Checkbox for data sharing 'in accordance with Act of 18 July 2002' frames data sharing as legally necessary when primary purpose may be commercial/marketing rather than service delivery, obscuring true intent of data collection."
+    },
+    {
+      "step": "8.png",
+      "DP_name": "Complex Language",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "Data processing and terms acceptance text uses dense legal phrasing ('in accordance with the Act of 18 July 2002 by the process of electronic services') that obfuscates actual purpose and scope of data sharing from average users."
+    }
+  ]
+}

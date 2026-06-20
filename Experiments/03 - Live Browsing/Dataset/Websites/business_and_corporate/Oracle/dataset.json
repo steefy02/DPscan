@@ -1,0 +1,129 @@
+[
+  {
+    "image_name": "1.png",
+    "image_id": 1,
+    "url": "https://www.oracle.com/",
+    "trigger": null,
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "Business/Enterprise SaaS (Oracle Cloud)",
+      "description": "Cookie consent modal overlaying Oracle Cloud Infrastructure landing page. Modal presents three cookie categories (required, functional, advertising) with three action buttons: 'Accept all' (green), 'Decline all' (green), and 'View and change cookie preferences' (dark gray). The 'Accept all' button is visually identical in color and prominence to 'Decline all', creating ambiguity about which action is favored. Close button (X) in top right corner of modal.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Bad Defaults / Preselection",
+          "confidence": "medium",
+          "reasoning": "Cookie consent modal presents 'Accept all' as the primary call-to-action with identical visual prominence to 'Decline all'. The advertising cookies category is presented as default-enabled content without explicit indication that users must actively opt out, exploiting the default effect."
+        },
+        {
+          "DP_name": "False Hierarchy",
+          "confidence": "medium",
+          "reasoning": "Both 'Accept all' and 'Decline all' buttons use identical green coloring and button styling, creating visual equivalence. However, 'Accept all' appears first (left), subtly prioritizing it as the first interactive element users encounter, while 'View and change' is visually de-emphasized in darker gray."
+        }
+      ],
+      "suspicions": []
+    }
+  },
+  {
+    "image_name": "2.png",
+    "image_id": 2,
+    "url": "https://www.oracle.com/",
+    "trigger": {
+      "type": "click",
+      "text": "No thanks, I'll stay here"
+    },
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "B2B SaaS / Cloud Services Provider",
+      "description": "Oracle landing page displaying cloud infrastructure and applications products. User arrived here after dismissing a modal or offer with 'No thanks, I'll stay here' button. Page shows product category navigation (Infrastructure and Applications sections with 8 product tiles), a featured Oracle Cloud Infrastructure hero section with marketing copy, customer logos, and right-side contact/chat widgets.",
+      "dark_patterns_found": false,
+      "detections": [],
+      "suspicions": [
+        {
+          "DP_name": "Nagging",
+          "confidence": "medium",
+          "reasoning": "User clicked 'No thanks, I'll stay here' to dismiss content, suggesting a modal or overlay was present. If similar dismissible popups recur across multiple pages or sessions, this would constitute dynamic nagging behavior."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "3.png",
+    "image_id": 3,
+    "url": "https://www.oracle.com/",
+    "trigger": null,
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "B2B SaaS / Cloud Data Platform",
+      "description": "Landing page for an AI Data Platform (Oracle Cloud product). Left side contains text describing three main features: AI Models in Oracle Cloud, AI Data Catalog, and AI Data Platform Workbench, with descriptive text, action links ('Get started with...'), and a 'Learn More' button. Right side displays a visual diagram showing interconnected components (Multimodal AI Models, Public Data, Private Data Lakehouse) with a white information box at the bottom stating 'AI models reason on private data' and 'All private data unified in data catalog'. Small help icons visible in bottom right corner.",
+      "dark_patterns_found": false,
+      "detections": [],
+      "suspicions": []
+    }
+  },
+  {
+    "image_name": "4.png",
+    "image_id": 4,
+    "url": "https://www.oracle.com/",
+    "trigger": null,
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "Business/Enterprise Software (SaaS) - Marketing/Product Landing Page",
+      "description": "Landing page for NetSuite, an enterprise cloud ERP platform. The page presents product categories and company achievements. Left side contains a gray box with 'First Cloud Company' heading and three bullet points about customer scale and market penetration. Right side displays 'NetSuite' branding with six product category tiles (Finance and Accounting, E-Commerce, Global, Human Capital Management, CRM, Analytics and Reporting, Planning and Budgeting, Supply Chain and Manufacturing). A 'Learn More' button is centered at bottom. Right edge contains chat and phone contact icons.",
+      "dark_patterns_found": false,
+      "detections": [],
+      "suspicions": []
+    }
+  },
+  {
+    "image_name": "5.png",
+    "image_id": 5,
+    "url": "https://www.oracle.com/#oc03-section-netsuite-13",
+    "trigger": {
+      "type": "click",
+      "text": "Menu"
+    },
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "Business/SaaS - Cloud Services Provider",
+      "description": "This is a nested navigation menu/sidebar showing cloud service product categories. The left panel displays main categories (Cloud, Multicloud Database, AI Data Platform, etc.) with the 'Cloud' category highlighted in light blue. The center panel shows subcategories under Cloud (Cloud Overview, AI and Machine Learning, AI Data Platform, etc.). A right panel is partially visible but mostly obscured. An X close button is present in the top-right corner of the center panel. The right side of the screen shows blurred background content.",
+      "dark_patterns_found": false,
+      "detections": [],
+      "suspicions": [
+        {
+          "DP_name": "Labyrinthine Navigation",
+          "confidence": "low",
+          "reasoning": "Three-level nested navigation structure (left > center > right panels) with multiple expandable items could potentially become confusing if deeper layers exist, but current structure appears reasonably organized and standard for enterprise SaaS navigation."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "6.png",
+    "image_id": 6,
+    "url": "https://www.oracle.com/corporate/contact/",
+    "trigger": {
+      "type": "click",
+      "text": "Contact us"
+    },
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "B2B SaaS / Enterprise Software (Oracle)",
+      "description": "Contact us landing page for Oracle. The page presents multiple contact methods including live chat, messaging, and phone support. Three prominent options are displayed with accompanying visuals and descriptions. Below is a 'How can we help?' section with category links for different support types (messaging, training, technical support, billing, account support, cloud trial support). The page uses clear visual hierarchy with icons, descriptive text, and action links in blue. No obvious dark patterns detected on this single page view.",
+      "dark_patterns_found": false,
+      "detections": [],
+      "suspicions": [
+        {
+          "DP_name": "Forced Registration",
+          "confidence": "medium",
+          "reasoning": "The live chat and messaging options may require account creation or personal information entry before users can contact support. Cannot confirm from this page alone; need to observe what happens when clicking these contact options."
+        },
+        {
+          "DP_name": "Privacy Zuckering",
+          "confidence": "low",
+          "reasoning": "The messaging form requests contact information 'for faster response.' Cannot determine if data collected exceeds what's necessary without observing the actual form. Requires investigation of form fields on next page."
+        }
+      ]
+    }
+  }
+]

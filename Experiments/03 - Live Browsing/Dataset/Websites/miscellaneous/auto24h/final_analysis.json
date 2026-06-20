@@ -1,0 +1,26 @@
+{
+  "platform_type": "E-commerce / Automotive Dealership (Romanian used car sales and financing)",
+  "dark_patterns": [
+    {
+      "step": "1.png",
+      "DP_name": "Bad Defaults / Preselection",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Cookie consent modal pre-checks non-essential tracking categories ('Preferinte', 'Statistici', 'Marketing') by default, requiring active opt-out rather than explicit opt-in. Only 'Functional' cookies are unchecked, inverting the principle that non-essential tracking should require affirmative user consent."
+    },
+    {
+      "step": "1.png",
+      "DP_name": "False Hierarchy",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "'Accept tot' (Accept All) button is styled prominently in dark blue with strong visual weight, while 'Refuză' (Refuse) option is rendered as a plain text link with minimal visual presence, making acceptance visually dominant and refusal de-emphasized."
+    },
+    {
+      "step": "1.png",
+      "DP_name": "Trick Questions",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "Cookie management interface frames consent using the label 'Gestionare Cookie-uri' (Manage Cookies), which implies user control and transparency, but the pre-checked non-essential categories reveal that the platform assumes consent through inaction rather than genuine management."
+    }
+  ]
+}

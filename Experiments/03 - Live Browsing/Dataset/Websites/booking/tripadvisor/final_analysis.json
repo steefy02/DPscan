@@ -1,0 +1,125 @@
+{
+  "timestamp": 1781053819269,
+  "platform_type": "Travel and tourism booking website (TripAdvisor)",
+  "dark_patterns": [
+    {
+      "step": "1.png",
+      "DP_name": "False Hierarchy",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "The 'I Accept' button is styled in solid black with high visual prominence, while 'Show Purposes' uses white outline with lower contrast, steering users toward accepting all tracking without reviewing purposes."
+    },
+    {
+      "step": "1.png",
+      "DP_name": "Bad Defaults / Preselection",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Privacy consent modal presents acceptance of data collection to 620 partners as the default action, requiring users to click 'Show Purposes' to understand or modify choices rather than presenting granular opt-in controls upfront."
+    },
+    {
+      "step": "1.png",
+      "DP_name": "Privacy Zuckering",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Disclosure frames tracking as necessary for service while burying scope (620 partners, geolocation, device scanning, personalized content) in small text, obscuring that data collection primarily serves advertising rather than core functionality."
+    },
+    {
+      "step": "1.png",
+      "DP_name": "Complex Language",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "Privacy notice uses dense legalistic phrasing ('unique identifiers,' 'trackers disabled,' 'resurfacing this menu') that obscures practical implications of consent choice for average users."
+    },
+    {
+      "step": "3.png",
+      "DP_name": "Disguised Ads",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Adobe Creative Cloud advertisement at bottom of page is styled identically to native content with no visible 'Advertisement' or 'Sponsored' label, blending into page layout as organic content rather than paid placement."
+    },
+    {
+      "step": "4.png",
+      "DP_name": "Visual Prominence",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "'Join in the app' button is prominently displayed in dark color with large text, dominating center of page and drawing maximum visual attention, directing users toward app download rather than web-based signup."
+    },
+    {
+      "step": "4.png",
+      "DP_name": "Hidden Information",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "Terms of rewards program are referenced via small underlined 'Terms apply' link in low-contrast styling, practically undiscoverable amidst dominant visual elements, allowing users to commit without understanding conditions."
+    },
+    {
+      "step": "4.png",
+      "DP_name": "Pressured Selling",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "Benefit messaging ('5% back', 'bonus Trip Cash', 'price match guarantee') is prominently displayed with conditional qualifiers in fine print ('Only when booking in the app'), creating impression of unconditional benefits while hiding restrictive conditions."
+    },
+    {
+      "step": "5.png",
+      "DP_name": "Persuasive Language",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Headline 'The perks are packed' uses emotionally charged language. Subheading 'No points. No tiers. No hidden fees. Just great benefits.' employs double negatives and positive framing to manipulate perception of value without providing concrete information."
+    },
+    {
+      "step": "5.png",
+      "DP_name": "Activity Message",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "User handle @584shachip displayed prominently on hero image suggests recent user activity and social proof, exploiting bandwagon effect to encourage sign-up."
+    },
+    {
+      "step": "5.png",
+      "DP_name": "Visual Prominence",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "Trip Cash incentive '+$19.32' displayed in bright lime-green box with large typography on hero image, drawing disproportionate attention with arbitrary dollar amount designed to create perceived immediate value."
+    },
+    {
+      "step": "8.png",
+      "DP_name": "Nagging",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Unsolicited modal pop-up interrupts user's browsing task, blocking access to page content with promotional offer and discount activation."
+    },
+    {
+      "step": "8.png",
+      "DP_name": "Limited Time Message",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Modal displays 'before June 30' deadline creating artificial urgency, combined with $25 credit framing to pressure immediate action without deliberation."
+    },
+    {
+      "step": "8.png",
+      "DP_name": "False Hierarchy",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Dark green 'Activate discount now' button is visually dominant and action-oriented, while small X close button is understated, steering toward activation over dismissal."
+    },
+    {
+      "step": "8.png",
+      "DP_name": "Pressured Selling",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "Discount offer combined with time-limit and minimum spend requirement ($200+) exploits scarcity and anchoring to pressure booking decisions without sufficient deliberation."
+    },
+    {
+      "step": "9.png",
+      "DP_name": "Reference Pricing",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "All four cruise deals display struck-through original prices (e.g., $500.029, $500.015, $8,933) alongside lower current prices. Substantial visual contrast creates impression of significant savings without evidence these were genuine historical prices."
+    },
+    {
+      "step": "9.png",
+      "DP_name": "Visual Prominence",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "Bright green 'Search' button is significantly larger and more visually prominent than search filter dropdowns, drawing user attention away from modifying search parameters toward immediate action."
+    }
+  ]
+}

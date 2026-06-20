@@ -1,0 +1,118 @@
+{
+  "timestamp": 1781043076539,
+  "platform_type": "News/Media Website with Subscription Model (Forbes.com)",
+  "dark_patterns": [
+    {
+      "step": "1.png",
+      "DP_name": "False Hierarchy",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Privacy consent banner positions 'Accept All' button with dark background and rightmost placement (primary position) while 'Reject All Non-Required' uses white background with smaller visual weight, creating unequal prominence for equally valid choices and nudging toward maximum data collection."
+    },
+    {
+      "step": "1.png",
+      "DP_name": "Bad Defaults / Preselection",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "Privacy banner presents 'Accept All' as most prominent option without requiring user action, while rejection requires explicit interaction with less-emphasized button, defaulting users toward maximum data collection."
+    },
+    {
+      "step": "4.png",
+      "DP_name": "False Hierarchy",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Subscription paywall highlights Annual plan with bright red button and red pricing label ('LESS THAN $2/WEEK') while Monthly and Two Year use neutral gray buttons, creating visual prominence for mid-tier option and de-emphasizing cheaper monthly choice."
+    },
+    {
+      "step": "4.png",
+      "DP_name": "Pressured Selling",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Annual plan is visually dominant with red button and value-framing text ('LESS THAN $2/WEEK'), exploiting anchoring bias by positioning it as the 'best deal' and steering users toward higher annual commitment."
+    },
+    {
+      "step": "4.png",
+      "DP_name": "Price Comparison Prevention",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "Three subscription plans displayed on same page but red highlighting and per-week framing for Annual plan creates visual obstruction that makes objective price-per-unit comparison difficult, favoring platform's preferred option."
+    },
+    {
+      "step": "4.png",
+      "DP_name": "Forced Continuity",
+      "type": "D",
+      "confidence": "high",
+      "reasoning": "Paywall footer states 'Subscriptions renew automatically' with only generic assurance that users 'may cancel at any time.' This automatic renewal structure with cancellation framed as secondary option is characteristic of forced continuity. Pattern appears consistently across steps 4, 5, 7."
+    },
+    {
+      "step": "5.png",
+      "DP_name": "False Hierarchy",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Subscription CTA button 'Subscribe: Less than $2/wk' is prominently positioned in top-right corner with red background and large text, visually dominating content navigation and deliberately emphasizing platform monetization over user's content-reading goal."
+    },
+    {
+      "step": "5.png",
+      "DP_name": "Pressured Selling",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Subscription CTA uses framing 'Less than $2/wk' and prominent placement to make offer appear exceptionally attractive without full pricing context, pressuring conversion before content engagement."
+    },
+    {
+      "step": "6.png",
+      "DP_name": "False Hierarchy",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Forbes Wine Club modal presents red 'Join The Waitlist' button with large size and bright color while 'No Thanks' is rendered as small underlined text with low contrast, making rejection appear de-emphasized."
+    },
+    {
+      "step": "6.png",
+      "DP_name": "Fear of Missing Out",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Wine Club modal uses 'Exclusive Invite' messaging combined with 'limited first shipment' and 'early access' language, exploiting scarcity anxiety to pressure immediate action without deliberation."
+    },
+    {
+      "step": "6.png",
+      "DP_name": "Nagging",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "Unsolicited modal popup interrupts user's article reading task. Single occurrence visible, but such popups typically recur across sessions on news sites, suggesting pattern is part of recurring nagging behavior."
+    },
+    {
+      "step": "7.png",
+      "DP_name": "Nagging",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Notification permission dialog unexpectedly interrupts article reading with Allow/Block buttons. This is a static nagging pattern where unsolicited popup appears mid-interaction, blocking access to requested content."
+    },
+    {
+      "step": "7.png",
+      "DP_name": "False Hierarchy",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Notification dialog styles 'Allow' button in blue/highlighted color while 'Block' is muted gray, visually prioritizing notification acceptance and creating false hierarchy between equally valid choices."
+    },
+    {
+      "step": "7.png",
+      "DP_name": "Visual Prominence",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Subscription banner at bottom features bright red 'Subscribe Now' button that dominates visual space while pricing text 'Less than $2/week' is small and de-emphasized, drawing attention toward action rather than informed evaluation."
+    },
+    {
+      "step": "7.png",
+      "DP_name": "Fear of Missing Out",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "Subscription banner combines urgency signal 'Less than $2/week' (implying limited-time pricing) with prominent red button CTA, creating emotional pressure to act immediately without adequate reflection."
+    },
+    {
+      "step": "1.png - 7.png",
+      "DP_name": "Privacy Zuckering",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "Initial consent banner (step 1) conflates essential security functions with advertising/marketing ('content and advertising more relevant to you'), potentially overstating necessity of data collection for advertising purposes without clear separation of uses."
+    }
+  ]
+}

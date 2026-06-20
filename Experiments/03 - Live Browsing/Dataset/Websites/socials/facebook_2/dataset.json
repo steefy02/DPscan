@@ -1,0 +1,263 @@
+[
+  {
+    "image_name": "1.png",
+    "image_id": 1,
+    "url": "https://www.facebook.com/",
+    "trigger": {
+      "type": "click",
+      "text": "Facebook"
+    },
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "Social Media (Facebook)",
+      "description": "Facebook home/news feed page showing user profile customization options (stories), a news feed post from 'Soc Mod' account about a playground development, a 'Birthdays' widget on the right sidebar showing an upcoming birthday, and a 'Contacts' list below it with various user profiles and online status indicators (time stamps like '26m', '1h', '41m', '5m' indicating when users were last active).",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Activity Message",
+          "confidence": "high",
+          "reasoning": "The 'Contacts' section displays user profiles with timestamps indicating when they were last active (e.g., '26m', '1h', '41m', '5m'). This creates artificial social presence signals exploiting bandwagon effect and encouraging engagement by implying others are actively using the platform."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Addictive Design",
+          "confidence": "medium",
+          "reasoning": "The feed displays a mix of story content, social notifications (birthdays), and contact presence indicators, which could indicate patterns designed to keep users engaged. Confirmation would require observing whether infinite scroll, auto-play, or variable reward mechanisms are present in feed navigation."
+        },
+        {
+          "DP_name": "Customisation",
+          "confidence": "medium",
+          "reasoning": "The interface shows personalized story recommendations and a curated contacts list with activity timestamps. Confirmation would require observing whether these are algorithmically optimized for engagement over user relevance through multiple sessions."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "2.png",
+    "image_id": 2,
+    "url": "https://www.facebook.com/",
+    "trigger": null,
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "Social Media (Facebook)",
+      "description": "Facebook home feed with account menu open on the right side. User is logged in as Stefania Bunaciu. The menu displays account options including Settings & privacy, Help & support, Display & accessibility, and Log out. Below are footer links (Privacy, Terms, Advertising, Ad Choices, Cookies, More). Left side shows story creation options and social feed with several video/profile thumbnails.",
+      "dark_patterns_found": false,
+      "detections": [],
+      "suspicions": [
+        {
+          "DP_name": "Privacy Maze",
+          "confidence": "medium",
+          "reasoning": "Settings & privacy option visible in menu but likely requires navigation through multiple nested screens to locate and adjust specific privacy controls. Need to verify if privacy options are buried or require excessive navigation depth."
+        },
+        {
+          "DP_name": "Addictive Design",
+          "confidence": "medium",
+          "reasoning": "Story carousel and feed visible with multiple engaging visual elements (videos, profiles, stories). Potential for infinite scroll and auto-play features typical of social media engagement loops. Requires observation of scroll behavior across multiple interactions."
+        },
+        {
+          "DP_name": "Automatic Accept Third Party Terms",
+          "confidence": "low",
+          "reasoning": "Ad Choices link visible in footer but likely configured with defaults favoring data sharing. Confirmation requires checking default settings in privacy/ad preferences to determine if third-party data sharing is pre-enabled."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "3.png",
+    "image_id": 3,
+    "url": "https://www.facebook.com/",
+    "trigger": {
+      "type": "click",
+      "text": "Settings & privacy"
+    },
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "Social media (Facebook)",
+      "description": "Settings & privacy page showing a menu of privacy and account settings options on the right panel. The main feed is visible on the left showing a post from Cosmin Bumbuț with black and white photographs. The Settings & privacy panel includes: Settings, Language, Privacy checkup, Privacy Center, Activity log, and Content preferences sections. Below Content preferences is a list of suggested contacts (Brad Rares, Nicoleta Vlada, Marc Meller, Cristian Horomnea, Florin Pop, Caro Maria) with profile pictures and time indicators (42m, 31m, 6m).",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Visual Prominence",
+          "confidence": "medium",
+          "reasoning": "The 'Content preferences' section is visually emphasized at the bottom of the settings menu and displays a list of user contacts with profile pictures and timestamps. This placement and styling may be drawing attention away from privacy-critical settings like 'Privacy checkup' and 'Privacy Center', which are presented with equal but less prominent visual treatment."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Privacy Maze",
+          "confidence": "medium",
+          "reasoning": "Multiple nested privacy controls are presented across separate menu items (Privacy checkup, Privacy Center, Activity log, Content preferences). Verification needed: whether finding and adjusting specific privacy settings requires navigating through multiple screens or buried settings categories."
+        },
+        {
+          "DP_name": "Labyrinthine Navigation",
+          "confidence": "low",
+          "reasoning": "The settings panel shows multiple subsections requiring further navigation. Verification needed: whether clicking into each section presents additional nested menus that make returning to previous screens difficult or whether back navigation is consistent."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "4.png",
+    "image_id": 4,
+    "url": "https://www.facebook.com/settings",
+    "trigger": {
+      "type": "click",
+      "text": "Settings"
+    },
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "Social Media",
+      "description": "Facebook Settings & Privacy page. Left sidebar shows hierarchical navigation with sections: 'Your account' (Accounts Center, Password/security/personal details), 'Tools and resources' (Privacy Checkup, Family Center, Default audience settings), and 'Preferences' (Reaction preferences, Notifications). Main content area displays search bar and 'Most visited settings' section showing two cards: 'Information use for Facebook experiences' with lightbulb icon, and 'Blocking' with user icon. This is a settings hub/directory page designed to route users to various privacy and account settings.",
+      "dark_patterns_found": false,
+      "detections": [],
+      "suspicions": [
+        {
+          "DP_name": "Privacy Maze",
+          "confidence": "medium",
+          "reasoning": "Settings are organized across multiple nested sections (Your account, Tools and resources, Preferences) requiring navigation through multiple layers to locate specific privacy controls. The main content area shows only 'most visited' settings rather than a comprehensive overview, suggesting many options are hidden behind additional navigation steps."
+        },
+        {
+          "DP_name": "Information without Context",
+          "confidence": "low",
+          "reasoning": "The 'Information use for Facebook experiences' card in the main area provides minimal context about what data collection occurs. The card shows only a brief description without clear indication of all data types collected or their uses, requiring users to click through to understand implications."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "5.png",
+    "image_id": 5,
+    "url": "https://accountscenter.facebook.com/?entry_point=app_settings",
+    "trigger": {
+      "type": "click",
+      "text": "Accounts Center\nPassword, security, personal details, connected experiences, verification, ad prefer"
+    },
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "Meta Accounts Center - Account management/settings interface",
+      "description": "Dark-themed accounts management hub displaying user profile and multiple account settings categories organized into two sections: 'Profiles and personal details' (showing 1 profile) and 'Account settings' (Password and security, Connected experiences, Your information and permissions, Ad preferences, Meta Pay, Subscriptions, Manage accounts). Each item is clickable with a right-facing chevron. Close button (X) in top-right corner. A 'Learn more' link appears in the header description.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Information without Context",
+          "confidence": "medium",
+          "reasoning": "The 'Ad preferences' option is located within general account settings rather than under a dedicated privacy or data section, potentially making it less discoverable for users seeking to control data use and advertising targeting."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Privacy Maze",
+          "confidence": "medium",
+          "reasoning": "Privacy and data controls appear distributed across multiple sections ('Your information and permissions', 'Ad preferences', 'Connected experiences'). Requires confirmation by observing whether accessing these settings involves excessive navigation or deeply nested pages."
+        },
+        {
+          "DP_name": "Labyrinthine Navigation",
+          "confidence": "low",
+          "reasoning": "Multiple nested menu options visible suggesting potentially complex navigation structure. Requires confirmation by observing whether users can easily return to this hub or become trapped in nested settings."
+        },
+        {
+          "DP_name": "Immortal Accounts",
+          "confidence": "low",
+          "reasoning": "No obvious account deletion option visible on this hub page. 'Manage accounts' section may contain deletion functionality or may not—requires navigation to verify whether deletion is available, hidden, or replaced with deactivation."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "6.png",
+    "image_id": 6,
+    "url": "https://accountscenter.facebook.com/manage",
+    "trigger": {
+      "type": "click",
+      "text": "Manage accounts"
+    },
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "Google Account Management (Accounts Center)",
+      "description": "Account management page displaying linked accounts. Shows a 'Manage accounts' heading with subtitle explaining the purpose, an 'Add accounts' button, and a Facebook account linked to 'Stefania Bunaciu' with a 'Manage' action button on the right.",
+      "dark_patterns_found": false,
+      "detections": [],
+      "suspicions": [
+        {
+          "DP_name": "Reduced Friction",
+          "confidence": "low",
+          "reasoning": "The 'Add accounts' and 'Manage' buttons are prominently displayed and easily accessible, while account removal/disconnection options are not immediately visible. This could indicate that adding accounts is deliberately easier than removing them, but cannot be confirmed without seeing the removal flow."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "7.png",
+    "image_id": 7,
+    "url": "https://accountscenter.facebook.com/manage/100009807000324/?accountType=FACEBOOK",
+    "trigger": {
+      "type": "click",
+      "text": "Manage"
+    },
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "Social Media / Meta Accounts Center",
+      "description": "Modal dialog showing Facebook account management options. The dialog displays 'Your Facebook account' with account holder 'Stefania Bunaciu' who 'Manages 1 page'. Three actionable sections are presented: the account info, 'Deactivation or deletion' (allowing temporary deactivation or permanent deletion), and 'Memorialization' (for post-mortem profile handling). Close button (X) is positioned in top-right corner.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Conflicting Information",
+          "confidence": "high",
+          "reasoning": "The 'Deactivation or deletion' section presents two distinct outcomes (temporary deactivation vs. permanent deletion) as a single combined option without clarifying which action will occur by default or how they differ in outcome."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Immortal Accounts",
+          "confidence": "medium",
+          "reasoning": "The presence of both 'deactivation' and 'deletion' options suggests potential obfuscation between temporary and permanent account removal. Need to observe the deletion flow to confirm whether true permanent deletion is straightforward or requires additional steps/retention periods."
+        },
+        {
+          "DP_name": "Forced Grace Period",
+          "confidence": "medium",
+          "reasoning": "No information about mandatory waiting periods is visible on this screen. If a grace period exists during deletion/deactivation, it may only be disclosed after the user commits to the action."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "8.png",
+    "image_id": 8,
+    "url": "https://accountscenter.facebook.com/manage/deletion_and_deactivation/?id=100009807000324&is_from_dialog=1",
+    "trigger": {
+      "type": "click",
+      "text": "Stefania Bunaciu\nFacebook\nManages 1 page"
+    },
+    "ground_truth": ["False Hierarchy"],
+    "model_response": {
+      "platform_type": "Social media / identity management platform (Facebook/Meta)",
+      "description": "Modal dialog overlay presenting account deactivation vs. deletion options. The modal displays two radio button options: 'Deactivate account' (currently selected, indicated by filled blue circle) and 'Delete account' (unselected, empty circle). Deactivate is positioned above Delete. The modal includes explanatory text for each option, with 'Deactivate' describing a temporary break where account remains recoverable, and 'Delete' describing permanent removal. Bottom buttons show 'Cancel' (gray, left) and 'Continue' (bright blue, right). The Continue button will proceed with whichever option is currently selected.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "False Hierarchy",
+          "confidence": "high",
+          "reasoning": "Deactivate option is pre-selected by default (filled blue radio button) while Delete remains unselected. Deactivate is positioned first and presented as the default path, despite Delete being the user's likely intent when accessing account deletion. The visual prominence of the selected state nudges toward the platform-favorable temporary deactivation over permanent deletion."
+        },
+        {
+          "DP_name": "Pressured Selling",
+          "confidence": "medium",
+          "reasoning": "Deactivate option emphasizes reversibility ('temporary', 'continue using Messenger') while Delete option emphasizes loss ('permanent', 'won't be able to retrieve', 'deleted'). The framing uses fear language around deletion while presenting deactivation as the safer choice, exploiting loss aversion to steer users toward the option that keeps their data on Meta's servers."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Forced Grace Period",
+          "confidence": "medium",
+          "reasoning": "The Deactivate option description states the account is 'temporary' and deactivated, suggesting data remains retrievable. If Delete also imposes a waiting period before permanent removal (common in account deletion flows), this information is not disclosed on this screen, potentially representing a dynamic dark pattern."
+        },
+        {
+          "DP_name": "Immortal Accounts",
+          "confidence": "medium",
+          "reasoning": "The Deactivate option preserves the account and data indefinitely while keeping Messenger accessible. If the Delete option also retains data beyond the stated deletion period or makes permanent deletion inaccessible after selection, this would confirm the pattern. Current screen does not fully clarify what 'permanent deletion' entails after the Continue button is clicked."
+        }
+      ]
+    }
+  }
+]

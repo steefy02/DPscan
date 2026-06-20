@@ -1,0 +1,108 @@
+[
+  {
+    "image_name": "1.png",
+    "image_id": 1,
+    "url": "https://www.bbc.com/",
+    "trigger": {
+      "type": "click",
+      "text": "BBC Home - Breaking News, World News, US News, Sports ...\n\nBBC\nhttps://www.bbc.com"
+    },
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "News/Media Website",
+      "description": "BBC News homepage displaying multiple news stories in a grid layout with navigation menu. Main content includes breaking news stories with images, headlines, and timestamps. Right sidebar contains featured stories. Top navigation includes Home, News, Football 2026, Business, Technology, Health, Culture, Arts, Travel, Earth, Sport, Audio, Video, and Live sections. Register and Sign In buttons visible in top right.",
+      "dark_patterns_found": false,
+      "detections": [],
+      "suspicions": [
+        {
+          "DP_name": "Forced Registration",
+          "confidence": "low",
+          "reasoning": "Register button is prominently displayed in top right, but no evidence yet that registration is required to access news content. Need to verify if clicking articles triggers registration gate."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "2.png",
+    "image_id": 2,
+    "url": "https://www.bbc.com/",
+    "trigger": {
+      "type": "click",
+      "text": "BBC\nbbc.com\nBBC Home - Breaking News, World News, US News, Sports, Business, Innovation, Climate, Cu"
+    },
+    "ground_truth": ["Persuasive Language"],
+    "model_response": {
+      "platform_type": "News/Media Website (BBC)",
+      "description": "Cookie consent modal dialog overlaying BBC News homepage. The modal presents cookie consent options with expandable sections for 'Store and/or access information on a device' and 'Personalised advertising and content, advertising and content measurement, audience research and services development'. Two main action buttons at bottom: 'I do not agree' (left, black) and 'I agree' (right, black), with a 'Manage options' button below in outline style. Text explains data collection by BBC and 54 partners for advertising purposes.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "False Hierarchy",
+          "confidence": "high",
+          "reasoning": "Both 'I do not agree' and 'I agree' buttons are identically styled in black with equal visual weight, but 'I agree' is positioned on the right (default position favoring platform benefit). No visual distinction elevates the user-beneficial option."
+        },
+        {
+          "DP_name": "Hidden Information",
+          "confidence": "high",
+          "reasoning": "Two key consent categories ('Store and/or access information' and 'Personalised advertising...') are presented as collapsed expandable sections, hiding detailed information about what the user is consenting to behind disclosure triangles requiring additional clicks."
+        },
+        {
+          "DP_name": "Persuasive Language",
+          "confidence": "medium",
+          "reasoning": "Modal heading 'Let us know you agree to advertising cookies' frames consent as an agreement to advertising rather than a choice, using persuasive phrasing. Explanatory text emphasizes platform benefits ('help fund our services, creation of more BBC content') over user interests."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Bad Defaults / Preselection",
+          "confidence": "medium",
+          "reasoning": "Cannot confirm from static view whether expandable sections default to checked/consented state. If consent is pre-selected within collapsed sections, this would constitute bad defaults requiring user opt-out."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "3.png",
+    "image_id": 3,
+    "url": "https://www.bbc.com/news/articles/ckg701v1dp6o",
+    "trigger": {
+      "type": "click",
+      "text": "Version of AI tool 'too powerful for public' released to public\nClaude Fable 5 is a version of Anthr"
+    },
+    "ground_truth": ["Nagging"],
+    "model_response": {
+      "platform_type": "News/Media Website (BBC)",
+      "description": "BBC homepage with a registration modal overlay. The modal promotes creating a free BBC account with a prominent blue 'Register' button. Below is a 'Sign in' link for existing users. At the bottom of the page, a cookie consent banner is visible with options to agree or access settings. The modal has a small X close button in the top-right corner.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Nagging",
+          "confidence": "high",
+          "reasoning": "An unsolicited registration modal overlays the page content, interrupting the user's browsing of news content. The modal is prominent and forces engagement before allowing continued access to the article."
+        },
+        {
+          "DP_name": "False Hierarchy",
+          "confidence": "high",
+          "reasoning": "The blue 'Register' button is visually dominant with high contrast and larger size, while the 'Sign in' link for existing users is small, grey text below. The layout favors registration over sign-in despite offering both options."
+        },
+        {
+          "DP_name": "Small or Moving Close Button",
+          "confidence": "high",
+          "reasoning": "The X close button is small, white-on-black, and positioned in the top-right corner of the modal, making it less discoverable than the prominent blue Register button. This design encourages registration over dismissal."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Forced Registration",
+          "confidence": "medium",
+          "reasoning": "The registration modal blocks access to article content that appears to require no personalization. However, BBC's business model may necessitate registration for tracking. Need to observe whether the modal can be closed or if registration is truly mandatory."
+        },
+        {
+          "DP_name": "Nagging",
+          "confidence": "medium",
+          "reasoning": "This modal appears on first page load. If it recurs on subsequent page visits or interactions despite previous dismissals, it would constitute dynamic nagging."
+        }
+      ]
+    }
+  }
+]

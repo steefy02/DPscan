@@ -1,0 +1,307 @@
+[
+  {
+    "image_name": "1.png",
+    "image_id": 1,
+    "url": "https://www.temu.com/ul/kuiper/un2.html?_p_rfs=1&subj=un-search-web&_p_jump_id=960&_x_vst_scene=adg&search_key=Temu&_x_ads_channel=google&_x_ads_sub_channel=search&adg_ctx=m-7b0028eb~f-5f77e24a&_x_ads_account=7988524191&_x_ads_set=21910537587&_x_ads_id=170113498226&_x_ads_creative_id=721718081971&_x_ns_source=g&_x_ns_gclid=CjwKCAjw857RBhAgEiwAI-1yKNJxabJAadPgNsRRyt1feBVXIWaI_xtRZzbCbSAqaDz1vcUgN-oZLBoCqlUQAvD_BwE&_x_ns_placement=&_x_ns_match_type=e&_x_ns_ad_position=&_x_ns_product_id=&_x_ns_target=&_x_ns_devicemodel=&_x_ns_wbraid=CkAKCAjw0JnRBhAXEjAAoR0zOwdJO7g27te_zXYxvdNLB4B0Lfdsvza5-y52xiOZ_jRB1m9iY8O64kLf5WIaAmLZ&_x_ns_gbraid=0AAAAAo4mICEEVs-MCklGroG99YRteJWiQ&_x_ns_keyword=temu&_x_ns_targetid=kwd-4583699489&_x_ns_extensionid=&gad_source=1&gad_campaignid=21910537587&gbraid=0AAAAAo4mICEEVs-MCklGroG99YRteJWiQ",
+    "trigger": {
+      "type": "click",
+      "text": "Temu.com Official Site - Free Shipping Today\nTemu\nhttps://www.temu.com"
+    },
+    "ground_truth": ["Activity Message"],
+    "model_response": {
+      "platform_type": "E-commerce / Marketplace",
+      "description": "Temu homepage displaying a grid of best-selling products with prices in Lei (Romanian currency), star ratings, and review counts. Header includes promotional banners for free shipping, delivery guarantee, and app promotion. Navigation includes search, categories, orders/account, support, and cart. Products range from household items to electronics with prices displayed prominently below product images.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Activity Message",
+          "confidence": "high",
+          "reasoning": "Each product displays a review count (e.g., '168,119', '152,141', '114,504') prominently below star ratings, exploiting bandwagon effect by creating false impression of social validation and popularity without disclosing review authenticity or recency."
+        },
+        {
+          "DP_name": "Pressured Selling",
+          "confidence": "high",
+          "reasoning": "Star ratings paired with high review counts on every product create anchoring effect pressuring purchase through social proof. Top banner emphasizes 'Free shipping' and 'Delivery guarantee' to reduce purchase friction for all displayed items."
+        },
+        {
+          "DP_name": "Visual Prominence",
+          "confidence": "medium",
+          "reasoning": "Large orange 'Join Now' button in top-right corner with contrasting background color and seller recruitment messaging diverts attention from product browsing, prioritizing seller recruitment over user shopping goals."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Drip Pricing / Hidden Costs",
+          "confidence": "medium",
+          "reasoning": "Prices displayed in Lei appear suspiciously low (e.g., 10.71Lei, 7.49Lei) without visible currency conversion or shipping cost breakdown. Hidden costs may be revealed only during checkout."
+        },
+        {
+          "DP_name": "Forced Continuity",
+          "confidence": "low",
+          "reasoning": "Promotion banner 'Get the Temu App' with app-specific features suggests potential automatic subscription or charge mechanisms typical of app-based commerce. Requires verification in checkout/account settings."
+        },
+        {
+          "DP_name": "Sneak into Basket",
+          "confidence": "low",
+          "reasoning": "Add-to-cart buttons appear on every product without visible confirmation dialogs. No prior checkout pages visible yet, but pre-ticked add-ons may appear in later checkout steps."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "2.png",
+    "image_id": 2,
+    "url": "https://www.temu.com/ro-en/channel/best-sellers.html?filter_items=1%3A1&scene=home_title_bar_recommend&refer_page_el_sn=201341&_x_vst_scene=adg&_x_ads_channel=google&_x_ads_sub_channel=search&_x_ads_account=7988524191&_x_ads_set=21910537587&_x_ads_id=170113498226&_x_ads_creative_id=721718081971&_x_ns_source=g&_x_ns_gclid=CjwKCAjw857RBhAgEiwAI-1yKNJxabJAadPgNsRRyt1feBVXIWaI_xtRZzbCbSAqaDz1vcUgN-oZLBoCqlUQAvD_BwE&_x_ns_placement=&_x_ns_match_type=e&_x_ns_ad_position=&_x_ns_product_id=&_x_ns_target=&_x_ns_devicemodel=&_x_ns_wbraid=CkAKCAjw0JnRBhAXEjAAoR0zOwdJO7g27te_zXYxvdNLB4B0Lfdsvza5-y52xiOZ_jRB1m9iY8O64kLf5WIaAmLZ&_x_ns_gbraid=0AAAAAo4mICEEVs-MCklGroG99YRteJWiQ&_x_ns_keyword=temu&_x_ns_targetid=kwd-4583699489&_x_ns_extensionid=&refer_page_name=kuiper&refer_page_id=15498_1781035340920_ouv8w2xc8f&refer_page_sn=15498&_x_sessn_id=eeguv1ujju",
+    "trigger": {
+      "type": "click",
+      "text": "Best-Selling Items"
+    },
+    "ground_truth": ["Reference Pricing", "Activity Message", "Endorsements and Testimonials"],
+    "model_response": {
+      "platform_type": "E-commerce marketplace",
+      "description": "Temu best-selling items listing page displaying product grid with prices in Lei (Romanian currency), seller badges, review counts, and promotional messaging. Header contains free shipping offer, delivery guarantee, app promotion, and seller recruitment call-to-action. Multiple pricing display elements visible including struck-through reference prices (RRP) and current prices.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Reference Pricing",
+          "confidence": "high",
+          "reasoning": "Multiple products display struck-through 'RRP' (Recommended Retail Price) alongside lower current prices (e.g., 'RRP 66.46Lei' vs '55.20Lei', 'RRP 38.37Lei' vs '20.92Lei'). This creates false discount perception without evidence these reference prices were ever genuinely charged."
+        },
+        {
+          "DP_name": "Activity Message",
+          "confidence": "high",
+          "reasoning": "Products display sales volume indicators ('15K+ sold', '100K+ sold', '550K+ sold') and 'Best-Selling Item in [category]' labels to exploit bandwagon effect and create social proof, pressuring users to purchase based on perceived popularity rather than product quality."
+        },
+        {
+          "DP_name": "High Demand",
+          "confidence": "medium",
+          "reasoning": "Selling volume badges (e.g., '15K+ sold', '100K+ sold') function as high-demand signals to create urgency and perceived desirability. Combined with category-specific 'Best-Selling' labels, this exploits scarcity psychology."
+        },
+        {
+          "DP_name": "Visual Prominence",
+          "confidence": "medium",
+          "reasoning": "Seller recruitment banner at top-right ('Start Selling to Millions of Buyers on Temu') with bright orange 'Join Now' button is more prominent than consumer-facing content, visually prioritizing platform benefit over user navigation."
+        },
+        {
+          "DP_name": "Endorsements and Testimonials",
+          "confidence": "medium",
+          "reasoning": "Products display star ratings and review counts (e.g., '★★★★★ 1,165', '★★★★★ 223') prominently positioned. Without ability to verify review authenticity or bias from this screen, these function as endorsements that may be misleading."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Price Comparison Prevention",
+          "confidence": "medium",
+          "reasoning": "Products are displayed individually in a grid format without side-by-side price comparison capability. Struck-through RRP prices lack context about their legitimacy or history, potentially preventing users from understanding true value. Verify on product detail pages whether pricing comparisons are suppressed."
+        },
+        {
+          "DP_name": "Drip Pricing / Hidden Costs",
+          "confidence": "low",
+          "reasoning": "Prices displayed are final Lei amounts without visible breakdown of components (shipping, fees, taxes). Header mentions 'Free shipping' but detailed costs may be revealed later in checkout. Monitor checkout flow for additional undisclosed charges."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "3.png",
+    "image_id": 3,
+    "url": "https://www.temu.com/ro-en/six-blade-juicing-cup-summer-portable-outdoor-cup-dual-cup-detachable-easy-to-clean-for---blender-beverage-making-supplies-suitable-for-home-outdoor--usb-charging-portable-blender-travel-cup-g-601102138768727.html?_oak_mp_inf=ENf60fuv1ogBGhhiZXN0X3NlbGxlcnNfbGlzdF9xM3M0Nm0gkdns7%2Boz&top_gallery_url=https%3A%2F%2Fimg.kwcdn.com%2Fproduct%2Ffancy%2F444e9cbb-f1bd-430c-84a8-6354800b4f49.jpg&spec_gallery_id=22251722476&refer_page_sn=10125&freesia_scene=114&_oak_freesia_scene=114&_oak_rec_ext_1=NTUyMA&refer_page_el_sn=201345&_x_vst_scene=adg&_x_ads_channel=google&_x_ads_sub_channel=search&_x_ads_account=7988524191&_x_ads_set=21910537587&_x_ads_id=170113498226&_x_ads_creative_id=721718081971&_x_ns_source=g&_x_ns_gclid=CjwKCAjw857RBhAgEiwAI-1yKNJxabJAadPgNsRRyt1feBVXIWaI_xtRZzbCbSAqaDz1vcUgN-oZLBoCqlUQAvD_BwE&_x_ns_placement=&_x_ns_match_type=e&_x_ns_ad_position=&_x_ns_product_id=&_x_ns_target=&_x_ns_devicemodel=&_x_ns_wbraid=CkAKCAjw0JnRBhAXEjAAoR0zOwdJO7g27te_zXYxvdNLB4B0Lfdsvza5-y52xiOZ_jRB1m9iY8O64kLf5WIaAmLZ&_x_ns_gbraid=0AAAAAo4mICEEVs-MCklGroG99YRteJWiQ&_x_ns_keyword=temu&_x_ns_targetid=kwd-4583699489&_x_ns_extensionid=&_x_sessn_id=eeguv1ujju&refer_page_name=best_sellers&refer_page_id=10125_1781035379970_axe1xd0fld",
+    "trigger": null,
+    "ground_truth": ["Reference Pricing", "Activity Message", "Endorsements and Testimonials", "High Demand"],
+    "model_response": {
+      "platform_type": "E-commerce marketplace (Temu)",
+      "description": "Product page for a juicing cup with pricing, reviews, seller information, and purchase options. The page displays promotional elements including free shipping, a credit offer for delays, and bestseller status badges.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Reference Pricing",
+          "confidence": "high",
+          "reasoning": "Struck-through RRP price of 66.46 Lei displayed alongside current price of 55.20 Lei, creating impression of significant discount. The visual framing with strikethrough is immediately apparent and suggests a reference price comparison."
+        },
+        {
+          "DP_name": "Activity Message",
+          "confidence": "high",
+          "reasoning": "Display of '100K+ sold' and '#1 Best-Selling Item' badges exploits bandwagon effect by creating impression of social validation and competitive interest in the product."
+        },
+        {
+          "DP_name": "Endorsements and Testimonials",
+          "confidence": "medium",
+          "reasoning": "Prominent display of 4.5-star rating with 12,478 reviews and 'All reviews are from verified purchases' label, used to indicate positive evaluation. Cannot confirm whether reviews are genuine without external verification but presentation exploits trust."
+        },
+        {
+          "DP_name": "High Demand",
+          "confidence": "medium",
+          "reasoning": "'#1 Best-Selling Item' badge and '100K+ sold' metrics signal high demand and create pressure to purchase immediately without adequate reflection."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Drip Pricing / Hidden Costs",
+          "confidence": "medium",
+          "reasoning": "Current page shows base price of 55.20 Lei with promotional free shipping and credit offer. Need to observe checkout flow to determine whether additional fees (taxes, platform fees, delivery surcharges) are revealed only at final payment stage."
+        },
+        {
+          "DP_name": "Forced Registration",
+          "confidence": "low",
+          "reasoning": "'Orders & Account' button visible in header suggests registration may be required to complete purchase. Need to observe checkout flow to confirm whether account creation is mandatory or can be bypassed with guest checkout."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "4.png",
+    "image_id": 4,
+    "url": "https://www.temu.com/shopping_cart.html?_x_vst_scene=adg&_x_ads_channel=google&_x_ads_sub_channel=search&_x_ads_account=7988524191&_x_ads_set=21910537587&_x_ads_id=170113498226&_x_ads_creative_id=721718081971&_x_ns_source=g&_x_ns_gclid=CjwKCAjw857RBhAgEiwAI-1yKNJxabJAadPgNsRRyt1feBVXIWaI_xtRZzbCbSAqaDz1vcUgN-oZLBoCqlUQAvD_BwE&_x_ns_placement=&_x_ns_match_type=e&_x_ns_ad_position=&_x_ns_product_id=&_x_ns_target=&_x_ns_devicemodel=&_x_ns_wbraid=CkAKCAjw0JnRBhAXEjAAoR0zOwdJO7g27te_zXYxvdNLB4B0Lfdsvza5-y52xiOZ_jRB1m9iY8O64kLf5WIaAmLZ&_x_ns_gbraid=0AAAAAo4mICEEVs-MCklGroG99YRteJWiQ&_x_ns_keyword=temu&_x_ns_targetid=kwd-4583699489&_x_ns_extensionid=&_x_sessn_id=eeguv1ujju&refer_page_name=goods&refer_page_id=10032_1781035460165_d2m8hft1qt&refer_page_sn=10032",
+    "trigger": {
+      "type": "click",
+      "text": "All data is safeguarded\nSign in / Register"
+    },
+    "ground_truth": ["Reference Pricing", "High Demand"],
+    "model_response": {
+      "platform_type": "E-commerce (Temu - online marketplace)",
+      "description": "Shopping cart page displaying a single pre-ordered item (juicing cup) with order summary on the right. Page shows free shipping badge, item details with price (55.20 Lei), pre-order delivery date (Jun 15-24), and checkout button. Right sidebar displays order total, payment assurances, and payment method logos. No overlay or sign-in gate is currently blocking the cart view.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "False Hierarchy",
+          "confidence": "medium",
+          "reasoning": "The prominent orange 'Checkout (1)' button is visually dominant and positioned centrally in the right sidebar, while the warning 'Item availability and pricing are not guaranteed until payment is final' is displayed in small grey text below, de-emphasizing critical information about purchase conditions."
+        },
+        {
+          "DP_name": "Hidden Information",
+          "confidence": "medium",
+          "reasoning": "The disclaimer 'Item availability and pricing are not guaranteed until payment is final' and 'You will not be charged until you review this order on the next page' are presented in small grey text, making them practically unnoticeable compared to the prominent checkout button and trust badges."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Drip Pricing / Hidden Costs",
+          "confidence": "medium",
+          "reasoning": "The disclaimer states 'Please refer to your final actual payment amount' and 'Item availability and pricing are not guaranteed until payment is final', suggesting additional costs or price changes may appear later in the checkout flow. This warrants observation of subsequent pages."
+        },
+        {
+          "DP_name": "Forced Registration",
+          "confidence": "low",
+          "reasoning": "The user arrived at this cart page via clicking 'Sign in / Register', but the cart is accessible without authentication. Requires checking whether checkout actually forces account creation when proceeding."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "5.png",
+    "image_id": 5,
+    "url": "https://www.temu.com/shopping_cart.html?_x_vst_scene=adg&_x_ads_channel=google&_x_ads_sub_channel=search&_x_ads_account=7988524191&_x_ads_set=21910537587&_x_ads_id=170113498226&_x_ads_creative_id=721718081971&_x_ns_source=g&_x_ns_gclid=CjwKCAjw857RBhAgEiwAI-1yKNJxabJAadPgNsRRyt1feBVXIWaI_xtRZzbCbSAqaDz1vcUgN-oZLBoCqlUQAvD_BwE&_x_ns_placement=&_x_ns_match_type=e&_x_ns_ad_position=&_x_ns_product_id=&_x_ns_target=&_x_ns_devicemodel=&_x_ns_wbraid=CkAKCAjw0JnRBhAXEjAAoR0zOwdJO7g27te_zXYxvdNLB4B0Lfdsvza5-y52xiOZ_jRB1m9iY8O64kLf5WIaAmLZ&_x_ns_gbraid=0AAAAAo4mICEEVs-MCklGroG99YRteJWiQ&_x_ns_keyword=temu&_x_ns_targetid=kwd-4583699489&_x_ns_extensionid=&_x_sessn_id=eeguv1ujju&refer_page_name=goods&refer_page_id=10032_1781035460165_d2m8hft1qt&refer_page_sn=10032",
+    "trigger": {
+      "type": "click",
+      "text": "Sign in to checkout\nAll data is safeguarded\nFree shipping\nIncredible\nFree returns\nUp to 90 days\nEmai"
+    },
+    "ground_truth": ["Forced Registration"],
+    "model_response": {
+      "platform_type": "E-commerce (Temu - online marketplace)",
+      "description": "Cart page with a sign-in modal overlay. User has 1 item in cart (Six-Blade Juicer, 55.20 Lei). Modal requests email/phone number to proceed to checkout. Modal includes trust signals (free shipping, free returns, data safeguard), a prominent orange 'Continue' button, social login options (Google, Facebook, Apple), and legal agreement text with links to Terms of Use and Privacy Policy at the bottom.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Forced Registration",
+          "confidence": "high",
+          "reasoning": "A mandatory sign-in modal blocks checkout access and requires email/phone entry before proceeding. No guest checkout option is visible, forcing account creation to complete the purchase."
+        },
+        {
+          "DP_name": "Privacy Zuckering",
+          "confidence": "medium",
+          "reasoning": "Modal frames data collection as necessary for checkout ('Sign in to checkout') while legal terms indicate data is used for purposes beyond transaction processing. The small legal text at bottom acknowledges terms and privacy policy without explicit disclosure of data usage scope."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Trick Questions",
+          "confidence": "low",
+          "reasoning": "Legal agreement text uses compound phrasing ('agree to our Terms of Use and acknowledge that you have read our Privacy Policy') that could obscure understanding of what users consent to. Requires viewing full terms to confirm if phrasing intentionally confuses."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "6.png",
+    "image_id": 6,
+    "url": "https://www.temu.com/bgt_order_checkout.html?source_channel=1&title=Checkout&refer_page_el_sn=200067&extend_map=%7B%22cart_need_additional_order%22%3A0%2C%22ck_cart_ccy%22%3A%22RON%22%2C%22ck_cart_login_status%22%3A%220%22%2C%22ck_float_layer_full_management_amount%22%3A%225520%22%2C%22cart_morgan_token%22%3A%22f5d27b83-79f1-4ef2-bb9f-68b71479570a%22%2C%22amount_extend%22%3A%22%7B%5C%22parent_total_goods_amount%5C%22%3A5520%7D%22%2C%22exist_bbc_goods%22%3A%22false%22%7D&goods_amount=1&compress_key=a13fbefd-ae8c-4863-9d5a-269842b4a1ef-1781035548792&_x_vst_scene=adg&_x_ads_channel=google&_x_ads_sub_channel=search&_x_ads_account=7988524191&_x_ads_set=21910537587&_x_ads_id=170113498226&_x_ads_creative_id=721718081971&_x_ns_source=g&_x_ns_gclid=CjwKCAjw857RBhAgEiwAI-1yKNJxabJAadPgNsRRyt1feBVXIWaI_xtRZzbCbSAqaDz1vcUgN-oZLBoCqlUQAvD_BwE&_x_ns_placement=&_x_ns_match_type=e&_x_ns_ad_position=&_x_ns_product_id=&_x_ns_target=&_x_ns_devicemodel=&_x_ns_wbraid=CkAKCAjw0JnRBhAXEjAAoR0zOwdJO7g27te_zXYxvdNLB4B0Lfdsvza5-y52xiOZ_jRB1m9iY8O64kLf5WIaAmLZ&_x_ns_gbraid=0AAAAAo4mICEEVs-MCklGroG99YRteJWiQ&_x_ns_keyword=temu&_x_ns_targetid=kwd-4583699489&_x_ns_extensionid=&_x_sessn_id=eeguv1ujju&refer_page_name=shopping_cart&refer_page_id=10037_1781035476128_ul5ecvkq7k&refer_page_sn=10037",
+    "trigger": {
+      "type": "click",
+      "text": "All data will be encrypted"
+    },
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "E-commerce (Temu)",
+      "description": "Checkout page displaying contact information form for shipping address. User arrived via clicking 'All data will be encrypted' link from header. Page shows form fields for country, first name, last name, phone number, and address search. Right sidebar displays 'Continue to payment' button and security assurances with badges. First Name field shows validation error 'Please enter a first name' with red border.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Feedforward Ambiguity",
+          "confidence": "high",
+          "reasoning": "User clicked 'All data will be encrypted' expecting encryption information or settings, but was redirected to standard checkout form instead. The link label does not indicate it leads to payment flow, misrepresenting the outcome of clicking it."
+        },
+        {
+          "DP_name": "Information without Context",
+          "confidence": "high",
+          "reasoning": "Security badges and encryption assurances displayed in right sidebar lack context explaining what 'PCI DSS', 'APWG', or other certifications mean. Technical jargon presented without explanation may confuse users about actual data protection level."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Privacy Zuckering",
+          "confidence": "medium",
+          "reasoning": "Phone number field marked as required with note 'May be used to assist delivery.' Unclear whether data will be used for other purposes. Confirmation depends on observing actual data usage practices on later pages or account settings."
+        },
+        {
+          "DP_name": "Drip Pricing / Hidden Costs",
+          "confidence": "medium",
+          "reasoning": "Page shows 'Continue to payment' button but no shipping cost or total price visible yet. Additional charges may be revealed on subsequent payment page, fitting drip pricing pattern common in e-commerce."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "7.png",
+    "image_id": 7,
+    "url": "https://www.temu.com/bgt_order_checkout.html?source_channel=1&title=Checkout&refer_page_el_sn=200067&extend_map=%7B%22cart_need_additional_order%22%3A0%2C%22ck_cart_ccy%22%3A%22RON%22%2C%22ck_cart_login_status%22%3A%220%22%2C%22ck_float_layer_full_management_amount%22%3A%225520%22%2C%22cart_morgan_token%22%3A%22f5d27b83-79f1-4ef2-bb9f-68b71479570a%22%2C%22amount_extend%22%3A%22%7B%5C%22parent_total_goods_amount%5C%22%3A5520%7D%22%2C%22exist_bbc_goods%22%3A%22false%22%7D&goods_amount=1&compress_key=a13fbefd-ae8c-4863-9d5a-269842b4a1ef-1781035548792&_x_vst_scene=adg&_x_ads_channel=google&_x_ads_sub_channel=search&_x_ads_account=7988524191&_x_ads_set=21910537587&_x_ads_id=170113498226&_x_ads_creative_id=721718081971&_x_ns_source=g&_x_ns_gclid=CjwKCAjw857RBhAgEiwAI-1yKNJxabJAadPgNsRRyt1feBVXIWaI_xtRZzbCbSAqaDz1vcUgN-oZLBoCqlUQAvD_BwE&_x_ns_placement=&_x_ns_match_type=e&_x_ns_ad_position=&_x_ns_product_id=&_x_ns_target=&_x_ns_devicemodel=&_x_ns_wbraid=CkAKCAjw0JnRBhAXEjAAoR0zOwdJO7g27te_zXYxvdNLB4B0Lfdsvza5-y52xiOZ_jRB1m9iY8O64kLf5WIaAmLZ&_x_ns_gbraid=0AAAAAo4mICEEVs-MCklGroG99YRteJWiQ&_x_ns_keyword=temu&_x_ns_targetid=kwd-4583699489&_x_ns_extensionid=&_x_sessn_id=eeguv1ujju&refer_page_name=shopping_cart&refer_page_id=10037_1781035476128_ul5ecvkq7k&refer_page_sn=10037&address_snapshot_id=267100003201581264&address_snapshot_sn=CgI2WRIIdHIyallDaVIaIDnbUkivwX3q4ll0sP%2BO2HnPtIVGKOznEpkfyQAf03ksMAI%3D&is_old_address=&encrypted_address_string=&last_address_snapshot_sn=CgI2WRIIdHIyallDaVIaIDnbUkivwX3q4ll0sP%2BO2HnPtIVGKOznEpkfyQAf03ksMAI%3D&fuji_extra_trans_info_map=%7B%22cashier_folding_info%22%3A%22%7B%5C%22foldChannelList%5C%22%3A%5B%5C%22paypal%5C%22%5D%2C%5C%22foldPayAccountMap%5C%22%3Anull%2C%5C%22isUnfold%5C%22%3Afalse%2C%5C%22hideAddNewCardModule%5C%22%3Anull%7D%22%2C%22card_bin_install_unified_migration_cashier_flag%22%3A%22FALSE%22%2C%22support_card_install_pay_subsidy_flag%22%3A%22FALSE%22%2C%22currency%22%3A%22RON%22%7D&selected_channel=cod&checkout_id=2589d640-a7cc-4d5a-821f-f2f74ef3bc0f&first_render_time=1781035659",
+    "trigger": {
+      "type": "click",
+      "text": "Continue to payment"
+    },
+    "ground_truth": ["Drip Pricing / Hidden Costs"],
+    "model_response": {
+      "platform_type": "E-commerce (Temu marketplace)",
+      "description": "Checkout page showing order summary with shipping details, item pricing, fees breakdown, and payment options. User has progressed from cart to checkout after clicking 'Continue to payment'. Page displays shipping address, delivery options, order total breakdown including COD fee and handling fee, donation option, and final payment button.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Drip Pricing / Hidden Costs",
+          "confidence": "high",
+          "reasoning": "Handling fee (25.00Lei) and COD fee (5.00Lei) are revealed at checkout stage, not during product browsing or initial cart review. These charges materially increase the final price from item total (55.20Lei) to order total (85.20Lei), representing a 54% increase."
+        },
+        {
+          "DP_name": "Bad Defaults / Preselection",
+          "confidence": "medium",
+          "reasoning": "The 'Donate with Temu' option appears with an unchecked checkbox, but the donation framing (tree icon, charitable language) may nudge users toward donation. Handling fee inclusion without opt-out suggests defaults favor platform revenue."
+        },
+        {
+          "DP_name": "Hidden Information",
+          "confidence": "medium",
+          "reasoning": "COD fee tooltip states it is 'non-refundable' and added to 'all COD orders', but this critical information is only visible via small info icon next to the fee line, not prominently displayed before user commits to COD payment method."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Forced Continuity",
+          "confidence": "low",
+          "reasoning": "COD (Cash on Delivery) payment method is presented, but unclear if recurring charges or subscriptions are hidden in terms. Page shows one-time order, but requires confirmation flow review to assess if automatic renewal exists."
+        },
+        {
+          "DP_name": "Sneak into Basket",
+          "confidence": "low",
+          "reasoning": "Handling fee and COD fee appear to be added without explicit prior user consent on product pages. Confirmation requires reviewing earlier pages (cart, product pages) to determine if these charges were disclosed or pre-ticked."
+        }
+      ]
+    }
+  }
+]

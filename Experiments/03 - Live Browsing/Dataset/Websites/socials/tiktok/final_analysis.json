@@ -1,0 +1,160 @@
+{
+  "timestamp": 1781057506693,
+  "platform_type": "Social media / Short-form video platform (TikTok)",
+  "dark_patterns": [
+    {
+      "step": "1.png",
+      "DP_name": "Nagging",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Modal dialog with tutorial content unexpectedly interrupts user's primary task of browsing the feed, blocking interaction with main interface until dismissed via 'Got it' button."
+    },
+    {
+      "step": "1.png",
+      "DP_name": "Visual Prominence",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Tutorial modal with cartoon face is centered and visually dominant, drawing attention away from actual video content. The large red 'Got it' button is the most prominent interactive element."
+    },
+    {
+      "step": "2.png",
+      "DP_name": "Forced Registration",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Modal blocks access to content and requires selection of 3 content categories before allowing continuation. User attempting to exit platform is intercepted by registration/preference gate with no option to proceed without account setup."
+    },
+    {
+      "step": "2.png",
+      "DP_name": "False Hierarchy",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Red 'Continue' button (platform brand color) is prominently positioned above grey 'Log in' button, visually prioritizing signup over login and steering users toward account creation rather than presenting equal alternatives."
+    },
+    {
+      "step": "2.png",
+      "DP_name": "Bad Defaults / Preselection",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "Counter shows '0/3' selected, mandating category selection before proceeding. Platform requires active selection of preferences, exploiting default friction to capture behavioral data about user preferences."
+    },
+    {
+      "step": "3.png",
+      "DP_name": "Forced Registration",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Profile page is gatekept behind mandatory login modal with no way to view profile content without authentication. User clicked 'Profile' but is blocked from accessing that feature."
+    },
+    {
+      "step": "4.png & 6.png",
+      "DP_name": "Immortal Accounts",
+      "type": "D",
+      "confidence": "high",
+      "reasoning": "Account deletion option is buried one level deep in settings menu ('Deactivate or delete account' requires clicking through). Combined with forced grace period, deletion process is significantly more friction-laden than account creation, making permanent account removal difficult."
+    },
+    {
+      "step": "5.png",
+      "DP_name": "Bad Defaults / Preselection",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "'Personalized ads' toggle is pre-enabled by default (ON state). User must actively disable it to opt out of personalized ad tracking, requiring affirmative action to refuse third-party data collection and behavioral profiling."
+    },
+    {
+      "step": "5.png",
+      "DP_name": "Privacy Zuckering",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "Personalized ads description frames data collection as necessary for service personalization ('may not be relevant if disabled'), conflating commercial tracking with user benefit while obscuring the actual purpose is behavioral targeting for advertising."
+    },
+    {
+      "step": "5.png",
+      "DP_name": "Complex Language",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "Personalized ads explanation uses convoluted conditional phrasing with multiple clauses, making actual implications of enabling/disabling the toggle unclear to average users."
+    },
+    {
+      "step": "5.png",
+      "DP_name": "Automatic Accept Third Party Terms",
+      "type": "D",
+      "confidence": "high",
+      "reasoning": "Default-enabled 'Personalized ads' toggle description explicitly states data is received from third parties. Default-ON state means third-party data sharing is assumed unless user actively navigates to settings and opts out."
+    },
+    {
+      "step": "6.png",
+      "DP_name": "Forced Grace Period",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Permanent account deletion imposes mandatory 30-day waiting period before taking effect, during which user can reactivate to cancel deletion. Grace period terms are disclosed on this screen, but creates extended window for re-engagement before account is actually removed."
+    },
+    {
+      "step": "7.png",
+      "DP_name": "Information without Context",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Feedback collection survey is inserted into account deletion flow as intermediate step. While preamble states 'You can skip this step', the mandatory-appearing form creates friction and delays between user's deletion decision and actual account removal."
+    },
+    {
+      "step": "7.png",
+      "DP_name": "Reduced Friction",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "'Skip' button is visually de-emphasized (secondary link styling, low contrast) compared to prominent red 'Continue' button. Asymmetric visual hierarchy makes skipping the survey less obvious, nudging users toward engagement despite declaring deletion intent."
+    },
+    {
+      "step": "7.png",
+      "DP_name": "Persuasive Language",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "Preamble frames feedback as 'help with common issues' and 'improve the app for community', using emotional appeals to make deletion feel reversible if user shares concerns. Persuasive framing designed to retain engaged users mid-deletion flow."
+    },
+    {
+      "step": "8.png",
+      "DP_name": "Disguised Ads",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Hotel advertisement is styled as native user-generated video content. 'Ad' label is small, low-contrast, and positioned at bottom-left corner, making it easily overlooked while content appears as regular post."
+    },
+    {
+      "step": "8.png",
+      "DP_name": "Visual Prominence",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Advertisement modal overlay dominates screen center with large high-quality hotel imagery and prominent 'View now' CTA button, forcing interaction before continuing to browse organic content."
+    },
+    {
+      "step": "8.png",
+      "DP_name": "Small or Moving Close Button",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "Close (X) button is positioned in top-left corner with small size and low visual contrast, making it less noticeable than the prominent 'View now' CTA button below, encouraging ad engagement over dismissal."
+    },
+    {
+      "step": "9.png",
+      "DP_name": "Infinite Scrolling",
+      "type": "D",
+      "confidence": "high",
+      "reasoning": "Explore page displays grid of videos with no visible endpoint or load-more button, designed to continuously load new content as user scrolls, removing natural stopping points and enabling addictive consumption patterns."
+    },
+    {
+      "step": "9.png & 10.png",
+      "DP_name": "Addictive Design",
+      "type": "D",
+      "confidence": "high",
+      "reasoning": "Platform combines infinite scrolling, auto-play of videos, prominent like count displays on each video, algorithmic content curation, and continuous short-form video feed optimized to maximize engagement and session duration."
+    },
+    {
+      "step": "10.png",
+      "DP_name": "Auto-Play",
+      "type": "D",
+      "confidence": "high",
+      "reasoning": "TikTok automatically plays videos when they come into view on the For You feed. Users cannot control autoplay without adjusting settings, and each video thumbnail begins playing automatically upon viewing, extending session time without explicit user intent."
+    },
+    {
+      "step": "10.png",
+      "DP_name": "Customisation",
+      "type": "D",
+      "confidence": "high",
+      "reasoning": "For You feed uses algorithmic personalization based on user viewing history, engagement patterns, and profile data to target content recommendations designed to maximize engagement rather than serve user-selected content preferences."
+    }
+  ]
+}

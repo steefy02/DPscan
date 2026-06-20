@@ -1,0 +1,231 @@
+[
+  {
+    "image_name": "1.png",
+    "image_id": 1,
+    "url": "https://www.duolingo.com/learn",
+    "trigger": null,
+    "ground_truth": ["Addictive Design", "Fear of Missing Out"],
+    "model_response": {
+      "platform_type": "Educational gamification platform (language learning app)",
+      "description": "Main lesson screen showing 'Discuss food and drink' module with completion progress (checkmarks in gold circles), achievement rewards (treasure chests), and leaderboard/daily quest sidebars. The interface uses bright yellow, green, and blue colors with cartoon mascot. Right sidebar displays leaderboard status showing user ranked #18 in Gold League, daily quests with progress bars (0/10 XP), and footer navigation links.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Positive or Negative Framing",
+          "confidence": "high",
+          "reasoning": "Leaderboard message 'Better luck next time!' with demotion message 'You finished #18 and dropped down to the Gold League' uses negative emotional framing to create disappointment, pressuring user to engage more to recover status rather than neutral achievement reporting."
+        },
+        {
+          "DP_name": "Addictive Design",
+          "confidence": "high",
+          "reasoning": "Combination of multiple engagement mechanics: daily quests with progress tracking (0/10), leaderboard rankings with competitive pressure, achievement badges, and checkmark completion tokens create continuous reward loops designed to maintain recurring engagement and session frequency."
+        },
+        {
+          "DP_name": "Fear of Missing Out",
+          "confidence": "medium",
+          "reasoning": "Leaderboard demotion and 'daily quests' emphasize time-limited and competitive elements, creating FOMO pressure to maintain rank and complete daily objectives before resetting, pressuring regular return visits."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Reduced Friction",
+          "confidence": "medium",
+          "reasoning": "Right sidebar highlights leaderboards and daily quests prominently while main lesson content is centered. If progression to harder lessons or paid content requires more steps than accessing competitive/reward mechanics, friction imbalance would be confirmed on subsequent navigation."
+        },
+        {
+          "DP_name": "Grinding",
+          "confidence": "medium",
+          "reasoning": "Daily quest shows '0/10' progress indicator with small XP reward. If core content progression requires repetitive daily quest completion beyond actual lesson learning, this suggests deliberately disproportionate effort-to-reward ratio pressuring monetization."
+        },
+        {
+          "DP_name": "Playing by Appointment",
+          "confidence": "medium",
+          "reasoning": "Daily quests are time-gated mechanics. If missing daily window results in forfeited rewards or rank penalties, this creates compulsive return-on-schedule obligation beyond natural learning intervals."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "2.png",
+    "image_id": 2,
+    "url": "https://www.duolingo.com/shop",
+    "trigger": {
+      "type": "click",
+      "text": "GO TO SHOP"
+    },
+    "ground_truth": ["Intermediate Currency", "Fear of Missing Out", "Visual Prominence"],
+    "model_response": {
+      "platform_type": "Gamified language learning application (Duolingo)",
+      "description": "Homepage showing subscription prompt overlay. User has free Super preview ending in 1 day. Prominent 'GET SUPER DUOLINGO' button displayed. Right sidebar shows gems currency (355 available), leaderboards link, and daily quests. Left sidebar contains navigation icons for different language lessons and features. Footer has links to About, Blog, Store, Efficacy, Careers, Investors, Terms, and Privacy.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Forced Continuity",
+          "confidence": "high",
+          "reasoning": "Subscription prompt states free Super preview ends in 1 day with high-prominence 'GET SUPER DUOLINGO' button. Implies automatic charging after free trial unless user explicitly subscribes or declines, without clear information about cancellation mechanics."
+        },
+        {
+          "DP_name": "Intermediate Currency",
+          "confidence": "high",
+          "reasoning": "Virtual 'gems' currency displayed prominently (355 shown in top right), with 'GO TO SHOP' link to purchase more. Users spend gems instead of real money, abstracting true monetary value of transactions."
+        },
+        {
+          "DP_name": "Fear of Missing Out",
+          "confidence": "high",
+          "reasoning": "Countdown timer '1 day' on free trial creates urgency. Combined with 'Super benefits' framing and prominent subscription button, pressures immediate action without reflection."
+        },
+        {
+          "DP_name": "Visual Prominence",
+          "confidence": "high",
+          "reasoning": "Large modal overlay with gradient background, bright colored character mascot, and white 'GET SUPER DUOLINGO' button dominates screen center. Subscription offer given far greater visual weight than other interface elements."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Roach Motel / Immortal Accounts",
+          "confidence": "medium",
+          "reasoning": "Prominent subscription marketing and virtual currency system suggest potential difficulty canceling or deleting account. Must verify if cancellation process is equally easy as subscription signup."
+        },
+        {
+          "DP_name": "Grinding",
+          "confidence": "medium",
+          "reasoning": "Daily Quests shown as '0/10' and Streak Freeze item purchasable with premium currency suggests game mechanics designed to encourage repeated engagement and potentially incentivize spending to bypass effort."
+        },
+        {
+          "DP_name": "Playing by Appointment",
+          "confidence": "medium",
+          "reasoning": "Streak system and Daily Quests interface suggest time-gated rewards requiring specific engagement windows. Must confirm if missing windows results in forfeited progress/streaks."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "3.png",
+    "image_id": 3,
+    "url": "https://www.duolingo.com/quests",
+    "trigger": {
+      "type": "click",
+      "text": "Quests"
+    },
+    "ground_truth": ["Cuteness", "Playing by Appointment", "Grinding"],
+    "model_response": {
+      "platform_type": "Gamified Learning/Educational Platform",
+      "description": "Landing page for 'Quests' section showing daily quest progression, monthly achievement badges, and a welcome-back message with a mascot character. The page displays a locked quest section with 'More quests unlock soon' message. Left sidebar contains navigation icons. Top right shows currency/achievement counters.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Cuteness",
+          "confidence": "high",
+          "reasoning": "Large, endearing mascot character (green owl with big eyes) prominently featured in welcome banner with sparkling visual effects, designed to create emotional attachment and trust that may influence user engagement decisions."
+        },
+        {
+          "DP_name": "Playing by Appointment",
+          "confidence": "high",
+          "reasoning": "Daily Quests section displays '1 HOUR' timer, indicating time-limited reward windows that require users to return at specific times to claim rewards, creating compulsive engagement obligations tied to platform schedules."
+        },
+        {
+          "DP_name": "Grinding",
+          "confidence": "medium",
+          "reasoning": "Progress bar shows '0/10' for 'Earn 10 XP' quest with locked subsequent quests ('More quests unlock soon'), suggesting deliberate gating of content and grinding mechanics to encourage repeated engagement or in-app purchases."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Addictive Design",
+          "confidence": "high",
+          "reasoning": "Multiple engagement vectors visible: daily time-limited quests, monthly badge achievement system, XP progression mechanics, and locked content gates. Pattern suggests structured variable rewards designed to encourage compulsive return visits."
+        },
+        {
+          "DP_name": "Pay-to-Play",
+          "confidence": "medium",
+          "reasoning": "Locked quest section with 'More quests unlock soon' suggests progression gating. Need to verify whether unlocking requires payment, time-waiting, or free progression to assess if this is payment-walled progression."
+        },
+        {
+          "DP_name": "Forced Continuity",
+          "confidence": "low",
+          "reasoning": "Top-right displays currency/gem counters (355 shown) and subscription-like badges, suggesting possible automatic recurring charges. Need to verify in account/payment settings whether this platform has auto-renewing subscriptions."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "4.png",
+    "image_id": 4,
+    "url": "https://www.duolingo.com/settings/account",
+    "trigger": {
+      "type": "click",
+      "text": "SETTINGS"
+    },
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "Educational/Language Learning (Duolingo)",
+      "description": "This is a Preferences/Settings page for Duolingo showing lesson experience controls, appearance settings, and language-specific options. The right sidebar displays navigation to Account, Subscription, and Support sections. All toggle switches visible (Sound effects, Animations, Motivational messages, Listening exercises, Show pronunciation) are enabled (blue, switched right). Dark mode is set to 'SYSTEM DEFAULT'. The page allows customization of the learning experience through various toggles and options.",
+      "dark_patterns_found": false,
+      "detections": [],
+      "suspicions": [
+        {
+          "DP_name": "Privacy Maze",
+          "confidence": "low",
+          "reasoning": "Privacy settings are accessible from this page but appear as a separate menu item in the right sidebar rather than integrated with other preference categories, potentially indicating they are buried under a non-obvious navigation path that users might overlook."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "5.png",
+    "image_id": 5,
+    "url": "https://www.duolingo.com/settings/privacy",
+    "trigger": {
+      "type": "click",
+      "text": "Privacy settings"
+    },
+    "ground_truth": ["Bad Defaults / Preselection"],
+    "model_response": {
+      "platform_type": "Educational/Language Learning (Duolingo)",
+      "description": "Privacy settings page for Duolingo showing three privacy control toggles: 'Make my profile public' (ON), 'Personalized ads' (ON), and 'Friend Streaks' (ON). All toggles are currently enabled (blue). A 'SAVE CHANGES' button is present but appears disabled/greyed out. Right sidebar shows Account, Subscription, and Support sections with various menu options.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Bad Defaults / Preselection",
+          "confidence": "high",
+          "reasoning": "All three privacy settings ('Make my profile public', 'Personalized ads', 'Friend Streaks') are toggled ON by default. Each setting involves data sharing or privacy reduction that benefits the platform, requiring users to actively opt out rather than opt in."
+        }
+      ],
+      "suspicions": []
+    }
+  },
+  {
+    "image_name": "6.png",
+    "image_id": 6,
+    "url": "https://www.duolingo.com/settings/profile",
+    "trigger": {
+      "type": "click",
+      "text": "Profile"
+    },
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "Educational language learning platform (Duolingo)",
+      "description": "User profile/account settings page displaying personal information (name, username, email), password fields, account preferences in right sidebar, subscription details, and account management options including DELETE MY ACCOUNT at bottom.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "False Hierarchy",
+          "confidence": "high",
+          "reasoning": "DELETE MY ACCOUNT link is displayed in red text at the bottom of the page, visually emphasized through color contrast against the neutral grey text of other options like EXPORT MY DATA above it, making account deletion appear more prominent and actionable than it should be relative to other account management functions."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Immortal Accounts",
+          "confidence": "medium",
+          "reasoning": "DELETE MY ACCOUNT option is present and visible, but positioned at the bottom of the page after other settings. Need to verify if clicking this link leads to actual account deletion or if it triggers a difficult multi-step process, deactivation instead of deletion, or requires contacting support."
+        },
+        {
+          "DP_name": "Forced Grace Period",
+          "confidence": "medium",
+          "reasoning": "DELETE MY ACCOUNT link is visible on profile page, but no grace period terms or warning about mandatory waiting periods are displayed here. Need to verify whether deletion is immediate or if a grace period is imposed after clicking the link."
+        }
+      ]
+    }
+  }
+]

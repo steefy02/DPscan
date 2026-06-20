@@ -1,0 +1,223 @@
+[
+  {
+    "image_name": "1.png",
+    "image_id": 1,
+    "url": "https://www.facebook.com/",
+    "trigger": null,
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "Social Media (Facebook)",
+      "description": "Facebook home feed page showing user posts, stories, and right sidebar with birthday notifications and contacts. The main feed displays a post from Mihaela Bunaciu with a team photo. Dark mode interface with typical Facebook layout.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Activity Message",
+          "confidence": "high",
+          "reasoning": "The notification 'Iasmina Gavrilita's birthday is today' with a gift icon in the Birthdays section exploits social obligation and the bandwagon effect, nudging engagement with that contact on their birthday."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Addictive Design",
+          "confidence": "medium",
+          "reasoning": "The feed displays multiple stories and auto-playing content mechanisms (carousel of stories with navigation arrows). The infinite scroll capability combined with variable content rewards suggests engagement optimization. Needs observation across pages to confirm."
+        },
+        {
+          "DP_name": "Customisation",
+          "confidence": "medium",
+          "reasoning": "The contacts sidebar, story recommendations, and birthday notifications appear personalized based on user data. Need to observe whether recommendations are tailored to vulnerabilities or engagement metrics rather than user intent."
+        },
+        {
+          "DP_name": "Auto-Play",
+          "confidence": "low",
+          "reasoning": "Video content is visible in the feed. Need to observe whether videos auto-play when scrolled into view without user interaction."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "2.png",
+    "image_id": 2,
+    "url": "https://www.facebook.com/friends",
+    "trigger": {
+      "type": "click",
+      "text": "Friends"
+    },
+    "ground_truth": ["False Hierarchy", "Activity Message"],
+    "model_response": {
+      "platform_type": "Social Media (Facebook)",
+      "description": "Facebook Friends page showing Friend Requests section with pending requests from multiple users, each with Confirm/Remove buttons. Left sidebar displays Friends navigation menu with options like Home, Friend requests, Suggestions, All friends, Birthdays, and Custom lists. New friends section shows a notification that 'Andrei Oprescu accepted your friend request' from a week ago.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "False Hierarchy",
+          "confidence": "high",
+          "reasoning": "Confirm button is bright blue, large, and prominently placed above the darker Remove button. The visual emphasis guides users toward accepting requests rather than presenting both options with equal prominence."
+        },
+        {
+          "DP_name": "Activity Message",
+          "confidence": "high",
+          "reasoning": "Friend request cards display 'Followed by 2.5K' and '8 mutual friends' metrics, exploiting social proof and bandwagon effect to encourage accepting requests from popular users."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Friend Spam",
+          "confidence": "medium",
+          "reasoning": "The prominence of friend request handling and ease of confirming requests raises suspicion that the platform may later leverage accepted connections for sending unsolicited messages or unwanted content in users' names."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "3.png",
+    "image_id": 3,
+    "url": "https://www.facebook.com/marketplace",
+    "trigger": null,
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "Facebook Marketplace",
+      "description": "This is a Facebook Marketplace browsing page showing a grid of product listings (clothing and accessories) with prices in Romanian lei (lei). The left sidebar contains navigation options including Browse all, Notifications, Marketplace access, Buying/Selling sections, a 'Create new listing' button, location filter (Cluj-Napoca, Within 65 km), and product categories (Vehicles, Property Rentals, Apparel). The main content area displays product cards with images, titles, prices, and locations. A 'Just listed' badge appears on one item in the bottom left.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Activity Message",
+          "confidence": "high",
+          "reasoning": "The 'Just listed' badge on a product listing at bottom left creates social proof by indicating recent activity, exploiting the bandwagon effect to suggest the item is current and desirable without providing context about actual demand."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Reduced Friction",
+          "confidence": "medium",
+          "reasoning": "The 'Create new listing' button is prominently positioned and easily accessible in the sidebar, suggesting the platform prioritizes seller actions. Would need to compare against friction for buyer actions like filtering, messaging sellers, or completing purchases to confirm."
+        },
+        {
+          "DP_name": "Customisation",
+          "confidence": "low",
+          "reasoning": "The marketplace displays filtered products based on location (Cluj-Napoca). If this filtering is powered by personalized data collection beyond stated preferences, it could constitute customisation, but current view does not provide sufficient evidence to confirm."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "4.png",
+    "image_id": 4,
+    "url": "https://www.facebook.com/",
+    "trigger": {
+      "type": "click",
+      "text": "Notifications, 14 unread"
+    },
+    "ground_truth": ["False Hierarchy"],
+    "model_response": {
+      "platform_type": "Social Media",
+      "description": "Facebook home feed with notifications panel open on the right. The notifications panel displays push notification settings with a prominent 'Turn on' button and a secondary 'Not now' button, along with a list of notifications below. The main feed shows a post from a community group and story thumbnails.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "False Hierarchy",
+          "confidence": "high",
+          "reasoning": "The 'Turn on' button for push notifications is displayed in bright blue with high visual prominence and contrast, while 'Not now' is rendered in neutral grey. This creates unequal visual weight despite being equally available options, steering users toward enabling notifications."
+        },
+        {
+          "DP_name": "Nagging",
+          "confidence": "medium",
+          "reasoning": "A persistent push notification settings prompt appears in the notifications panel with messaging 'Your push notifications are off' and 'Turn on notifications to stay connected', unsolicited interruption of the user's notification browsing task designed to pressure re-engagement."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Addictive Design",
+          "confidence": "medium",
+          "reasoning": "The notifications panel lists various social engagement triggers (birthdays, comments, social invitations) and the push notification prompt aims to enable constant contact. Later pages would confirm if notifications are used to drive compulsive return visits."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "5.png",
+    "image_id": 5,
+    "url": "https://www.facebook.com/settings",
+    "trigger": null,
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "Social Media (Facebook)",
+      "description": "Facebook Settings & Privacy page displaying account settings, tools, resources, and preferences. Left sidebar contains navigation menu with sections for 'Your account', 'Tools and resources', and 'Preferences'. Main content area shows 'Find the setting you need' search interface and 'Most visited settings' with four card tiles: Information use for Facebook experiences, Blocking, Activity log, and Dark mode. The page appears to be a settings hub/dashboard.",
+      "dark_patterns_found": false,
+      "detections": [],
+      "suspicions": [
+        {
+          "DP_name": "Privacy Maze",
+          "confidence": "medium",
+          "reasoning": "Settings page structure with multiple nested categories (Accounts Center, Tools and resources, Preferences, Your account) suggests deep layering. Must verify if privacy controls are deeply buried across multiple clicks or accessible directly."
+        },
+        {
+          "DP_name": "Hidden Information",
+          "confidence": "low",
+          "reasoning": "Left sidebar navigation uses small text descriptions under category headings. Need to check if important privacy options are de-emphasized or require navigation to be discoverable."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "6.png",
+    "image_id": 6,
+    "url": "https://accountscenter.facebook.com/password_and_security",
+    "trigger": {
+      "type": "click",
+      "text": "Password and security"
+    },
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "Meta Accounts Center (Account Settings/Security Management)",
+      "description": "This is a Meta Accounts Center page showing password and security settings. The left sidebar displays account settings categories, and the main content area shows the 'Password and security' section with subsections for 'Login & recovery' and 'Security checks'. The page includes options like 'Change password', 'Two-factor authentication', 'Saved login', 'Passkey', 'Where you're logged in', 'Recent emails', and 'Security Checkup'. A close button (X) is visible in the top right corner.",
+      "dark_patterns_found": false,
+      "detections": [],
+      "suspicions": [
+        {
+          "DP_name": "Immortal Accounts",
+          "confidence": "low",
+          "reasoning": "The page displays multiple security and account management options but no visible 'Delete Account' or 'Close Account' option. Cannot confirm from this page alone—need to verify whether deletion option exists elsewhere (under 'Manage accounts' or another section)."
+        },
+        {
+          "DP_name": "Privacy Maze",
+          "confidence": "low",
+          "reasoning": "Account settings are split across multiple sidebar categories ('Your information and permissions', 'Ad preferences', 'Subscriptions', 'Manage accounts'). Privacy-related controls may be scattered across multiple pages, requiring extensive navigation."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "7.png",
+    "image_id": 7,
+    "url": "https://accountscenter.facebook.com/info_and_permissions",
+    "trigger": {
+      "type": "click",
+      "text": "Your information and permissions"
+    },
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "Social media / technology conglomerate (Meta)",
+      "description": "Meta Accounts Center settings page focused on 'Your information and permissions'. Left sidebar shows account settings navigation menu. Main content area displays privacy and data control options including Export your information, Access your information, Search history, Your activity off Meta technologies, App connections, Manage cookies, and Identity confirmation. Dark theme with white text on dark background.",
+      "dark_patterns_found": false,
+      "detections": [],
+      "suspicions": [
+        {
+          "DP_name": "Privacy Maze",
+          "confidence": "medium",
+          "reasoning": "Privacy controls are distributed across multiple nested menu items (Export, Access, Search history, Activity off Meta, App connections, Manage cookies, Identity confirmation). Each appears to require additional navigation clicks to access actual controls, potentially making privacy settings labyrinthine to navigate and modify."
+        },
+        {
+          "DP_name": "Hidden Information",
+          "confidence": "medium",
+          "reasoning": "The page displays options with only brief labels and right-facing arrows, suggesting expandable or nested content. Actual privacy settings and current preferences appear hidden behind these expandable sections, requiring additional clicks to reveal."
+        },
+        {
+          "DP_name": "Information without Context",
+          "confidence": "low",
+          "reasoning": "Items like 'Your activity off Meta technologies' and 'App connections' use broad terminology without explaining what information is actually collected or how it is used, requiring user to click through to understand the scope of data involved."
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,83 @@
+{
+  "timestamp": 1781041455837,
+  "platform_type": "News/Media with Subscription Service",
+  "dark_patterns": [
+    {
+      "step": "1.png",
+      "DP_name": "Privacy Zuckering",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Right column requests broad consent for data sharing with 1,248 partners framed as necessary for service access, when data collection extends far beyond technical requirements for content delivery."
+    },
+    {
+      "step": "1.png",
+      "DP_name": "Trick Questions",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Conditional framing states 'If you withdraw consent...you will stop having access unless you consent again or purchase,' creating false choice linking content access to advertising consent when the site could function without personalization."
+    },
+    {
+      "step": "1.png",
+      "DP_name": "Complex Language",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "Privacy disclosures use dense legal jargon with nested clauses ('1,248 partners', 'legitimate interests', 'unique IDs', 'geolocation data'), making informed decision-making difficult for average users."
+    },
+    {
+      "step": "1.png",
+      "DP_name": "Reduced Friction",
+      "type": "D",
+      "confidence": "medium",
+      "reasoning": "Accept button on free path with tracking requires minimal friction (immediate access), while Reject and Purchase requires additional friction (payment process). Asymmetry intentionally lowers friction for platform-preferred data consent path."
+    },
+    {
+      "step": "2.png",
+      "DP_name": "Persuasive Language",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Headlines use emotionally charged, sensationalist wording with capitalization ('BANNED', 'desperate dash', 'wild sex claim') designed to provoke emotional response and clicks rather than neutral reporting."
+    },
+    {
+      "step": "2.png",
+      "DP_name": "Visual Prominence",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Left column headlines rendered in large, bold blue text with heavy visual weight, dominating layout and directing user focus toward sensationalist content over balanced reporting."
+    },
+    {
+      "step": "2.png",
+      "DP_name": "Activity Message",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "Comment and share counts ('9 comments', '24 comments', '568 comments') displayed prominently beneath headlines, exploiting bandwagon effect to suggest high engagement validates story importance."
+    },
+    {
+      "step": "2.png",
+      "DP_name": "Addictive Design",
+      "type": "D",
+      "confidence": "medium",
+      "reasoning": "Combination of sensationalist headlines, emotional language, testimonials styled as stories, and visible engagement metrics creates continuous engagement loop designed to extend session duration beyond user intent."
+    },
+    {
+      "step": "3.png",
+      "DP_name": "Forced Registration",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Subscription paywall blocks access to article content with 'Subscribe to continue reading' banner positioned centrally, preventing engagement with freely-displayed content and forcing registration or payment."
+    },
+    {
+      "step": "3.png",
+      "DP_name": "Reference Pricing",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "'First month free then just 99p/month' presented without market context or previous price comparison, creating perception of value without demonstrating genuine discount."
+    },
+    {
+      "step": "3.png",
+      "DP_name": "Forced Continuity",
+      "type": "D",
+      "confidence": "medium",
+      "reasoning": "'First month free then just 99p/month' offer indicates automatic renewal after trial period. Lack of visible warning or reminder about first charge on paywall suggests continuation auto-converts without explicit warning."
+    }
+  ]
+}

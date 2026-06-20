@@ -1,0 +1,457 @@
+[
+  {
+    "image_name": "1.png",
+    "image_id": 1,
+    "url": "https://www.reddit.com/r/reddit/wiki/index/",
+    "trigger": null,
+    "ground_truth": ["False Hierarchy"],
+    "model_response": {
+      "platform_type": "Social media / Community forum (Reddit)",
+      "description": "Landing page for r/reddit subreddit displaying community information and recent posts, with a cookie consent modal overlay prominently displayed. The modal presents cookie preferences with two action buttons: 'Reject Optional Cookies' (grey/neutral styling) and 'Accept All' (bright blue, high contrast). The page shows typical Reddit interface elements including navigation, search bar, and login option.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "False Hierarchy",
+          "confidence": "high",
+          "reasoning": "The 'Accept All' button is rendered in bright blue with high contrast and visual prominence, while 'Reject Optional Cookies' uses muted grey styling. This creates asymmetric visual weight favoring the acceptance of all cookies, guiding users toward the platform-preferred option."
+        },
+        {
+          "DP_name": "Bad Defaults / Preselection",
+          "confidence": "medium",
+          "reasoning": "The cookie modal frames 'Accept All' as the primary action through visual design prominence. While not technically preselected, the visual hierarchy strongly nudges users toward accepting all cookies without careful deliberation."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Privacy Zuckering",
+          "confidence": "medium",
+          "reasoning": "The modal lists three essential purposes (operational, fraud prevention, usage monitoring) but then states 'If you choose Accept All' for additional purposes including personalization and ad measurement. Should verify whether the additional uses are necessary for the service or primarily for commercial benefit."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "2.png",
+    "image_id": 2,
+    "url": "https://www.reddit.com/",
+    "trigger": {
+      "type": "click",
+      "text": "What the actual hell?\nr/Instagram\n•\nacum 15 h\nWhat the actual hell?"
+    },
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "Social media (Reddit)",
+      "description": "Reddit feed page showing a post from r/YOI subreddit. User has viewed a post displaying an image with navigation arrows, voting buttons, comment count, and share options. The page includes header navigation, search bar, and notification icons. Footer contains Reddit legal links and language selector.",
+      "dark_patterns_found": false,
+      "detections": [],
+      "suspicions": [
+        {
+          "DP_name": "Infinite Scrolling",
+          "confidence": "medium",
+          "reasoning": "Reddit feed typically employs infinite scroll mechanism. While not visibly active in this static view, the feed structure and absence of pagination controls suggest continuous content loading pattern is likely implemented."
+        },
+        {
+          "DP_name": "Auto-Play",
+          "confidence": "low",
+          "reasoning": "Image galleries on Reddit often auto-advance through carousel content. The visible left/right navigation arrows suggest gallery functionality that could potentially auto-rotate, though not confirmed on this static screen."
+        },
+        {
+          "DP_name": "Addictive Design",
+          "confidence": "low",
+          "reasoning": "Voting buttons, comment counts, and share functionality are designed to encourage engagement loops. The combination of social feedback mechanisms and infinite scroll (if present) could constitute addictive design pattern when observed across user interactions."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "3.png",
+    "image_id": 3,
+    "url": "https://www.reddit.com/",
+    "trigger": {
+      "type": "click",
+      "text": "Restrânge navigarea"
+    },
+    "ground_truth": ["Reference Pricing", "Disguised Ads"],
+    "model_response": {
+      "platform_type": "Social Media / Content Aggregation",
+      "description": "Reddit-like social media platform showing a product promotion post from r/BrevilleRomania. The post displays an air fryer product with a discount label ('38% reducere') and promotional text in Romanian. The post includes engagement metrics (177 upvotes, 4 comments), a 'Distribuie' (share) button, and a 'Cumpără acum' (Buy Now) call-to-action button at the bottom right of the product image. The interface uses dark theme with user profile picture, moderator badge, and standard social media interaction elements.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Reference Pricing",
+          "confidence": "high",
+          "reasoning": "Product displays struck-through original price (RON 299.99) alongside discounted price (RON 799.99 appears to be current). Label '38% reducere' (38% discount) claims significant reduction without showing original price reference clearly, making discount verification difficult."
+        },
+        {
+          "DP_name": "Activity Message",
+          "confidence": "medium",
+          "reasoning": "Post displays engagement metrics (177 upvotes, 4 comments) prominently, exploiting bandwagon effect to create impression of social validation and competitive interest in the promoted product."
+        },
+        {
+          "DP_name": "Pressured Selling",
+          "confidence": "medium",
+          "reasoning": "'Cumpără acum' (Buy Now) button is prominently positioned and visually emphasized in the product card, steering users toward immediate purchase through visual prominence rather than neutral product information."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Disguised Ads",
+          "confidence": "high",
+          "reasoning": "Post appears in user's feed with 'Promovat' (Promoted) label but styled as regular user-generated content from r/BrevilleRomania. Difficult to distinguish from organic posts; requires checking whether this is genuinely community-posted or platform-injected advertising."
+        },
+        {
+          "DP_name": "Sneak into Basket",
+          "confidence": "low",
+          "reasoning": "Clicking 'Cumpără acum' may lead to checkout flow with pre-ticked options or hidden charges. Need to observe subsequent pages to confirm whether additional items or fees are introduced without explicit consent."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "4.png",
+    "image_id": 4,
+    "url": "https://www.reddit.com/",
+    "trigger": null,
+    "ground_truth": ["Reference Pricing"],
+    "model_response": {
+      "platform_type": "Social media / Community forum (Reddit)",
+      "description": "Reddit feed page displaying user-generated content posts. The page shows a product listing at the top with a price comparison (struck-through original price vs. discounted current price), followed by community posts with engagement metrics. The interface includes navigation elements, search bar, and user interactions (upvote, comments, share buttons). Language is Romanian.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Reference Pricing",
+          "confidence": "high",
+          "reasoning": "At the top of the feed, a product displays struck-through price (RON1,299.99) alongside a lower current price (RON799.99) in green, creating the visual impression of a significant discount without evidence that the higher price was the genuine prior selling price."
+        }
+      ],
+      "suspicions": []
+    }
+  },
+  {
+    "image_name": "5.png",
+    "image_id": 5,
+    "url": "https://www.reddit.com/",
+    "trigger": null,
+    "ground_truth": ["Disguised Ads", "Visual Prominence"],
+    "model_response": {
+      "platform_type": "Social media / Content aggregator (Reddit)",
+      "description": "Reddit Romanian homepage showing a job listing post from r/RoMunca. The post contains a job card/advertisement for a 'Sales Representative' position at 'Perfect Home Cleaning S.R.L.' in Timișoara with a salary range of 3000-6999 RON/month. The card features an orange 'Aplică rapid' (Apply quickly) button. Below this is a promotional post from u/AMDOfficial marked as 'Promovat' (Promoted). The page contains typical Reddit UI elements including vote counts, comment counts, share buttons, and a dark theme.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Disguised Ads",
+          "confidence": "high",
+          "reasoning": "The job listing card appears as a native Reddit post but is visually distinct from regular text posts, resembling an embedded advertisement. It contains a company logo, structured data, and a prominent orange call-to-action button ('Aplică rapid'), styled to resemble a native ad or sponsored content rather than user-generated content."
+        },
+        {
+          "DP_name": "Visual Prominence",
+          "confidence": "high",
+          "reasoning": "The orange 'Aplică rapid' button is highly salient compared to typical Reddit interface elements. Its large size, bright color, and rounded shape make it visually dominant and designed to draw clicks, directing user attention away from organic content to the application action."
+        },
+        {
+          "DP_name": "Pressured Selling",
+          "confidence": "medium",
+          "reasoning": "The button text 'Aplică rapid' (Apply quickly) uses urgency framing. The word 'rapid' (quickly) is designed to create implicit pressure to act immediately without deliberation, exploiting time-pressure bias to drive applications."
+        }
+      ],
+      "suspicions": []
+    }
+  },
+  {
+    "image_name": "6.png",
+    "image_id": 6,
+    "url": "https://www.reddit.com/r/robursa/comments/1tygig7/bitcoin_creste_masiv_pe_piata_australiana/",
+    "trigger": {
+      "type": "click",
+      "text": "Bitcoin creste masiv pe piata australiana\nr/robursa\n•\nacum 4 zile\n•\n\nSimilar cu r/Romania\n\nBitcoin c"
+    },
+    "ground_truth": ["Disguised Ads"],
+    "model_response": {
+      "platform_type": "Social media / Discussion forum (Reddit)",
+      "description": "This is a subreddit feed page (r/robursa - Romanian Bitcoin/crypto discussion community) displaying a thread and its comments. The page shows several user comments and a sponsored post from u/NinjaKitchenRo marked as 'Promovat' (Promoted). The interface is in Romanian. Key elements include: voting buttons (upvote/downvote arrows with counts), comment options (Răspunde/Reply, Premiază/Award, Distribuie/Share), user avatars, timestamps, and a sponsored product advertisement for Ninja Luxe Café equipment with images and a 'Cumpără acum' (Buy now) call-to-action button.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Disguised Ads",
+          "confidence": "high",
+          "reasoning": "The sponsored post from u/NinjaKitchenRo is marked 'Promovat' but is visually formatted identically to organic user comments, featuring the same layout, typography, and interaction buttons. The promotional nature is de-emphasized, making it difficult to distinguish from editorial content at first glance."
+        }
+      ],
+      "suspicions": []
+    }
+  },
+  {
+    "image_name": "7.png",
+    "image_id": 7,
+    "url": "https://www.reddit.com/settings/",
+    "trigger": null,
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "Social media / Community platform (Reddit)",
+      "description": "Settings page showing user account configuration options including profile, privacy, preferences, notifications, email settings, and account management. The page displays various toggles, buttons, and navigation links organized into sections: Generale (General), Autorizarea contului (Account Authorization), Aplicatii (Applications), Reddit Premium, and Setări avansate (Advanced Settings). Language is Romanian. Notable elements: Google and Apple authentication options with Deconectează (Disconnect) and Conectează (Connect) buttons; two-factor authentication toggle; Reddit Premium section with 'Obțíne versiunea Premium' (Get Premium version) button; 'Sterge contul' (Delete account) option at the bottom.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Information without Context",
+          "confidence": "medium",
+          "reasoning": "The 'Sterge contul' (Delete account) option is buried at the bottom under 'Setări avansate' (Advanced Settings) rather than prominently displayed in the main account management area, making account deletion practically undiscoverable for users seeking to delete their account."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Immortal Accounts",
+          "confidence": "medium",
+          "reasoning": "Account deletion option exists but is deeply buried in Advanced Settings. Need to verify the deletion flow to confirm whether it is genuinely functional or replaced by deactivation, and whether deletion actually removes data or merely hides the account."
+        },
+        {
+          "DP_name": "Forced Grace Period",
+          "confidence": "low",
+          "reasoning": "The presence of a delete account option raises the question of whether deletion is immediate or subject to a mandatory waiting period. This would need to be confirmed by accessing the deletion flow."
+        },
+        {
+          "DP_name": "Privacy Maze",
+          "confidence": "low",
+          "reasoning": "Privacy-related settings span multiple tabs (Confidențialitate, Preferințe, Notificări) and sections. The extent of navigation required to exercise privacy controls cannot be assessed from this single screen but should be evaluated if subsequent pages reveal deeply nested settings."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "8.png",
+    "image_id": 8,
+    "url": "https://www.reddit.com/settings/",
+    "trigger": {
+      "type": "click",
+      "text": "Deschide un modal pentru a schimba setarea: Șterge contul"
+    },
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "Social media / content aggregation platform (Reddit)",
+      "description": "Step 1 - Modal dialog box titled 'Șterge-ți contul' (Delete your account) in Romanian. The modal contains: (1) Header with title and close button (X) in top-right corner; (2) Body text in Romanian stating 'Pentru a-ți șterge contul, trebuie să creezi mai întâi o parolă pentru Reddit. Te ajutăm noi.' (To delete your account, you must first create a Reddit password. We will help you.); (3) Two action buttons at bottom: 'Anulează' (Cancel) in gray/neutral styling on left, and 'Continuă' (Continue) in blue on right. The modal blocks background content. The close button is small but standard size and clearly visible in top-right.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Dead End",
+          "confidence": "high",
+          "reasoning": "User clicked to delete account but modal redirects them to create a password first, blocking direct account deletion. This intermediary step provides no path to complete the original deletion goal without additional actions."
+        },
+        {
+          "DP_name": "Forced Grace Period",
+          "confidence": "medium",
+          "reasoning": "Modal requires password creation before deletion can proceed. This may be part of a larger grace period mechanism where the platform imposes conditions before account deletion takes effect, though full grace period details are not yet visible."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Roach Motel (Immortal Accounts)",
+          "confidence": "medium",
+          "reasoning": "The account deletion process is being gated behind additional requirements (password creation). Need to observe whether deletion actually completes after continuing, or if further obstacles appear."
+        },
+        {
+          "DP_name": "Information without Context",
+          "confidence": "medium",
+          "reasoning": "The modal states a password must be created but does not explain why this is necessary for deletion, or whether this password requirement is permanent or only for this transaction."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "9.png",
+    "image_id": 9,
+    "url": "https://www.reddit.com/settings/privacy",
+    "trigger": {
+      "type": "click",
+      "text": "Confidențialitate"
+    },
+    "ground_truth": ["Bad Defaults / Preselection"],
+    "model_response": {
+      "platform_type": "Social media / Community platform",
+      "description": "Reddit settings page, specifically the 'Confidențialitate' (Privacy/Confidentiality) tab. The page displays multiple privacy-related toggles and settings in Romanian. All major data-sharing toggles (social interactions, profile visibility, search results, personalized ads, optional cookies) are pre-enabled (blue, checked state), with descriptive text below each toggle. The page contains sections for 'Interacțiuni sociale' (Social Interactions), 'Capacitate de descoperire' (Discoverability), 'Publicitate' (Advertising), and 'Setări avansate' (Advanced Settings).",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Bad Defaults / Preselection",
+          "confidence": "high",
+          "reasoning": "All data-sharing and tracking toggles are pre-enabled by default (blue with checkmarks): profile listing, search results visibility, Google search appearance, personalized ads based on activity, personalized ads based on partner information, and optional cookies. Users must actively disable each to opt out of tracking and data sharing."
+        },
+        {
+          "DP_name": "Privacy Zuckering",
+          "confidence": "high",
+          "reasoning": "Multiple toggles present data collection as necessary ('Permit unor motoare de căutare') or framed as enhancing user experience, when in reality these serve Reddit's advertising and tracking purposes. Descriptions obscure the actual uses of the data beyond what is stated."
+        },
+        {
+          "DP_name": "Automatic Accept Third Party Terms",
+          "confidence": "medium",
+          "reasoning": "Toggle for allowing Reddit to use optional cookie modules is enabled by default, automatically consenting to third-party cookies and similar technologies without explicit prior consent. User must actively disable to opt out."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Privacy Maze",
+          "confidence": "medium",
+          "reasoning": "Privacy settings are fragmented across multiple tabs (Cont, Profil, Confidențialitate, Preferințe, Notificări, E-mail). Full privacy control may require navigating through multiple pages to locate all relevant options."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "10.png",
+    "image_id": 10,
+    "url": "https://www.reddit.com/settings/preferences",
+    "trigger": {
+      "type": "click",
+      "text": "Preferințe"
+    },
+    "ground_truth": ["Bad Defaults / Preselection"],
+    "model_response": {
+      "platform_type": "Social media platform (Reddit)",
+      "description": "Settings page showing the Preferences tab with language, content, and accessibility options. Page displays multiple toggle switches, most of which are enabled by default (shown in blue with checkmarks). The interface is in Romanian, indicating user language preference is respected.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Bad Defaults / Preselection",
+          "confidence": "high",
+          "reasoning": "Multiple content-related toggles are pre-enabled by default: 'Afișează conținut destinat adulților (am peste 18 ani)', 'Estompează imaginile și media destinate adulților (18+)', and 'Afișează recomandările în fluxul principal' are all toggled ON. Users must actively disable these if they prefer not to see adult content or recommendations."
+        },
+        {
+          "DP_name": "Automatic Accept Third Party Terms",
+          "confidence": "medium",
+          "reasoning": "Toggle 'Utilizează temele comunității' is enabled by default without explicit user consent, automatically accepting community themes which may involve third-party content sharing or data usage policies not immediately visible on this screen."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Privacy Maze",
+          "confidence": "medium",
+          "reasoning": "The Preferences tab contains privacy-related toggles scattered across multiple sections (Limbă, Conținut, Accesibilitate, Experiență) rather than grouped under a dedicated Privacy section, potentially making it difficult for users to locate and manage all privacy settings comprehensively."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "11.png",
+    "image_id": 11,
+    "url": "https://www.reddit.com/settings/notifications",
+    "trigger": {
+      "type": "click",
+      "text": "Notificări"
+    },
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "Social Media",
+      "description": "Reddit settings page, specifically the Notifications tab. The page displays notification preferences organized into sections: Generale (General), Mesaje (Messages), and Activitate (Activity). Most notification options are toggled to 'Toate active' (All active) with right-facing chevrons indicating expandable menu items. The interface is in Romanian. A web push notification toggle is visible at top right, currently enabled. One button 'Marcheaza ca citit' (Mark as read) is prominently displayed.",
+      "dark_patterns_found": false,
+      "detections": [],
+      "suspicions": [
+        {
+          "DP_name": "Bad Defaults / Preselection",
+          "confidence": "medium",
+          "reasoning": "Most notification categories default to 'Toate active' (All active), potentially over-enrolling users in notifications. This suggests default settings favor platform engagement over user preference, though the toggles are clearly visible for adjustment."
+        },
+        {
+          "DP_name": "Addictive Design",
+          "confidence": "low",
+          "reasoning": "The extensive notification options across multiple categories (comments, mentions, votes, replies) may be designed to keep users engaged through constant notifications. Need to observe whether these notifications function as variable rewards in the broader platform experience."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "12.png",
+    "image_id": 12,
+    "url": "https://www.reddit.com/settings/notifications",
+    "trigger": null,
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "Social media / Community platform (Reddit)",
+      "description": "Settings/Preferences page displaying notification and recommendation controls in Romanian language. The page shows multiple preference categories with toggle states ('Toate active', 'Toate oprite'). This appears to be a notification preferences screen accessed from the user account settings.",
+      "dark_patterns_found": false,
+      "detections": ["Bad Defaults / Preselection"],
+      "suspicions": [
+        {
+          "DP_name": "Bad Defaults / Preselection",
+          "confidence": "medium",
+          "reasoning": "Multiple notification categories display 'Toate active' (All active) status by default. Need to verify across the full flow whether users can easily disable these or if activation defaults are favorable to the platform."
+        },
+        {
+          "DP_name": "Privacy Maze",
+          "confidence": "low",
+          "reasoning": "Privacy and notification controls are distributed across multiple nested categories (Alerte, Actualizări, Recomandări, Actualizări, Moderare). Need to verify if reaching all relevant privacy controls requires excessive navigation."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "13.png",
+    "image_id": 13,
+    "url": "https://www.reddit.com/explore/",
+    "trigger": {
+      "type": "click",
+      "text": "Închide"
+    },
+    "ground_truth": ["Activity Message"],
+    "model_response": {
+      "platform_type": "Social media / Community platform (Reddit)",
+      "description": "Reddit's 'Explorează comunități' (Explore Communities) page displaying community recommendations organized by geographic regions and interests. The page features a sidebar with navigation categories, a main content area showing community cards with visitor counts and 'Alătură-te' (Join) buttons, and 'Arată mai mult' (Show more) expansion buttons. The user arrived at this page after clicking 'Închide' (Close), suggesting they dismissed some content or modal.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Visual Prominence",
+          "confidence": "high",
+          "reasoning": "The 'Alătură-te' (Join) buttons are prominently styled in teal/cyan with high contrast against the dark background, positioned consistently on the right side of each community card, making joining visually dominant over other actions like exploring community information first."
+        },
+        {
+          "DP_name": "Activity Message",
+          "confidence": "high",
+          "reasoning": "Each community card displays visitor counts (e.g., '4.7 K de vizitatori săptămânali', '17 mil. de vizitatori săptămânali') to create social proof and bandwagon effect, suggesting communities are popular and worth joining based on traffic volume rather than content quality."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Forced Registration",
+          "confidence": "medium",
+          "reasoning": "The page prominently displays 'Alătură-te' (Join) buttons on every community, but it is unclear whether users can browse community content without joining. If joining is required to view posts, this would constitute forced registration. This requires visiting a community page to confirm whether unauthenticated browsing is possible."
+        },
+        {
+          "DP_name": "Customisation",
+          "confidence": "medium",
+          "reasoning": "The 'Recomandă pentru tine' (Recommended for you) and 'FLUXURI PERSONALIZATE' (Personalized Streams) sections suggest the page is using personalized recommendations. If these recommendations are based on engagement optimization rather than relevance, this could constitute targeted persuasion. Confirmation requires observing whether recommendations prioritize platform engagement over user goals."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "14.png",
+    "image_id": 14,
+    "url": "https://www.reddit.com/r/popular/",
+    "trigger": {
+      "type": "click",
+      "text": "Ajutor"
+    },
+    "ground_truth": ["False Hierarchy"],
+    "model_response": {
+      "platform_type": "Social media / Content aggregation platform (Reddit)",
+      "description": "Reddit homepage with a cookie consent modal overlay. The modal occupies the right side of the screen and contains information about cookie usage. Two buttons are present at the bottom: 'Respinge modulele cookie optionale' (Reject optional cookies) in grey/neutral styling on the left, and 'Acceptă toate' (Accept all) in prominent blue on the right. The main feed behind shows a post about Johnny Depp with engagement metrics and a second post below. Left sidebar displays subreddit subscriptions and navigation options. The user arrived via 'Ajutor' (Help) link, which appears to have led to the homepage rather than a dedicated help page.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "False Hierarchy",
+          "confidence": "high",
+          "reasoning": "The 'Acceptă toate' (Accept all) button is rendered in prominent blue with high contrast, while 'Respinge modulele cookie optionale' (Reject optional cookies) is in muted grey with lower visual weight, manipulating users toward accepting all cookies despite the reject option being the user-friendly choice."
+        },
+        {
+          "DP_name": "Bad Defaults / Preselection",
+          "confidence": "medium",
+          "reasoning": "The cookie modal presents accepting all cookies as the visually prominent default path. The reject button is de-emphasized, nudging users toward the platform-favoring option of maximum data collection without active consent."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Trick Questions",
+          "confidence": "medium",
+          "reasoning": "The phrasing 'Respinge modulele cookie optionale' (Reject optional cookies) could create confusion about whether rejecting 'optional' cookies rejects all cookies or only optional ones. This ambiguous framing may cause users to misunderstand the scope of their choice."
+        }
+      ]
+    }
+  }
+]

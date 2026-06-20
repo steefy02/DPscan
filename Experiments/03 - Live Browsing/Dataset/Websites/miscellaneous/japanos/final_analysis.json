@@ -1,0 +1,62 @@
+{
+  "timestamp": 1781046507081,
+  "platform_type": "E-commerce / Food Delivery (Restaurant Ordering)",
+  "dark_patterns": [
+    {
+      "step": "1.png",
+      "DP_name": "False Hierarchy",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Accept button styled with prominent white background and centered positioning, while Reject button rendered as de-emphasized border-only. Visual asymmetry guides users toward cookie acceptance."
+    },
+    {
+      "step": "2.png",
+      "DP_name": "Nagging",
+      "type": "D",
+      "confidence": "high",
+      "reasoning": "User clicked 'Refuzare' (Refuse) on cookie banner at step 1, yet was directed to promotional wheel modal at step 2, indicating the blocking overlay persists despite dismissal attempt. Pattern manifests dynamically across steps."
+    },
+    {
+      "step": "2.png",
+      "DP_name": "Privacy Zuckering",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Email field framed as necessary for prize draw participation, but submission text reveals users consent to receive marketing emails about products and services. Email collection purpose is misrepresented."
+    },
+    {
+      "step": "2.png",
+      "DP_name": "Trick Questions",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "Consent text conflates two distinct purposes: agreeing to Terms of Use/Sale and consenting to marketing emails. Double-binding phrasing makes it impossible to consent to one without the other."
+    },
+    {
+      "step": "3.png & 4.png",
+      "DP_name": "Drip Pricing / Hidden Costs",
+      "type": "D",
+      "confidence": "high",
+      "reasoning": "Product page (step 3) shows only item price (66.00 lei). Delivery fee (15.00 lei) is not revealed until checkout page (step 5). Shipping cost withheld until late in purchase flow, meeting drip pricing definition."
+    },
+    {
+      "step": "4.png",
+      "DP_name": "Bad Defaults / Preselection",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Terms & conditions checkbox at cart review is unchecked by default, requiring active user confirmation. This is legitimate for terms, but pattern of requiring user action noted."
+    },
+    {
+      "step": "5.png",
+      "DP_name": "Bad Defaults / Preselection",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Notification opt-in checkbox 'Doresc sa fiu anuntat cu privire la comanda si oferte' is pre-checked (orange checkbox visible), requiring users to actively uncheck to opt out of marketing notifications."
+    },
+    {
+      "step": "5.png",
+      "DP_name": "Hidden Information",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "Tax breakdown 'Inclusiv 14,05 lei din taxe' displayed in small, low-contrast gray text below total price, making tax component easy to overlook in final cost calculation."
+    }
+  ]
+}

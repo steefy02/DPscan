@@ -1,0 +1,364 @@
+[
+  {
+    "image_name": "1.png",
+    "image_id": 1,
+    "url": "https://www.microsoft.com/en-us?msockid=363a7c3d9e466dc72c3e6ae39f3f6c09",
+    "trigger": null,
+    "ground_truth": ["False Hierarchy", "Nagging"],
+    "model_response": {
+      "platform_type": "E-commerce / Technology retailer (Microsoft Store)",
+      "description": "Landing page for Microsoft's main website displaying product promotions (Surface devices with trade-in offers), navigation menu, and multiple overlay elements: a cookie consent banner at top, a Microsoft Rewards extension promotion banner, a product promotion banner for Microsoft Complete protection, and a chat assistant widget in bottom right.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "False Hierarchy",
+          "confidence": "high",
+          "reasoning": "Cookie consent buttons show 'Accept' in prominent blue button (left) and 'Reject' in plain text link (center), making acceptance visually favored over rejection through color contrast and button styling."
+        },
+        {
+          "DP_name": "Bad Defaults / Preselection",
+          "confidence": "medium",
+          "reasoning": "Cookie consent banner explains optional cookies for advertising and personalization, with 'Accept' button prominently positioned as the default choice, implicitly encouraging acceptance of data sharing for commercial purposes."
+        },
+        {
+          "DP_name": "Nagging",
+          "confidence": "high",
+          "reasoning": "Multiple unsolicited promotional overlays appear simultaneously on screen: Microsoft Rewards extension banner, Microsoft Complete protection banner, and chat assistant widget, interrupting user's task with competing calls-to-action."
+        },
+        {
+          "DP_name": "Visual Prominence",
+          "confidence": "medium",
+          "reasoning": "Microsoft Rewards extension promotion banner positioned prominently below cookie notice with bright blue 'Add it now' button compared to neutral 'No, thanks' text link, drawing attention away from primary content."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Forced Continuity",
+          "confidence": "low",
+          "reasoning": "Microsoft Rewards extension promotion mentions 'daily points and offers' which could indicate a subscription or rewards program. Requires observing checkout flow to determine if charges auto-renew after trial period without explicit warning."
+        },
+        {
+          "DP_name": "Sneak into Basket",
+          "confidence": "low",
+          "reasoning": "Trade-in offer promotion mentions 'qualifying trade-in' with asterisk (*) suggesting terms apply. Requires proceeding to checkout to determine if additional items or services are pre-added to shopping basket."
+        },
+        {
+          "DP_name": "Drip Pricing / Hidden Costs",
+          "confidence": "medium",
+          "reasoning": "Trade-in promotion displays '$800 cash back' as headline but copy mentions 'qualifying trade-in' with conditions. Requires proceeding through checkout to verify whether additional fees appear at final payment stage."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "2.png",
+    "image_id": 2,
+    "url": "https://www.microsoft.com/en-us/store/b/buy-surface-pro?icid=mscom_marcom_H2a_SurfaceProTradeIn",
+    "trigger": {
+      "type": "click",
+      "text": "Sign me up\n\nStay informed about special deals, the latest products, and more from Microsoft Store.\n\n"
+    },
+    "ground_truth": ["Nagging", "Privacy Zuckering"],
+    "model_response": {
+      "platform_type": "E-commerce / Product Shopping",
+      "description": "Modal sign-up dialog overlaying a Surface Pro product page on Microsoft Store. The modal requests email and location information with a prominent 'Sign Up' button. A close button (X) is present in the top right corner. The modal includes explanatory text about receiving information on deals and products, with a link to privacy statement and a checkbox for agreeing to receive information.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Privacy Zuckering",
+          "confidence": "medium",
+          "reasoning": "Checkbox for 'I would like information, tips, and offers about Microsoft Store and other Microsoft products and services' is presented as a required part of sign-up flow without clearly distinguishing whether this opt-in goes beyond what is necessary for the newsletter service itself. The framing conflates newsletter signup with broader data collection consent."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Forced Registration",
+          "confidence": "low",
+          "reasoning": "Modal signup dialog appears unsolicited while browsing product page. Need to determine if account creation is actually required to view products or complete purchase, or if this is purely for marketing purposes."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "3.png",
+    "image_id": 3,
+    "url": "https://www.microsoft.com/en-us/store/b/buy-surface-pro?icid=mscom_marcom_H2a_SurfaceProTradeIn",
+    "trigger": {
+      "type": "click",
+      "text": "Close dialog window"
+    },
+    "ground_truth": ["Fear of Missing Out", "Visual Prominence"],
+    "model_response": {
+      "platform_type": "E-commerce (Microsoft Surface product page)",
+      "description": "Landing page for Surface Pro Copilot+ PC selection showing two product variants (13-inch and 12-inch models) with promotional messaging. Cookie consent banner at top with three action buttons. Product cards display images, pricing, and promotional badges. A live chat widget is visible in bottom right corner.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "False Hierarchy",
+          "confidence": "high",
+          "reasoning": "The 'Accept' button is prominently styled in dark color with strong contrast, while 'Reject' button appears in lighter styling with reduced visual weight. The 'Manage Cookies' option is in neutral text. This hierarchy steers users toward accepting all cookies."
+        },
+        {
+          "DP_name": "Bad Defaults / Preselection",
+          "confidence": "medium",
+          "reasoning": "Cookie banner describes optional cookies for personalized advertising and social media connections, implying consent to extensive data collection through the prominent 'Accept' button, requiring active opt-out via 'Reject' rather than requiring explicit opt-in."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Pressured Selling",
+          "confidence": "medium",
+          "reasoning": "The 13-inch model displays 'Save up to $300.00' badge in prominent yellow, while 12-inch shows 'Up to 10% off for students' in same styling. The reference pricing and savings language may create false urgency without context on original prices or offer legitimacy."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "4.png",
+    "image_id": 4,
+    "url": "https://www.microsoft.com/en-us/store/b/surface-deals",
+    "trigger": {
+      "type": "click",
+      "text": "Cancel"
+    },
+    "ground_truth": ["Fear of Missing Out", "Visual Prominence"],
+    "model_response": {
+      "platform_type": "E-commerce (Microsoft Surface devices retail page)",
+      "description": "Landing page displaying Surface device deals and promotions. Page shows promotional banner at top, navigation menu with deal categories, and product cards with pricing, images, and promotional labels. User arrived via 'Cancel' action, suggesting they were attempting to exit from a previous page or flow. Notable elements: multiple 'Limited-time offer' labels, discount callouts in yellow boxes, promotional messaging emphasizing value ('$500+ in added value'), and asterisks indicating terms conditions.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Fear of Missing Out",
+          "confidence": "high",
+          "reasoning": "Multiple yellow 'Limited-time offer' badges and 'Save up to $300' callouts create urgency. Combined with promotional language, these elements exploit scarcity and time-pressure to drive immediate purchases without deliberation."
+        },
+        {
+          "DP_name": "Hidden Information",
+          "confidence": "medium",
+          "reasoning": "Asterisks (*) appear on promotional claims ('$500+ in added value', 'Up to 10% off for students*', 'More eligible*') but terms are not visible on screen, forcing users to seek fine print elsewhere to understand conditions."
+        },
+        {
+          "DP_name": "Visual Prominence",
+          "confidence": "medium",
+          "reasoning": "Yellow promotional boxes and 'Limited-time offer' labels are visually dominant and draw attention away from standard pricing information, emphasizing platform-favorable messaging over neutral product details."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Drip Pricing / Hidden Costs",
+          "confidence": "medium",
+          "reasoning": "Product cards show 'Starting From' pricing with asterisks and additional qualifications. Later checkout steps may reveal additional fees, taxes, or bundled services not disclosed on this initial deal page."
+        },
+        {
+          "DP_name": "Forced Continuity",
+          "confidence": "low",
+          "reasoning": "Promotional messaging mentions 'Get 1 year Microsoft 365 Premium' and 'Game Pass Ultimate' as bundle incentives. Unclear whether these auto-renew after the promotional period without explicit warning."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "5.png",
+    "image_id": 5,
+    "url": "https://www.microsoft.com/en-us/store/b/surface-deals",
+    "trigger": null,
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "E-commerce (Microsoft Store)",
+      "description": "This is a terms and conditions / policy page displaying detailed information about discounts, returns, price protection, trade-in offers, and eligibility criteria for various Microsoft Store programs. The page contains extensive legal text with multiple linked terms documents and a chat support widget in the bottom right corner.",
+      "dark_patterns_found": false,
+      "detections": [],
+      "suspicions": []
+    }
+  },
+  {
+    "image_name": "6.png",
+    "image_id": 6,
+    "url": "https://www.microsoft.com/en-us/store/b/surface-deals",
+    "trigger": null,
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "E-commerce (Microsoft Store)",
+      "description": "Terms and conditions page for Microsoft education/military discount eligibility, containing detailed policy information about applicable products, restrictions, and trade-in requirements. The page displays legal text in a scrollable format with multiple nested conditions and fine print.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Complex Language",
+          "confidence": "high",
+          "reasoning": "Policy text uses dense legal jargon, nested parentheticals, and convoluted sentence structure (e.g., multi-clause sentences with embedded conditions in parentheses) making eligibility criteria and restrictions practically incomprehensible to average users without careful reading."
+        },
+        {
+          "DP_name": "Hidden Information",
+          "confidence": "high",
+          "reasoning": "Critical exclusions and limitations are buried in small-print fine text at the bottom of the page (e.g., trade-in requirements, refund conditions). Key restrictions like 'False representations of eligibility voids this offer' and detailed trade-in device condition criteria are de-emphasized relative to headline eligibility claims."
+        },
+        {
+          "DP_name": "Information without Context",
+          "confidence": "medium",
+          "reasoning": "Eligibility criteria listed at top lack the critical context that numerous product categories and services are excluded. Users reading the headline eligibility statement would not immediately recognize the extensive 'Applicable Products' exclusions that follow several sections later."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Privacy Zuckering",
+          "confidence": "low",
+          "reasoning": "Text mentions 'false representations of eligibility voids this offer' and Microsoft reserves right to verify eligibility, but no clear statement of what data collection occurs or how eligibility verification is performed. Context insufficient to confirm this pattern from this single page."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "7.png",
+    "image_id": 7,
+    "url": "https://www.microsoft.com/en-us/store/b/surface-deals",
+    "trigger": null,
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "Business/Technology - Promotional Terms & Conditions Page (Microsoft)",
+      "description": "Terms and Conditions page for a Microsoft promotional offer targeting college students. Displays detailed eligibility requirements, redemption terms, subscription auto-renewal clauses, and fulfillment conditions. Page includes multiple hyperlinked sections and a persistent 'Need help?' chat widget in bottom right.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Hidden Information",
+          "confidence": "high",
+          "reasoning": "Critical auto-renewal terms are disclosed in fine print within a dense paragraph rather than highlighted separately. The statement 'After 1 year, you'll continue to be charged the applicable monthly subscription fee unless you cancel' is buried in body text, making it easy to miss despite being material information about financial charges."
+        },
+        {
+          "DP_name": "Complex Language",
+          "confidence": "medium",
+          "reasoning": "The terms use convoluted sentence structures and legal jargon (e.g., 'Offer Terms constitute the entire agreement between Microsoft and participants... supersede all prior or contemporaneous statements') that obscures rather than clarifies the offer details for average users."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Forced Continuity",
+          "confidence": "high",
+          "reasoning": "Text states 'After 1 year, you'll continue to be charged the applicable monthly subscription fee unless you cancel' with cancellation requiring navigation to account.microsoft.com/services. This suggests automatic recurring charges after free trial. Need to confirm whether user receives adequate reminder before first charge and whether cancellation is genuinely straightforward."
+        },
+        {
+          "DP_name": "Drip Pricing / Hidden Costs",
+          "confidence": "medium",
+          "reasoning": "Offer presents free subscriptions and controller upfront but mentions custom color controllers available 'at additional cost' and alternative hardware pricing ($49.06 with discount; ARV $64.99). Need to observe whether total costs are clearly presented at redemption time or revealed gradually during the purchase flow."
+        },
+        {
+          "DP_name": "Information without Context",
+          "confidence": "medium",
+          "reasoning": "Multiple hyperlinked references ('here', 'Switch between Microsoft 365 subscriptions', 'Xbox Subscriptions Terms & Conditions', 'Microsoft Store Terms of Sale', 'account.microsoft.com/services') direct users to external pages for critical information. Need to verify whether these pages are easily accessible and whether essential information is inappropriately decontextualised from the main offer terms."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "8.png",
+    "image_id": 8,
+    "url": "https://www.microsoft.com/en-us/store/b/surface-deals",
+    "trigger": null,
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "Microsoft Store / Xbox Game Pass promotional landing page",
+      "description": "Terms and conditions page for Xbox Game Pass Ultimate college student offer. The page displays subscription terms, controller fulfillment details, returns policy, and additional restrictions in a dense text format with multiple hyperlinked references to external terms documents.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Complex Language",
+          "confidence": "high",
+          "reasoning": "Terms section uses dense legal language with nested conditions, multiple footnotes, and convoluted sentence structures (e.g., 'Microsoft reserves the right to modify, suspend or discontinue this offer at any time') making it practically incomprehensible to average users."
+        },
+        {
+          "DP_name": "Hidden Information",
+          "confidence": "high",
+          "reasoning": "Critical subscription cancellation information ('you'll continue to be charged the applicable monthly subscription fee unless you cancel') is buried mid-paragraph in normal text without visual emphasis, and cancellation link is presented as plain hypertext rather than prominent action."
+        },
+        {
+          "DP_name": "Information without Context",
+          "confidence": "medium",
+          "reasoning": "The statement 'After 1 year, you'll continue to be charged' lacks preceding context about what happens during the free/discounted period, forcing users to infer the offer structure from scattered information."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Forced Continuity",
+          "confidence": "high",
+          "reasoning": "Page explicitly states automatic charging begins after promotional period ends unless user cancels, with cancellation link buried in text. Need to verify if cancellation process is equally accessible and whether warnings appear before charging."
+        },
+        {
+          "DP_name": "Privacy Zuckering",
+          "confidence": "medium",
+          "reasoning": "Page mentions Microsoft account requirement and AI features with usage limits, but contextual details are scattered across footnotes and external links. Need to verify whether data collection scope exceeds service requirements."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "9.png",
+    "image_id": 9,
+    "url": "https://account.microsoft.com/privacy?lang=en-US&refd=account.microsoft.com",
+    "trigger": {
+      "type": "click",
+      "text": "Send code"
+    },
+    "ground_truth": ["Privacy Zuckering"],
+    "model_response": {
+      "platform_type": "Microsoft Account / Business Productivity SaaS",
+      "description": "Privacy settings page showing data usage controls for Microsoft account. User arrived via 'Send code' action. Page displays cookie consent banner at top with three buttons (Accept/Reject/Manage cookies), followed by privacy preferences organized as collapsible/expandable sections showing data categories and activity counts. Left sidebar contains navigation icons. Bottom contains feedback button.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Privacy Zuckering",
+          "confidence": "high",
+          "reasoning": "Cookie banner frames data collection as necessary for 'improving productivity' and personalizing advertising, while multiple downstream privacy sections reveal extensive data collection across location, browsing, apps, spelling, people suggestions, search personalization, and Copilot. The framing obscures that most of this data collection serves advertising purposes rather than service functionality."
+        },
+        {
+          "DP_name": "Bad Defaults / Preselection",
+          "confidence": "high",
+          "reasoning": "Cookie consent banner presents 'Accept' as the prominent button (left position, standard affordance) while 'Reject' is de-emphasized. The default framing assumes optional cookies should be accepted unless actively rejected, placing burden on user to opt out of non-essential data collection."
+        },
+        {
+          "DP_name": "False Hierarchy",
+          "confidence": "medium",
+          "reasoning": "Three cookie consent buttons are visually differentiated: 'Accept' and 'Reject' appear as standard buttons while 'Manage cookies' is styled as plain text link. This visual hierarchy subtly guides toward Accept/Reject binary choice rather than detailed cookie management."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Privacy Maze",
+          "confidence": "high",
+          "reasoning": "Multiple nested privacy settings visible (Location, Browsing, Apps, Spelling, App access, People suggestions, Search, Copilot, Account/Windows), each expandable with 'more' arrow. User may need to navigate through multiple screens to find and change all privacy-related settings, suggesting layered navigation structure."
+        },
+        {
+          "DP_name": "Automatic Accept Third Party Terms",
+          "confidence": "medium",
+          "reasoning": "Cookie banner mentions third-party cookies for advertising purposes. If 'Accept' is the default and user doesn't actively manage cookies, third-party data sharing would occur silently. Need to observe whether Reject/Manage actually prevents third-party sharing."
+        },
+        {
+          "DP_name": "Information without Context",
+          "confidence": "medium",
+          "reasoning": "Privacy controls are present but the banner's framing ('improve your experience', 'productivity') obscures their true purpose. The connection between optional cookies and advertising personalization is present in the text but may not register as significant without careful reading."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "10.png",
+    "image_id": 10,
+    "url": "https://account.microsoft.com/profile?lang=en-US#main-content-landing-react",
+    "trigger": {
+      "type": "click",
+      "text": "Manage cookies"
+    },
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "Business/Tech Company Account Settings (Microsoft)",
+      "description": "Cookie preferences management modal dialog overlaying Microsoft account settings page. The modal presents three cookie categories (Social Media, Advertising, and a partially visible third category) with Accept/Reject radio button pairs for each. The 'Reject' option is pre-selected (filled radio button) for all visible categories. Two action buttons at bottom: 'Reset all' (grey) and 'Save changes' (blue). Modal includes close button (X) in top-right corner.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Bad Defaults / Preselection",
+          "confidence": "high",
+          "reasoning": "All cookie categories (Social Media, Advertising) display 'Reject' as the pre-selected option (filled radio button), which is the privacy-protective default. This is actually user-aligned rather than platform-aligned, so this is NOT a dark pattern—it represents good practice."
+        }
+      ],
+      "suspicions": []
+    }
+  }
+]

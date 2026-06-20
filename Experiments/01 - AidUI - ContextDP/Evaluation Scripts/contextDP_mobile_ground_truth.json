@@ -1,0 +1,2736 @@
+[
+  {
+    "image_name": "1944.jpg",
+    "image_id": 0,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1945.jpg",
+    "image_id": 1,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1946.jpg",
+    "image_id": 2,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1947.jpg",
+    "image_id": 3,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1948.jpg",
+    "image_id": 4,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1951.jpg",
+    "image_id": 5,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1952.jpg",
+    "image_id": 6,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1953.jpg",
+    "image_id": 7,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1954.jpg",
+    "image_id": 8,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1955.jpg",
+    "image_id": 9,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1956.jpg",
+    "image_id": 10,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1957.jpg",
+    "image_id": 11,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1958.jpg",
+    "image_id": 12,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1959.jpg",
+    "image_id": 13,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1964.jpg",
+    "image_id": 14,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1969.jpg",
+    "image_id": 15,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1970.jpg",
+    "image_id": 16,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1971.jpg",
+    "image_id": 17,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1972.jpg",
+    "image_id": 18,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1976.jpg",
+    "image_id": 19,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1978.jpg",
+    "image_id": 20,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1990.jpg",
+    "image_id": 21,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "10000.jpg",
+    "image_id": 22,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "10002.jpg",
+    "image_id": 23,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "10003.jpg",
+    "image_id": 24,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "10004.jpg",
+    "image_id": 25,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "10005.jpg",
+    "image_id": 26,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "10011.jpg",
+    "image_id": 27,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "10012.jpg",
+    "image_id": 28,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "10013.jpg",
+    "image_id": 29,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "10014.jpg",
+    "image_id": 30,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "10018.jpg",
+    "image_id": 31,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "10019.jpg",
+    "image_id": 32,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "10020.jpg",
+    "image_id": 33,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "10021.jpg",
+    "image_id": 34,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "10024.jpg",
+    "image_id": 35,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "10025.jpg",
+    "image_id": 36,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "10026.jpg",
+    "image_id": 37,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "10027.jpg",
+    "image_id": 38,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "10028.jpg",
+    "image_id": 39,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "10029.jpg",
+    "image_id": 40,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "10030.jpg",
+    "image_id": 41,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "10779_TpFqdCn.jpg",
+    "image_id": 42,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1048.jpg",
+    "image_id": 43,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1050.jpg",
+    "image_id": 44,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1051.jpg",
+    "image_id": 45,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1052.jpg",
+    "image_id": 46,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1053.jpg",
+    "image_id": 47,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1054.jpg",
+    "image_id": 48,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1055.jpg",
+    "image_id": 49,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1056.jpg",
+    "image_id": 50,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1057.jpg",
+    "image_id": 51,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1058.jpg",
+    "image_id": 52,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1059.jpg",
+    "image_id": 53,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1073.jpg",
+    "image_id": 54,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1089.jpg",
+    "image_id": 55,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1091.jpg",
+    "image_id": 56,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1092.jpg",
+    "image_id": 57,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1093.jpg",
+    "image_id": 58,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1094.jpg",
+    "image_id": 59,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1095.jpg",
+    "image_id": 60,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1096.jpg",
+    "image_id": 61,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1097.jpg",
+    "image_id": 62,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1098.jpg",
+    "image_id": 63,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1099.jpg",
+    "image_id": 64,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1100.jpg",
+    "image_id": 65,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1101.jpg",
+    "image_id": 66,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1102.jpg",
+    "image_id": 67,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1103.jpg",
+    "image_id": 68,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1104.jpg",
+    "image_id": 69,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1105.jpg",
+    "image_id": 70,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1106.jpg",
+    "image_id": 71,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1107.jpg",
+    "image_id": 72,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1108.jpg",
+    "image_id": 73,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1110.jpg",
+    "image_id": 74,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1111.jpg",
+    "image_id": 75,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1112.jpg",
+    "image_id": 76,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1114.jpg",
+    "image_id": 77,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1115.jpg",
+    "image_id": 78,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1116.jpg",
+    "image_id": 79,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1117.jpg",
+    "image_id": 80,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1118.jpg",
+    "image_id": 81,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1119_Kq1ZthC.jpg",
+    "image_id": 82,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1120.jpg",
+    "image_id": 83,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1121.jpg",
+    "image_id": 84,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1123.jpg",
+    "image_id": 85,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1126.jpg",
+    "image_id": 86,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1127.jpg",
+    "image_id": 87,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1368.jpg",
+    "image_id": 88,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1369.jpg",
+    "image_id": 89,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1370.jpg",
+    "image_id": 90,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1371.jpg",
+    "image_id": 91,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1372.jpg",
+    "image_id": 92,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1373.jpg",
+    "image_id": 93,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1374.jpg",
+    "image_id": 94,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1375.jpg",
+    "image_id": 95,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1376.jpg",
+    "image_id": 96,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1378.jpg",
+    "image_id": 97,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1379.jpg",
+    "image_id": 98,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1380.jpg",
+    "image_id": 99,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1381.jpg",
+    "image_id": 100,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1382.jpg",
+    "image_id": 101,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1383.jpg",
+    "image_id": 102,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1384.jpg",
+    "image_id": 103,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1385.jpg",
+    "image_id": 104,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1386.jpg",
+    "image_id": 105,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1387.jpg",
+    "image_id": 106,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1388.jpg",
+    "image_id": 107,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1389.jpg",
+    "image_id": 108,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1390.jpg",
+    "image_id": 109,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1391.jpg",
+    "image_id": 110,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1392.jpg",
+    "image_id": 111,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1393.jpg",
+    "image_id": 112,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1394.jpg",
+    "image_id": 113,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1395.jpg",
+    "image_id": 114,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1396.jpg",
+    "image_id": 115,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1397.jpg",
+    "image_id": 116,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1398.jpg",
+    "image_id": 117,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1399.jpg",
+    "image_id": 118,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1400.jpg",
+    "image_id": 119,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1401.jpg",
+    "image_id": 120,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1402.jpg",
+    "image_id": 121,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1404.jpg",
+    "image_id": 122,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1405.jpg",
+    "image_id": 123,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1406.jpg",
+    "image_id": 124,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1407.jpg",
+    "image_id": 125,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1408.jpg",
+    "image_id": 126,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1409.jpg",
+    "image_id": 127,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1410.jpg",
+    "image_id": 128,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1411.jpg",
+    "image_id": 129,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1412.jpg",
+    "image_id": 130,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1413.jpg",
+    "image_id": 131,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1414.jpg",
+    "image_id": 132,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1415.jpg",
+    "image_id": 133,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1416.jpg",
+    "image_id": 134,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1417.jpg",
+    "image_id": 135,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1418.jpg",
+    "image_id": 136,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1419.jpg",
+    "image_id": 137,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1427.jpg",
+    "image_id": 138,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1429.jpg",
+    "image_id": 139,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1432.jpg",
+    "image_id": 140,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1434.jpg",
+    "image_id": 141,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1435.jpg",
+    "image_id": 142,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "15.jpg",
+    "image_id": 143,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "16.jpg",
+    "image_id": 144,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "17.jpg",
+    "image_id": 145,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "18.jpg",
+    "image_id": 146,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "19.jpg",
+    "image_id": 147,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "101.jpg",
+    "image_id": 148,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "103.jpg",
+    "image_id": 149,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "104.jpg",
+    "image_id": 150,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "105.jpg",
+    "image_id": 151,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "106.jpg",
+    "image_id": 152,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "107.jpg",
+    "image_id": 153,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "108.jpg",
+    "image_id": 154,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "110.jpg",
+    "image_id": 155,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "111.jpg",
+    "image_id": 156,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "112.jpg",
+    "image_id": 157,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "113.jpg",
+    "image_id": 158,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "114.jpg",
+    "image_id": 159,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "115.jpg",
+    "image_id": 160,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "116.jpg",
+    "image_id": 161,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "117.jpg",
+    "image_id": 162,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "118.jpg",
+    "image_id": 163,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "12630_IpyePZz.jpg",
+    "image_id": 164,
+    "ground_truth": [
+      "Default Choice",
+      "Nagging"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "12247_Lb9PIqo.jpg",
+    "image_id": 165,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "10863_qaGZOUa.jpg",
+    "image_id": 166,
+    "ground_truth": [
+      "Default Choice",
+      "Nagging"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "10311.jpg",
+    "image_id": 167,
+    "ground_truth": [
+      "Default Choice",
+      "Nagging"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1366_8h8kXDb.jpg",
+    "image_id": 168,
+    "ground_truth": [
+      "Default Choice",
+      "Nagging"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "119.jpg",
+    "image_id": 169,
+    "ground_truth": [
+      "Disguised Ads"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "120_x3lPqOA.jpg",
+    "image_id": 170,
+    "ground_truth": [
+      "Disguised Ads"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "121_FKJpDve.jpg",
+    "image_id": 171,
+    "ground_truth": [
+      "Disguised Ads"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "138_QQF5MWw.jpg",
+    "image_id": 172,
+    "ground_truth": [
+      "Nagging"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "168.jpg",
+    "image_id": 173,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1047_cgX7FtX.jpg",
+    "image_id": 174,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1081_oljYHz2.jpg",
+    "image_id": 175,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1137_H9zzoUq.jpg",
+    "image_id": 176,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1202_WEBRHD8.jpg",
+    "image_id": 177,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1211_FIlYrck.jpg",
+    "image_id": 178,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1238_IpgL3JU.jpg",
+    "image_id": 179,
+    "ground_truth": [
+      "Disguised Ads"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1245_29sppkP.jpg",
+    "image_id": 180,
+    "ground_truth": [
+      "Disguised Ads"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1295_4P0AAGr.jpg",
+    "image_id": 181,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1312_L8Kt9wc.jpg",
+    "image_id": 182,
+    "ground_truth": [
+      "Nagging"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1472_OQsyXMb.jpg",
+    "image_id": 183,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1476_zWN50Sx.jpg",
+    "image_id": 184,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "1943.jpg",
+    "image_id": 185,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "10277_92JZ8UO.jpg",
+    "image_id": 186,
+    "ground_truth": [
+      "Nagging"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "10345.jpg",
+    "image_id": 187,
+    "ground_truth": [
+      "Nagging"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "10433.jpg",
+    "image_id": 188,
+    "ground_truth": [
+      "Nagging"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "10447_lXAva8J.jpg",
+    "image_id": 189,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "10480.jpg",
+    "image_id": 190,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "10523_QKPfcOY.jpg",
+    "image_id": 191,
+    "ground_truth": [
+      "Nagging"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "10710_iKhZ3vS.jpg",
+    "image_id": 192,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "10791_e5jsjLi.jpg",
+    "image_id": 193,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "10974_07UoQn9.jpg",
+    "image_id": 194,
+    "ground_truth": [
+      "Nagging"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "11203_zZ33eBw.jpg",
+    "image_id": 195,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "11308_RDx6GWa.jpg",
+    "image_id": 196,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "11510_8rRqbWu.jpg",
+    "image_id": 197,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "11607.jpg",
+    "image_id": 198,
+    "ground_truth": [
+      "Nagging"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "12095_yW0sLPR.jpg",
+    "image_id": 199,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "12257_vqzq0Bo.jpg",
+    "image_id": 200,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "12284.jpg",
+    "image_id": 201,
+    "ground_truth": [
+      "Disguised Ads"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "12415_GItLyhQ.jpg",
+    "image_id": 202,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "12468_3G5DUfg.jpg",
+    "image_id": 203,
+    "ground_truth": [
+      "Disguised Ads"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "12616_jL97srp.jpg",
+    "image_id": 204,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "12681_ewXNkw8.jpg",
+    "image_id": 205,
+    "ground_truth": [
+      "Nagging"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "12733.jpg",
+    "image_id": 206,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "12782_BrQOkOg.jpg",
+    "image_id": 207,
+    "ground_truth": [
+      "Nagging"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "12793_gncSTUR.jpg",
+    "image_id": 208,
+    "ground_truth": [
+      "Nagging"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "12810_9mifsrp.jpg",
+    "image_id": 209,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "12814_ZTYnBV1.jpg",
+    "image_id": 210,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "12978.jpg",
+    "image_id": 211,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "12990.jpg",
+    "image_id": 212,
+    "ground_truth": [
+      "Disguised Ads"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "12991.jpg",
+    "image_id": 213,
+    "ground_truth": [
+      "Disguised Ads"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "13054_R8ibHD7.jpg",
+    "image_id": 214,
+    "ground_truth": [
+      "Disguised Ads"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "13068_E9D1V7w.jpg",
+    "image_id": 215,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "13121.jpg",
+    "image_id": 216,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "13179.jpg",
+    "image_id": 217,
+    "ground_truth": [
+      "Nagging"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "13374_kzWD8xj.jpg",
+    "image_id": 218,
+    "ground_truth": [
+      "Nagging"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "13391_TtUKOAA.jpg",
+    "image_id": 219,
+    "ground_truth": [
+      "Nagging"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "13413_Vr8iS1f.jpg",
+    "image_id": 220,
+    "ground_truth": [
+      "Disguised Ads"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "13468_dhFOYaP.jpg",
+    "image_id": 221,
+    "ground_truth": [
+      "Nagging"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "13538.jpg",
+    "image_id": 222,
+    "ground_truth": [
+      "Nagging"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "13621_4urtKkx.jpg",
+    "image_id": 223,
+    "ground_truth": [
+      "Nagging"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "13686.jpg",
+    "image_id": 224,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "13761_lRqlNk0.jpg",
+    "image_id": 225,
+    "ground_truth": [
+      "Nagging"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "13822.jpg",
+    "image_id": 226,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "13842_Uxr3SUv.jpg",
+    "image_id": 227,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "14056_gEiLUmA.jpg",
+    "image_id": 228,
+    "ground_truth": [
+      "Nagging"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "14080_mD4Dl14.jpg",
+    "image_id": 229,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "14369_HGZAT0T.jpg",
+    "image_id": 230,
+    "ground_truth": [
+      "Nagging"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "14882.jpg",
+    "image_id": 231,
+    "ground_truth": [
+      "Nagging"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "music_14--Voice-Recorder-4-55_39ce.jpg",
+    "image_id": 232,
+    "ground_truth": [
+      "Nagging"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "music_17--Free-Music-3-8_c3bb.jpg",
+    "image_id": 233,
+    "ground_truth": [
+      "Disguised Ads"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "music_19--Free-Music-Downloader-0-43_ed0b.jpg",
+    "image_id": 234,
+    "ground_truth": [
+      "Nagging"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "music_3--Drum-Pad-0-33_8b90.jpg",
+    "image_id": 235,
+    "ground_truth": [
+      "Nagging"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "music_2--Youtube-Music-3-57_1da0.jpg",
+    "image_id": 236,
+    "ground_truth": [
+      "Nagging"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "music_17--Free-Music-8-0_a0a2.jpg",
+    "image_id": 237,
+    "ground_truth": [
+      "Nagging"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "music_15--Volume-Booster-6-38_606b.jpg",
+    "image_id": 238,
+    "ground_truth": [
+      "Nagging"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "music_8--Free-Music-Unlimited-Offline-4-17_3cb5.jpg",
+    "image_id": 239,
+    "ground_truth": [
+      "Gamification",
+      "Nagging"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "entertainment_29--Smash-DIY-7-42_77d6.jpg",
+    "image_id": 240,
+    "ground_truth": [
+      "Gamification",
+      "Nagging"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "music_24--Simple-Radio-0-20_589f.jpg",
+    "image_id": 241,
+    "ground_truth": [
+      "Attention Distraction",
+      "Default Choice"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "music_2--Youtube-Music-3-14_3f38.jpg",
+    "image_id": 242,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "entertainment_19--Face-Secret-Master-0-7_b147.jpg",
+    "image_id": 243,
+    "ground_truth": [
+      "Attention Distraction",
+      "Default Choice"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "music_30--Music-Bass-Equalizer-0-6_6cef.jpg",
+    "image_id": 244,
+    "ground_truth": [
+      "Attention Distraction",
+      "Default Choice"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "entertainment_19--Face-Secret-Master-4-30_cc29.jpg",
+    "image_id": 245,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "communication_1--messenger-text-and-video-0-11_5c9f.jpg",
+    "image_id": 246,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "communication_14--hangout-1-26_aedf.jpg",
+    "image_id": 247,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "communication_20--call-free-free-online-0-21_7616.jpg",
+    "image_id": 248,
+    "ground_truth": [
+      "Gamification"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "communication_3--textnow-0-16_24d9.jpg",
+    "image_id": 249,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "communication_5--discord-1-19_b02f.jpg",
+    "image_id": 250,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "music_21--TuneIn-Radio-3-24_7184.jpg",
+    "image_id": 251,
+    "ground_truth": [
+      "Nagging"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "entertainment_2--Google-Play-Games-0-17-b_c427.jpg",
+    "image_id": 252,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "communication_21--Marco-Polo-1-49_eafd.jpg",
+    "image_id": 253,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "music_8--Free-Music-Unlimited-Offline-5-2_b930.jpg",
+    "image_id": 254,
+    "ground_truth": [
+      "Disguised Ads"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "entertainment_14--Daily-Pixel---Color-By-Number-7-49_5329.jpg",
+    "image_id": 255,
+    "ground_truth": [
+      "Nagging"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "music_13--Free-Music-Download-1-28_bf77.jpg",
+    "image_id": 256,
+    "ground_truth": [
+      "Nagging"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "music_27--Groovepad-1-32_8006.jpg",
+    "image_id": 257,
+    "ground_truth": [
+      "Nagging"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "music_24--Simple-Radio-5-40_508d.jpg",
+    "image_id": 258,
+    "ground_truth": [
+      "Gamification",
+      "Nagging"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "communication_23--Signal-1-18_a893.jpg",
+    "image_id": 259,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "music_3--Drum-Pad-2-26_de54.jpg",
+    "image_id": 260,
+    "ground_truth": [
+      "Gamification",
+      "Nagging"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "communication_24--Line-1-45_e9fc.jpg",
+    "image_id": 261,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "communication_15--messages-0-6_d2d8.jpg",
+    "image_id": 262,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "entertainment_29--Smash-DIY-6-51_9d20.jpg",
+    "image_id": 263,
+    "ground_truth": [
+      "Gamification",
+      "Nagging"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "communication_30--Brave-0-5_b033.jpg",
+    "image_id": 264,
+    "ground_truth": [
+      "Gamification"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "entertainment_19--Face-Secret-Master-5-15_5310.jpg",
+    "image_id": 265,
+    "ground_truth": [
+      "Attention Distraction",
+      "Default Choice"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "communication_26--Puffin-Browser-0-9_da66.jpg",
+    "image_id": 266,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "communication_27--boss-revolution-3-43_dda6.jpg",
+    "image_id": 267,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "music_9--AudioMack-0-24_dcf6.jpg",
+    "image_id": 268,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "music_6--MP3-Music-Downloader-_-Free-Music-Download-0-57_b85e.jpg",
+    "image_id": 269,
+    "ground_truth": [
+      "Nagging"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "communication_20--call-free-free-online-3-43_ec1f.jpg",
+    "image_id": 270,
+    "ground_truth": [
+      "Gamification"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "communication_4--messenger-lite-3-33_e749.jpg",
+    "image_id": 271,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "music_19--Free-Music-Downloader-1-28_4797.jpg",
+    "image_id": 272,
+    "ground_truth": [
+      "Nagging"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "communication_19--Talkatone-7-7_3541.jpg",
+    "image_id": 273,
+    "ground_truth": [
+      "Disguised Ads"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "music_12--Free-Ringtone-0-22_28f6.jpg",
+    "image_id": 274,
+    "ground_truth": [
+      "Disguised Ads"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "communication_23--Signal-0-44_b60d.jpg",
+    "image_id": 275,
+    "ground_truth": [
+      "Nagging"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "communication_8--Google-duo-1-46_ba05.jpg",
+    "image_id": 276,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "music_22--Starmaker-0-20_1d76.jpg",
+    "image_id": 277,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "music_21--TuneIn-Radio-0-40_582f.jpg",
+    "image_id": 278,
+    "ground_truth": [
+      "Attention Distraction",
+      "Default Choice"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "music_24--Simple-Radio-3-37_c44c.jpg",
+    "image_id": 279,
+    "ground_truth": [
+      "Disguised Ads"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "music_29--Sticher-0-52_6901.jpg",
+    "image_id": 280,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "music_22--Starmaker-3-4_fbeb.jpg",
+    "image_id": 281,
+    "ground_truth": [
+      "Gamification",
+      "Nagging"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "music_24--Simple-Radio-0-8_df32.jpg",
+    "image_id": 282,
+    "ground_truth": [
+      "Disguised Ads"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "entertainment_25--Dollify-4-20_36cb.jpg",
+    "image_id": 283,
+    "ground_truth": [
+      "Nagging"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "communication_3--textnow-5-26_21c0.jpg",
+    "image_id": 284,
+    "ground_truth": [
+      "Attention Distraction",
+      "Default Choice"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "music_23--Tidal-2-6_4894.jpg",
+    "image_id": 285,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "communication_3--textnow-1-8_115e.jpg",
+    "image_id": 286,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "communication_11--firefox-4-32_79cc.jpg",
+    "image_id": 287,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "music_3--Drum-Pad-8-18_cf3e.jpg",
+    "image_id": 288,
+    "ground_truth": [
+      "Nagging"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "music_11--Edijing-mix-1-35_ed63.jpg",
+    "image_id": 289,
+    "ground_truth": [
+      "Nagging"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "music_14--Voice-Recorder-1-41_e6bb.jpg",
+    "image_id": 290,
+    "ground_truth": [
+      "Nagging"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "entertainment_16--Color-by-Number-4-39_0423.jpg",
+    "image_id": 291,
+    "ground_truth": [
+      "Nagging"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "communication_28--wechat-3-49_b1ca.jpg",
+    "image_id": 292,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "communication_29--Messenger-0-26_23dc.jpg",
+    "image_id": 293,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "music_21--TuneIn-Radio-0-16_e31e.jpg",
+    "image_id": 294,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "communication_1--messenger-text-and-video-1-25_9979.jpg",
+    "image_id": 295,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "music_8--Free-Music-Unlimited-Offline-0-3_618f.jpg",
+    "image_id": 296,
+    "ground_truth": [
+      "Nagging"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "music_1--Spotify-1-13_d144.jpg",
+    "image_id": 297,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "communication_29--Messenger-0-19_1989.jpg",
+    "image_id": 298,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "music_11--Edijing-mix-8-32_7eda.jpg",
+    "image_id": 299,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "communication_20--call-free-free-online-1-51_ce2e.jpg",
+    "image_id": 300,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "music_12--Free-Ringtone-0-15_3a76.jpg",
+    "image_id": 301,
+    "ground_truth": [
+      "Attention Distraction",
+      "Default Choice",
+      "Nagging"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "communication_2--whatsapp-2-14_e5de.jpg",
+    "image_id": 302,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "entertainment_2--Google-Play-Games-0-17-a_1a70.jpg",
+    "image_id": 303,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "music_4--SounCloud-0-46-snap3_0d6c.jpg",
+    "image_id": 304,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "music_30--Music-Bass-Equalizer-0-12_24d3.jpg",
+    "image_id": 305,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "communication_30--Brave-0-22_8965.jpg",
+    "image_id": 306,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "communication_19--Talkatone-4-27_1499.jpg",
+    "image_id": 307,
+    "ground_truth": [
+      "Disguised Ads"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "music_15--Volume-Booster-0-46_a68c.jpg",
+    "image_id": 308,
+    "ground_truth": [
+      "Default Choice",
+      "Nagging"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "entertainment_19--Face-Secret-Master-0-58_e91a.jpg",
+    "image_id": 309,
+    "ground_truth": [
+      "Nagging"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "entertainment_14--Daily-Pixel---Color-By-Number-6-18_79d8.jpg",
+    "image_id": 310,
+    "ground_truth": [
+      "Nagging"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "communication_22--viber-2-16_83a4.jpg",
+    "image_id": 311,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "communication_27--boss-revolution-0-37_221f.jpg",
+    "image_id": 312,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "entertainment_20--Face-Master-0-44_00a3.jpg",
+    "image_id": 313,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "music_17--Free-Music-8-40_4b8a.jpg",
+    "image_id": 314,
+    "ground_truth": [
+      "Disguised Ads"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "music_17--Free-Music-0-18_37a6.jpg",
+    "image_id": 315,
+    "ground_truth": [
+      "Nagging"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "music_11--Edijing-mix-4-59_6039.jpg",
+    "image_id": 316,
+    "ground_truth": [
+      "Nagging"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "communication_29--Messenger-1-11_8b7e.jpg",
+    "image_id": 317,
+    "ground_truth": [
+      "Default Choice",
+      "Gamification"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "music_21--TuneIn-Radio-1-14_6762.jpg",
+    "image_id": 318,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "music_11--Edijing-mix-5-11_ec94.jpg",
+    "image_id": 319,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "entertainment_19--Face-Secret-Master-0-21_5fda.jpg",
+    "image_id": 320,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "communication_6--yahoo-email-2-51_8868.jpg",
+    "image_id": 321,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "music_2--Youtube-Music-0-8_89fe.jpg",
+    "image_id": 322,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "communication_29--Messenger-0-45_792d.jpg",
+    "image_id": 323,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "communication_10--kik-1-30_e5dd.jpg",
+    "image_id": 324,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "music_6--MP3-Music-Downloader-_-Free-Music-Download-0-14_4df9.jpg",
+    "image_id": 325,
+    "ground_truth": [
+      "Disguised Ads"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "communication_13--telegram-1-41_c3b3.jpg",
+    "image_id": 326,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "music_22--Starmaker-8-1_9e27.jpg",
+    "image_id": 327,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "music_1--Spotify-1-6_55ff.jpg",
+    "image_id": 328,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "music_8--Free-Music-Unlimited-Offline-0-13_9865.jpg",
+    "image_id": 329,
+    "ground_truth": [
+      "Disguised Ads"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "communication_7--groupme-4-22_8baa.jpg",
+    "image_id": 330,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "entertainment_19--Face-Secret-Master-2-40_3ce2.jpg",
+    "image_id": 331,
+    "ground_truth": [
+      "Attention Distraction",
+      "Default Choice"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "music_16--Google-Podcast-0-20_c5af.jpg",
+    "image_id": 332,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "communication_24--Line-0-7_308e.jpg",
+    "image_id": 333,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "entertainment_16--Color-by-Number-3-21_5060.jpg",
+    "image_id": 334,
+    "ground_truth": [
+      "Gamification",
+      "Nagging"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "music_22--Starmaker-3-8_27d0.jpg",
+    "image_id": 335,
+    "ground_truth": [
+      "Attention Distraction"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "communication_16--messenger-free-texting-app-2-8_6078.jpg",
+    "image_id": 336,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "communication_30--Brave-0-12_9c44.jpg",
+    "image_id": 337,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": null
+  },
+  {
+    "image_name": "music_2--Youtube-Music-1-6_21ff.jpg",
+    "image_id": 338,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": null
+  }
+]

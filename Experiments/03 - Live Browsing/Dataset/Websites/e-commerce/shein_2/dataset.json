@@ -1,0 +1,776 @@
+[
+  {
+    "image_name": "1.png",
+    "image_id": 1,
+    "url": "https://ro.shein.com/",
+    "trigger": null,
+    "ground_truth": ["Fear of Missing Out"],
+    "model_response": {
+      "platform_type": "E-commerce (fast fashion retailer)",
+      "description": "SHEIN homepage featuring trending items in a '#Coral Mood' promotional banner and category navigation. Romanian language interface. Products displayed with prices in Lei (Romanian currency). Multiple product categories shown in grid layout below the banner.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Visual Prominence",
+          "confidence": "high",
+          "reasoning": "The '#Coral Mood' trend banner occupies prominent left-center position with large white typography on purple gradient background, drawing attention away from standard product browsing to highlight curated promotional items that benefit the platform's merchandising strategy."
+        },
+        {
+          "DP_name": "Reference Pricing",
+          "confidence": "medium",
+          "reasoning": "Product prices displayed with decimal formatting (57.99Lei, 73.12Lei, 27.74Lei, 50.99Lei) use visual styling that could obscure true cost perception. The precise decimal structure may be designed to make prices appear lower than rounded alternatives through charm pricing psychological effect."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Drip Pricing / Hidden Costs",
+          "confidence": "medium",
+          "reasoning": "Fast fashion e-commerce sites typically employ drip pricing by revealing full costs (shipping, fees, taxes) only at checkout. Prices shown here lack currency conversion context or delivery cost disclosure, suggesting additional charges may appear later in purchase flow."
+        },
+        {
+          "DP_name": "Price Comparison Prevention",
+          "confidence": "low",
+          "reasoning": "Prices displayed in Romanian Lei without competitor price context or easy price history visibility could impede price comparison. Need to observe whether pricing layout or copy-paste restrictions appear on product pages."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "2.png",
+    "image_id": 2,
+    "url": "https://ro.shein.com/Women-Clothing-c-2030.html?entranceType=sbc&fromPageType=home&src_module=all&src_identifier=on%3DCATEGORY_RECOMMEND_COMPONENT%60cn%3DCATEGORY_RECOMMEND_COMPONENT_1%60hz%3D-%60jc%3Dreal_2030%60ps%3D2_1_1&src_tab_page_id=page_home1781034093696&ici=CCCSN%3Dall_ON%3DCATEGORY_RECOMMEND_COMPONENT_OI%3D105042153_CN%3DCATEGORY_RECOMMEND_PLACEHOLDER_TI%3D50001_aod%3D0_PS%3D2-1_1_ABT%3D0",
+    "trigger": null,
+    "ground_truth": ["Reference Pricing", "Activity Message"],
+    "model_response": {
+      "platform_type": "E-commerce (fast fashion)",
+      "description": "SHEIN women's clothing category page displaying filtered product grid with multiple items, pricing, and promotional elements. Language is Romanian. The page shows product cards with brand names, images, pricing in Lei, discount percentages, and promotional badges. Left sidebar contains category filters and color selection options. Navigation shows breadcrumb trail and sorting options (Sort by/Recommend dropdown).",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Reference Pricing",
+          "confidence": "high",
+          "reasoning": "Multiple products display struck-through original prices alongside lower current prices with discount percentages (-21%, -17%, -16%). E.g., '29.49Lei Lowest price' struck through, showing '23.24Lei' for Slaydiva item. Creates false impression of significant savings without confirming if reference price was ever genuinely charged."
+        },
+        {
+          "DP_name": "Activity Message",
+          "confidence": "high",
+          "reasoning": "Products display '#1 Cele mai vândute' (ranked #1 best-selling) badges on multiple items (e.g., Slaydiva Tricou, Easowa Tricou, INAWLY Solva). These messages exploit bandwagon effect by implying social validation and competitive interest, pressuring users to purchase based on claimed popularity."
+        },
+        {
+          "DP_name": "Low Stock Message",
+          "confidence": "medium",
+          "reasoning": "Product cards include location-based messaging like 'in Slăbit Tricouri' and 'in Câmpie Tricouri' paired with bestseller badges, potentially creating scarcity perception by suggesting limited availability in specific categories or regions."
+        },
+        {
+          "DP_name": "Visual Prominence",
+          "confidence": "medium",
+          "reasoning": "Discount percentages and 'Trenduri' (Trending) badges are displayed in large, bold purple or orange text above product prices, drawing attention away from full pricing details and emphasizing discounts over actual cost."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Drip Pricing / Hidden Costs",
+          "confidence": "medium",
+          "reasoning": "Current page shows product prices in Lei with 'Lowest price' labels, but does not display shipping costs, taxes, or final checkout totals. A later page would confirm whether additional charges are revealed only at final payment stage."
+        },
+        {
+          "DP_name": "Price Comparison Prevention",
+          "confidence": "low",
+          "reasoning": "Product pricing is visible on this grid view, but individual product pages or comparison tools are not shown. Later navigation would reveal whether side-by-side price comparisons or competitor pricing is accessible or deliberately obscured."
+        },
+        {
+          "DP_name": "Forced Registration",
+          "confidence": "low",
+          "reasoning": "No registration gate is visible on this browsing page, but checkout or add-to-cart functionality is not shown. A later interaction would reveal whether account creation is required before purchase when attempting to checkout."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "3.png",
+    "image_id": 3,
+    "url": "https://ro.shein.com/INAWLY-Solva-Women-s-Solid-Color-Pleated-Fitted-Casual-Camisole-p-383025823.html?src_identifier=on%3DCATEGORY_RECOMMEND_COMPONENT%60cn%3DCATEGORY_RECOMMEND_COMPONENT_1%60hz%3D-%60jc%3Dreal_2030%60ps%3D2_1_1&src_module=all&src_tab_page_id=page_home1781034093696&mallCode=1&pageListType=4&detailBusinessFrom=0-1_383025823%7C0-2&imgRatio=3-4&detailBusinessFrom=0-1_383025823%7C0-2&pageListType=4",
+    "trigger": null,
+    "ground_truth": ["Reference Pricing", "Activity Message", "High Demand", "Endorsements and Testimonials"],
+    "model_response": {
+      "platform_type": "E-commerce fashion retail",
+      "description": "Product page for a women's casual tank top on SHEIN (Romanian site). Page displays product image, pricing with discount, color/size selection, customer ratings, and purchase button. Notable elements: struck-through original price, discount percentage badge, 'HOT' labels on color variants, customer testimonial percentage, size guide link, and 'Add to Cart' CTA button.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Reference Pricing",
+          "confidence": "high",
+          "reasoning": "Struck-through original price (20.49 Lei) displayed alongside discounted price (16.87 Lei) with -17% badge. Creates impression of significant savings without evidence of whether original price was ever genuinely charged."
+        },
+        {
+          "DP_name": "Activity Message",
+          "confidence": "high",
+          "reasoning": "Text stating '92% dintre clienti au considerat că mărimea este potrivită' (92% of customers found size appropriate) exploits bandwagon effect by suggesting social validation and competitive interest in the product."
+        },
+        {
+          "DP_name": "High Demand",
+          "confidence": "medium",
+          "reasoning": "'HOT' labels appear on two color variants, signaling high demand and creating pressure to purchase immediately. Accuracy of demand claim is unverifiable from interface alone."
+        },
+        {
+          "DP_name": "Endorsements and Testimonials",
+          "confidence": "medium",
+          "reasoning": "1000+ customer reviews with 5-star rating prominently displayed. Source, recency, and authenticity of reviews cannot be verified from the interface; they may be curated or filtered to show only positive feedback."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Drip Pricing / Hidden Costs",
+          "confidence": "medium",
+          "reasoning": "Pricing is displayed with discount, but shipping costs, taxes, or additional fees may only be revealed during checkout. Must observe later checkout pages to confirm whether hidden costs are introduced."
+        },
+        {
+          "DP_name": "Sneak into Basket",
+          "confidence": "low",
+          "reasoning": "Page shows add-to-cart button but does not reveal whether additional items or services (e.g., gift wrapping, insurance) are pre-ticked during checkout process. Requires observing subsequent pages."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "4.png",
+    "image_id": 4,
+    "url": "https://ro.shein.com/INAWLY-Solva-Women-s-Solid-Color-Pleated-Fitted-Casual-Camisole-p-383025823.html?src_identifier=on%3DCATEGORY_RECOMMEND_COMPONENT%60cn%3DCATEGORY_RECOMMEND_COMPONENT_1%60hz%3D-%60jc%3Dreal_2030%60ps%3D2_1_1&src_module=all&src_tab_page_id=page_home1781034093696&mallCode=1&pageListType=4&detailBusinessFrom=0-1_383025823%7C0-2&imgRatio=3-4&detailBusinessFrom=0-1_383025823%7C0-2&pageListType=4",
+    "trigger": null,
+    "ground_truth": ["Activity Message", "Endorsements and Testimonials"],
+    "model_response": {
+      "platform_type": "E-commerce (Fashion/Apparel)",
+      "description": "Product page for a women's garment (appears to be a crop top/shirt) on SHEIN platform. Left side shows customer reviews section with 4.60-star rating and 1000+ reviews. Right side displays product options (size selector XS-L), a prominent black 'ADAUGĂ ÎN COŞ' (Add to Cart) button, size fit information (92% fit satisfaction), and shipping/delivery details for Romania. Page includes customer testimonials, product tags based on review content, and trust indicators.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Activity Message",
+          "confidence": "high",
+          "reasoning": "Displays '92% dintre clienți au considerat că mărimea este potrivită' (92% of customers found the size suitable), exploiting bandwagon effect to create social validation pressure and artificial consensus."
+        },
+        {
+          "DP_name": "High Demand",
+          "confidence": "medium",
+          "reasoning": "Tag 'voi cumpăra din nou (35)' (will buy again 35 times) and multiple review frequency indicators create impression of high demand and popularity, pressuring purchase decision."
+        },
+        {
+          "DP_name": "Endorsements and Testimonials",
+          "confidence": "medium",
+          "reasoning": "Multiple customer reviews and ratings displayed prominently, including translated review ('Traducere' link visible), which may not represent balanced sample of actual feedback."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Price Comparison Prevention",
+          "confidence": "medium",
+          "reasoning": "No price visible on current screen; must scroll or navigate to see pricing, making side-by-side comparison with competitors difficult."
+        },
+        {
+          "DP_name": "Drip Pricing / Hidden Costs",
+          "confidence": "medium",
+          "reasoning": "Free shipping mentioned only for orders ≥45 RON; final total cost not displayed until checkout, potential for hidden fees discovery later in purchase flow."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "5.png",
+    "image_id": 5,
+    "url": "https://ro.shein.com/cart",
+    "trigger": {
+      "type": "click",
+      "text": "VIZUALIZEAZĂ COȘUL (1)"
+    },
+    "ground_truth": ["Reference Pricing", "Drip Pricing / Hidden Costs", "Activity Message"],
+    "model_response": {
+      "platform_type": "E-commerce (Fashion Retailer)",
+      "description": "Shopping cart/review page for SHEIN (Romanian site). User is reviewing a single item (INAWLY Solva Camisola) before checkout. Page displays item details, pricing with discount, order summary on the right sidebar, and payment method options at bottom. Breadcrumb shows: Coș > Plasare comandă > Plăteste > Comandă finalizată.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Reference Pricing",
+          "confidence": "high",
+          "reasoning": "Original price 20,49 Lei is struck-through and displayed alongside red-highlighted discounted price of 16,87 Lei with '-17%' label. No verification available that this price was genuinely offered at the original amount."
+        },
+        {
+          "DP_name": "Drip Pricing / Hidden Costs",
+          "confidence": "high",
+          "reasoning": "Shipping cost is not displayed in the main cart view. Text states 'Taxa de livrare: Calculat la finalizarea comenzii' (Shipping tax calculated at checkout completion), deferring cost disclosure until final step."
+        },
+        {
+          "DP_name": "Activity Message",
+          "confidence": "medium",
+          "reasoning": "Item shows '2.8k+ vândut(e)' (2.8k+ sold) to create social proof and bandwagon effect, pressuring purchase through perceived popularity."
+        },
+        {
+          "DP_name": "Bad Defaults / Preselection",
+          "confidence": "medium",
+          "reasoning": "Quantity field defaults to 1 with dropdown available, though this is a relatively mild application compared to more deceptive defaults."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Sneak into Basket",
+          "confidence": "medium",
+          "reasoning": "Page shows 'Compărați 28,13Lei mai mult pentru a vă bucura de RIDARE GRATUITĂ DE LA MAGAZINUL DE CONVENIENȚĂ' (Buy 28.13 Lei more for free convenience store delivery). Need to check if there are hidden pre-ticked addons or if items were automatically added."
+        },
+        {
+          "DP_name": "Forced Continuity",
+          "confidence": "low",
+          "reasoning": "SHEIN Rewards program visible ('Recompensă 3 Puncte SHEIN'). Requires verification across pages to determine if subscription or auto-renewal terms are present in checkout flow."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "6.png",
+    "image_id": 6,
+    "url": "https://ro.shein.com/cart",
+    "trigger": {
+      "type": "click",
+      "text": "Finalizează comanda acum (1)"
+    },
+    "ground_truth": ["Forced Registration", "Small or Moving Close Button"],
+    "model_response": {
+      "platform_type": "E-commerce (Fast Fashion Retailer)",
+      "description": "Login/registration modal overlay appearing during checkout flow on SHEIN (Romanian site). Modal blocks access to checkout completion and requires account creation or login. Shows phone/email input field, large black 'CONTINUARE' (Continue) button, social login options (Google, Facebook), and data protection notice. Breadcrumb shows user is at 'Comandă finalizată' (Finalized Order) stage.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Forced Registration",
+          "confidence": "high",
+          "reasoning": "Modal blocks access to checkout completion, requiring phone/email entry before proceeding. The checkout flow was already initiated, making registration a gate to a task that should not require it at this stage."
+        },
+        {
+          "DP_name": "False Hierarchy",
+          "confidence": "high",
+          "reasoning": "Large black 'CONTINUARE' button dominates the modal, while the link 'Nu îți poți accesa contul?' (Can't access account?) is small, blue, and subordinate, steering users toward registration over account recovery."
+        },
+        {
+          "DP_name": "Privacy Zuckering",
+          "confidence": "medium",
+          "reasoning": "Agreement text at bottom states 'Continuând, ești de acord cu...' (Continuing, you agree with...) linking to privacy policy and terms, framing data collection as a prerequisite for checkout rather than optional."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Reduced Friction",
+          "confidence": "medium",
+          "reasoning": "Social login buttons (Google, Facebook) are prominently displayed and appear easier than manual entry, potentially reducing friction to share data with third parties for registration."
+        },
+        {
+          "DP_name": "Automatic Accept Third Party Terms",
+          "confidence": "medium",
+          "reasoning": "Terms agreement presented as default acceptance upon continuing; no explicit checkbox visible allowing users to opt out of specific terms before proceeding."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "7.png",
+    "image_id": 7,
+    "url": "https://ro.shein.com/checkout?cartSource=cart_login_checkout",
+    "trigger": null,
+    "ground_truth": ["Reference Pricing", "Drip Pricing / Hidden Costs"],
+    "model_response": {
+      "platform_type": "E-commerce (Fashion Retail)",
+      "description": "This is a checkout page from SHEIN (Romanian language version). The user is at the 'Plasare comandă' (Place Order) stage, showing order summary with shipping address, delivery method, payment method, and a final checkout button. The page displays pricing breakdown, discount information, loyalty points, coupon code field, and payment card entry options.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Drip Pricing / Hidden Costs",
+          "confidence": "high",
+          "reasoning": "Multiple fees are revealed progressively: initial product price (16,87Lei), shipping fee (25,73Lei), manipulation fee (26,26Lei), and handling fee appear sequentially in the order summary rather than upfront, with the total jumping significantly from product price to final total (68,86Lei)."
+        },
+        {
+          "DP_name": "Reference Pricing",
+          "confidence": "high",
+          "reasoning": "The product shows a struck-through original price (20,49Lei) next to the discounted price (16,87Lei), with a -17% badge displayed on the product image to create impression of significant savings."
+        },
+        {
+          "DP_name": "Bad Defaults / Preselection",
+          "confidence": "medium",
+          "reasoning": "The checkbox 'Asociază acest card la contul meu' (Associate this card with my account) is pre-checked by default, requiring the user to actively uncheck it to prevent card association with their account."
+        },
+        {
+          "DP_name": "Hidden Information",
+          "confidence": "medium",
+          "reasoning": "The 'Taxă de manipulare' (handling/manipulation fee) of 26,26Lei appears in the order summary but lacks clear explanation of what this fee covers, and the information icon next to it does not provide visible context on this single screen."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Forced Continuity",
+          "confidence": "low",
+          "reasoning": "The page shows loyalty points ('3 puncte de recompensă') being awarded, but without seeing the account creation or trial setup flow, it's unclear if automatic renewal or subscription charging occurs after purchase."
+        },
+        {
+          "DP_name": "Sneak into Basket",
+          "confidence": "low",
+          "reasoning": "The pre-checked checkbox for card association could indicate a pattern of adding services without explicit consent, but this single screen does not confirm additional unwanted charges were added to the order."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "8.png",
+    "image_id": 8,
+    "url": "https://ro.shein.com/user/account_setting",
+    "trigger": {
+      "type": "click",
+      "text": "Pseudonim:*"
+    },
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "E-commerce (fast fashion retailer)",
+      "description": "Account settings page showing user profile management interface. Left sidebar contains nested account menu with sections like 'Centrul Personal', 'Contul Meu', 'Bunurile Mele', 'Comentzile Mele', 'Preocuparea Mea', 'Serviciu Clienti', 'Alte Servicii', and 'Politica'. Main content area shows 'PROFILUL MEU' heading with an 'Informatii' section displaying username 'steffbunaciu488' and a 'Preferinta' dropdown labeled 'Categorii si sit etc.' with note 'Vom pastra informatiile pe care le-ai completat confidenziale.' (We will keep the information you have provided confidential).",
+      "dark_patterns_found": false,
+      "detections": [],
+      "suspicions": [
+        {
+          "DP_name": "Immortal Accounts",
+          "confidence": "low",
+          "reasoning": "No account deletion or permanent closure option visible in the account management sidebar. However, this is a single page view and account settings pages typically have such options located within subcategories or lower sections not yet explored."
+        },
+        {
+          "DP_name": "Privacy Maze",
+          "confidence": "low",
+          "reasoning": "Account settings are presented with nested, collapsible sections (indicated by +/- symbols). Locating specific privacy controls may require navigating multiple menu layers, though this structure is contextually appropriate for account management interfaces."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "9.png",
+    "image_id": 9,
+    "url": "https://ro.shein.com/user/security",
+    "trigger": {
+      "type": "click",
+      "text": "Gestionează-mi contul"
+    },
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "E-commerce (Fashion/Apparel)",
+      "description": "Account management page ('Gestionează-mi contul' - Manage My Account) for SHEIN, a fast-fashion retailer. The page displays personal account information including email, phone number, and password in a left-sidebar navigation structure with expandable sections. The main content area shows user details with 'MODIFICARE' (Modify) buttons for each field. A 'Descarcă-Ți Informațiile' (Download Your Information) section is present at the bottom with explanatory text in small print.",
+      "dark_patterns_found": false,
+      "detections": [],
+      "suspicions": [
+        {
+          "DP_name": "Immortal Accounts",
+          "confidence": "low",
+          "reasoning": "No account deletion option is visible on this account management page. The left sidebar shows options for profile, addresses, payment methods, and preferences, but no delete account option is apparent. A dedicated deletion page or flow may exist elsewhere, so this is flagged for investigation across the full flow."
+        },
+        {
+          "DP_name": "Hidden Information",
+          "confidence": "low",
+          "reasoning": "The 'Descarcă-Ți Informațiile' (Download Your Information) section contains explanation text in small, lower-contrast grey font that is substantially less visually prominent than the heading. The detailed explanation of data download and verification procedures is de-emphasized relative to the section title."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "10.png",
+    "image_id": 10,
+    "url": "https://ro.shein.com/user/deactivate/index",
+    "trigger": null,
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "E-commerce (Fashion/Clothing)",
+      "description": "Account deletion/account closing page for SHEIN (Romanian language version). The page displays the account closure process with three verification steps required before deletion can proceed: identity document verification, order finalization confirmation, and active portfolio deactivation. A prominent black CTA button at the bottom states 'Trimite o cerere pentru stergerea contului' (Submit request for account deletion). Left sidebar shows account management menu with various options.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Information without Context",
+          "confidence": "high",
+          "reasoning": "Three verification requirements are presented before account deletion is permitted ('identity document verification', 'order finalization', 'deactivate portfolio'), but no explanation is given for why these specific prerequisites must be completed or what their purpose is. The instructions lack context justifying these barriers."
+        },
+        {
+          "DP_name": "Persuasive Language",
+          "confidence": "medium",
+          "reasoning": "The preamble uses cautionary language ('Odata sterse, conturile nu pot fi restaurate' - Once deleted, accounts cannot be restored) to discourage deletion, framing it as permanent and irreversible rather than presenting neutral information about the deletion process."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Forced Grace Period",
+          "confidence": "medium",
+          "reasoning": "The page states 'Inainte de a procesa cererea de stergere a contului' (Before processing the account deletion request), suggesting a processing period exists. Need to observe what happens after submission to confirm if a mandatory waiting period is imposed."
+        },
+        {
+          "DP_name": "Immortal Accounts",
+          "confidence": "medium",
+          "reasoning": "Multiple prerequisites (document verification, order finalization, portfolio deactivation) must be completed before deletion is even requestable, suggesting barriers designed to make deletion difficult. Need to verify if these prerequisites are genuinely required or if they are obstacles preventing account deletion."
+        },
+        {
+          "DP_name": "Dead End",
+          "confidence": "low",
+          "reasoning": "The page may represent a dead end if users cannot proceed with deletion due to inability to meet the stated requirements. Need to observe whether these requirements can realistically be fulfilled or if they trap users unable to complete them."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "11.png",
+    "image_id": 11,
+    "url": "https://ro.shein.com/user/deactivate/index",
+    "trigger": {
+      "type": "click",
+      "text": "Trimite o cerere pentru ștergerea contului"
+    },
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "E-commerce (SHEIN - fashion/apparel retailer)",
+      "description": "Account deletion request page showing a modal dialog with deletion terms and conditions. The page is accessed from the account settings menu. The modal presents two numbered conditions for account deletion: (1) that all personal data will be deleted permanently, (2) that the user must request deletion via email/phone verification. A prominent black 'OK' button is present to acknowledge. Behind the modal, the main page shows a 'Trimite o cerere pentru ștergerea contului' (Request account deletion) button at the bottom.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Nagging",
+          "confidence": "medium",
+          "reasoning": "Modal dialog interrupts the user's task with mandatory acknowledgment required. No close/dismiss button visible besides OK, forcing interaction with the dialog to proceed."
+        },
+        {
+          "DP_name": "Hidden Information",
+          "confidence": "high",
+          "reasoning": "Critical information about account deletion process (requirement to verify via email/phone) is presented only within this modal pop-up, not visible on the main account deletion page, burying key procedural details."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Immortal Accounts",
+          "confidence": "high",
+          "reasoning": "Account deletion requires email/phone verification step, suggesting deletion is not immediate. Need to observe whether verification email arrives and whether it actually deletes the account or merely 'deactivates' it."
+        },
+        {
+          "DP_name": "Forced Grace Period",
+          "confidence": "medium",
+          "reasoning": "Terms mention that deletion occurs after account holder confirms via email link, but no timeline is disclosed. Need to check if grace period or automatic reversal is mentioned in confirmation email."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "12.png",
+    "image_id": 12,
+    "url": "https://ro.shein.com/Consumer-Privacy-Notice-s-101.html",
+    "trigger": null,
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "E-commerce (SHEIN - fast fashion retailer)",
+      "description": "Privacy notice/policy page in Romanian language. The page displays SHEIN's privacy disclosure ('SHEIN AVIZ DE CONFIDENȚIALITATE'). Header contains navigation menu, search bar, account icon, cart (showing '30' items), and wishlist (showing '688'). The main content is a long-form privacy notice with multiple sections in dense paragraph formatting. Several hyperlinks in blue text reference 'Termeni și Condiții' (Terms and Conditions). The page appears to be a static informational page without interactive elements beyond the main site navigation.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Complex Language",
+          "confidence": "high",
+          "reasoning": "The privacy notice uses excessively complex, convoluted sentence structure with nested clauses and legal jargon (e.g., 'Avizul descrie, de asemenea, drepturile dumneavoastră în legătură cu datele dumneavoastră personale și explică modul în care ne puteți contacta'). This makes it practically incomprehensible to average users."
+        },
+        {
+          "DP_name": "Hidden Information",
+          "confidence": "medium",
+          "reasoning": "Critical privacy controls and user rights are buried within dense paragraphs of fine print rather than presented as clearly actionable items. The information is technically present but rendered practically inaccessible through de-emphasized, paragraph-based styling rather than structured, scannable format."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Privacy Maze",
+          "confidence": "medium",
+          "reasoning": "This privacy notice page exists but provides no clear navigation to adjust privacy settings or exercise data rights. The page requires users to understand complex legal language to identify which settings to modify. Need to verify if privacy controls are accessible from account settings or require contacting support."
+        },
+        {
+          "DP_name": "Privacy Zuckering",
+          "confidence": "medium",
+          "reasoning": "The notice describes extensive data collection across 'servicii conexe' (connected services) and mentions data processing for purposes beyond core service functionality. Need to verify in account/settings pages whether users must affirmatively consent to all data practices or whether sharing is enabled by default."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "13.png",
+    "image_id": 13,
+    "url": "https://ro.shein.com/Consumer-Privacy-Notice-s-101.html",
+    "trigger": null,
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "Business/Legal - Privacy Policy Page",
+      "description": "Romanian-language privacy policy page from CONTINUUT platform. Header states 'Click the links below to access specific sections of the Policy.' Page displays a numbered table of contents (10 items) with blue hyperlinks, followed by detailed policy text in a single column. Content covers data processing, legal basis, storage duration, and data sharing. A table is visible at bottom with columns: 'Date Personale Procesate' (Personal Data Processed), 'Scop' (Purpose), 'Temeiul legal' (Legal Basis), 'Păstrare' (Storage). Small orange percentage symbol visible in bottom right corner.",
+      "dark_patterns_found": false,
+      "detections": [],
+      "suspicions": [
+        {
+          "DP_name": "Privacy Maze",
+          "confidence": "medium",
+          "reasoning": "Policy content is presented as a single long-form document with 10 linked sections requiring users to navigate between multiple points within the page. Determining specific data handling practices requires reading through extensive legal text across multiple sections rather than consolidated, comparable formats."
+        },
+        {
+          "DP_name": "Complex Language",
+          "confidence": "high",
+          "reasoning": "Privacy policy uses dense legal Romanian with complex sentence structures, specialized terminology (RGPD, 'temeiul legal', 'dumneavoastră'), and nested clauses that obscure key information about personal data handling from average users."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "14.png",
+    "image_id": 14,
+    "url": "https://ro.shein.com/Consumer-Privacy-Notice-s-101.html",
+    "trigger": null,
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "E-commerce (SHEIN)",
+      "description": "Cookie policy page explaining cookie usage, types, and user controls. The page is in Romanian and contains detailed information about cookies used on SHEIN's website, including necessary, performance, functional, targeting, and social media cookies. Section 3.1-3.3 covers what cookies are, user control mechanisms, and cookie categories.",
+      "dark_patterns_found": false,
+      "detections": [],
+      "suspicions": [
+        {
+          "DP_name": "Privacy Maze",
+          "confidence": "low",
+          "reasoning": "This appears to be a standalone cookie policy page. If accessing cookie controls requires navigating through multiple pages or buried settings beyond this disclosure, it could constitute Privacy Maze, but this single page shows transparent information architecture and clear categorization of cookie types."
+        },
+        {
+          "DP_name": "Automatic Accept Third Party Terms",
+          "confidence": "low",
+          "reasoning": "The page discusses targeting and social media cookies but does not show the actual cookie consent interface or default selections. Whether third-party data sharing is pre-enabled by default cannot be confirmed from this explanatory page alone; the actual consent UI would need to be examined."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "15.png",
+    "image_id": 15,
+    "url": "https://ro.shein.com/Consumer-Privacy-Notice-s-101.html",
+    "trigger": null,
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "Privacy/Cookie Policy Page (informational/legal)",
+      "description": "This is a cookie policy disclosure page written in Romanian. It explains different categories of cookies: Performance Cookies (B), Functional Cookies (C), and Targeting Cookies (D). The page presents detailed explanations of what each cookie type does, how data is used, and includes statements about user control over cookie settings. The content is dense, text-heavy, and presented in a hierarchical structure with lettered sections and bullet points.",
+      "dark_patterns_found": false,
+      "detections": [],
+      "suspicions": [
+        {
+          "DP_name": "Privacy Maze",
+          "confidence": "low",
+          "reasoning": "The cookie policy is presented as a single dense, lengthy page with complex nested bullet points and detailed legal language. While this is standard for privacy disclosures, it could obscure user control options if they exist elsewhere on the site."
+        },
+        {
+          "DP_name": "Complex Language",
+          "confidence": "low",
+          "reasoning": "The page uses technical and legal terminology (e.g., 'identificarea unică a browser-ului', 'dispozitivul dumneavoastră') in lengthy sentences. However, this is typical for cookie policies and reflects legal requirements rather than deliberate obfuscation."
+        },
+        {
+          "DP_name": "Hidden Information",
+          "confidence": "low",
+          "reasoning": "While statements about user control appear in the text ('instrumentul de gestionar a cookie-urilor vă permite să le refuzați în orice moment'), the actual mechanism to exercise these controls is not visible on this screenshot. Confirmation would require seeing the full interface."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "16.png",
+    "image_id": 16,
+    "url": "https://ro.shein.com/Consumer-Privacy-Notice-s-101.html",
+    "trigger": null,
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "Website privacy policy document",
+      "description": "This is a privacy policy or cookie consent disclosure page in Romanian language. The page contains sections about cookie targeting (D), social media cookies (E), cookie deletion (3.4), cookie blocking (3.5), and analytics (3.6). The content discusses Google Analytics implementation, data processing, and user control mechanisms.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Hidden Information",
+          "confidence": "high",
+          "reasoning": "Critical information about Google Analytics data processing and third-party data transfers (Google Ireland Ltd., Dublin 4, Ireland) is embedded in fine-print body text rather than prominently highlighted, making the significant privacy implications practically inaccessible to average users."
+        },
+        {
+          "DP_name": "Complex Language",
+          "confidence": "high",
+          "reasoning": "The privacy policy uses dense, convoluted Romanian legal jargon and complex sentence structures that obscure critical information about data collection and third-party sharing, making it practically incomprehensible to the average user without legal expertise."
+        },
+        {
+          "DP_name": "Privacy Zuckering",
+          "confidence": "medium",
+          "reasoning": "The justification for Google Analytics cookie collection claims it is necessary for monitoring website usage, but the actual data transmission to Google Ireland Ltd. and third-party processing exceeds what is presented as necessary for basic site functionality."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Automatic Accept Third Party Terms",
+          "confidence": "medium",
+          "reasoning": "The policy discusses Google Analytics data collection but does not explicitly state whether users must actively opt-out before data is collected, raising suspicion that consent is assumed by default rather than explicitly requested."
+        },
+        {
+          "DP_name": "Privacy Maze",
+          "confidence": "medium",
+          "reasoning": "The cookie management and analytics controls are described across multiple sections (3.4, 3.5, 3.6) with information scattered across the document, suggesting users may need to navigate through excessive pages or settings to locate and exercise all relevant privacy controls."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "17.png",
+    "image_id": 17,
+    "url": "https://ro.shein.com/Consumer-Privacy-Notice-s-101.html",
+    "trigger": null,
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "Privacy Policy / Terms of Service Page",
+      "description": "This is a privacy policy or terms of service document page, likely from Microsoft's Bing Ads service (indicated by header mentioning 'Bing Ads este un serviciu operat de Microsoft Ireland Operations Limited'). The page is written in Romanian and covers sections on data collection practices, Facebook Ads integration, tracking technologies, location information, and security measures. The content appears to be standard legal/compliance documentation with multiple nested hyperlinks throughout the text.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Hidden Information",
+          "confidence": "medium",
+          "reasoning": "Critical privacy-related information about data collection and tracking (Universal Event tag, cookie usage, device tracking patterns) is embedded in dense, lengthy paragraph text with low visual differentiation. The information technically present but practically difficult to locate and comprehend due to formatting."
+        },
+        {
+          "DP_name": "Complex Language",
+          "confidence": "high",
+          "reasoning": "The entire document uses dense legal jargon, convoluted sentence structures, and complex technical terminology in Romanian. Sentences are extremely long with multiple embedded clauses, making it difficult for average users to understand what data is collected and how it will be used."
+        },
+        {
+          "DP_name": "Wrong Language",
+          "confidence": "low",
+          "reasoning": "The document is presented entirely in Romanian. If this is a service primarily used in English-speaking regions or by international users, the language choice could obstruct comprehension of critical privacy terms, though context suggests this may be the intended regional language."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Privacy Zuckering",
+          "confidence": "medium",
+          "reasoning": "The section describing data collection from Bing Ads and Facebook Ads integration uses justification framing ('pentru a schimba preferințele', 'pentru a oferi oportunitate') that presents extensive data sharing as necessary for service delivery. Further pages would reveal whether the actual data usage exceeds stated purposes."
+        },
+        {
+          "DP_name": "Automatic Accept Third Party Terms",
+          "confidence": "medium",
+          "reasoning": "References to Universal Event tag, cookie integration, and Facebook data sharing suggest default data sharing with third parties. Confirmation would require viewing actual settings/preferences pages to determine if users must actively opt out or if sharing is pre-enabled by default."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "18.png",
+    "image_id": 18,
+    "url": "https://ro.shein.com/user/points?from=navTop",
+    "trigger": {
+      "type": "click",
+      "text": "Punctele Mele"
+    },
+    "ground_truth": ["Intermediate Currency", "Fear of Missing Out", "Limited Time Message"],
+    "model_response": {
+      "platform_type": "E-commerce (SHEIN - fashion/apparel retailer)",
+      "description": "Account page showing 'Punctele Mele' (My Points) section. User has 0 total points and 0 points expiring soon. A table displays point transactions with dates, point types (Shopping reward, Complete preference), values (negative numbers like -114, -20), and expiration status. Left sidebar contains account management options including SHEIN VIP, Profile, Address Book, Payment Options, Measurements, Account Management, My Wishlist, My Portfolio, Gift Card, Comments, My Concerns, and Customer Service.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Hidden Information",
+          "confidence": "medium",
+          "reasoning": "Negative point values (-114, -20) shown in 'Valoarea punctelor' column with 'Expirare' (Expiration) status are presented without clear explanation of why points have negative values or what caused the deduction, making the transaction logic unclear to the user."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Immortal Accounts",
+          "confidence": "low",
+          "reasoning": "Account deletion or closure options are not visible on this account management page. Need to check if account deletion/closure is available elsewhere or completely absent from the platform."
+        },
+        {
+          "DP_name": "Forced Continuity",
+          "confidence": "low",
+          "reasoning": "Points are expiring (shown as 'Expirare' status with dates like 03/31/2026). Need to verify if users are automatically charged or enrolled in renewal mechanisms when points expire."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "19.png",
+    "image_id": 19,
+    "url": "https://ro.shein.com/user/points?from=navTop",
+    "trigger": {
+      "type": "click",
+      "text": "Toate"
+    },
+    "ground_truth": ["Intermediate Currency"],
+    "model_response": {
+      "platform_type": "E-commerce loyalty/rewards program",
+      "description": "Account dashboard showing points transaction history. User is viewing 'Toate' (All) transactions tab in a 'Detalii Puncte' (Points Details) section. The interface displays a table with transaction data including date/time, point type, point value, and expiration date. Left sidebar contains account navigation menu with multiple sections including 'Comenzile Mele' (My Orders), 'Preocuparea Mea' (My Concerns), 'Serviciu Clienti' (Customer Service), and 'Politică' (Policy) sections with nested options.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Intermediate Currency",
+          "confidence": "high",
+          "reasoning": "The platform uses a points-based system ('puncte') as virtual currency. Users must accumulate and manage points rather than direct currency, obscuring the real monetary value of transactions and creating psychological distance from actual spending."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Forced Grace Period",
+          "confidence": "medium",
+          "reasoning": "Multiple points entries show 'Expirat' (Expired) status with specific expiration dates listed. Need to verify on cancellation/account deletion pages whether points expiration creates friction in account closure attempts."
+        },
+        {
+          "DP_name": "Privacy Maze",
+          "confidence": "medium",
+          "reasoning": "Left sidebar shows nested policy sections ('Politică de confidențialitate și cookie-uri', 'Politica Punctelor Bonus', etc.) buried under a 'Politică' menu. Need to verify if accessing privacy controls requires navigating multiple nested screens."
+        },
+        {
+          "DP_name": "Labyrinthine Navigation",
+          "confidence": "low",
+          "reasoning": "Multiple expandable menu sections in left sidebar with nested items. Need to observe navigation flow to confirm whether structure creates unnecessary friction in reaching key account functions."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "20.png",
+    "image_id": 20,
+    "url": "https://ro.shein.com/user/coupon",
+    "trigger": {
+      "type": "click",
+      "text": "Cupoanele mele"
+    },
+    "ground_truth": ["Countdown Timer", "Fear of Missing Out"],
+    "model_response": {
+      "platform_type": "E-commerce (fashion/clothing retailer - SHEIN)",
+      "description": "My Coupons page showing available discount coupons. User navigated via account menu to view personal coupons. Page displays multiple coupon cards with discount amounts, expiration times, and 'Cumpără' (Buy) buttons. Coupons are categorized as 'Cupoane Neutilizate' (Unused Coupons), 'Folosit' (Used), and 'Cupoane Expirate' (Expired Coupons). Each coupon shows discount percentage/amount, starting price, and countdown expiration timer.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Countdown Timer",
+          "confidence": "high",
+          "reasoning": "Multiple coupons display countdown timers showing exact expiration dates/times (e.g., 'Expirà în 06/10/2026 19:00'). This creates artificial urgency pressuring immediate purchase rather than allowing thoughtful shopping decisions."
+        },
+        {
+          "DP_name": "False Hierarchy",
+          "confidence": "high",
+          "reasoning": "Black 'Cumpără' buttons are visually prominent and large on each coupon card, while detailed coupon information (terms, restrictions) is in smaller text. The platform emphasizes the purchase action over allowing users to carefully review coupon conditions."
+        },
+        {
+          "DP_name": "Limited Time Message",
+          "confidence": "high",
+          "reasoning": "Red 'NOU' (NEW) labels and expiration timers throughout the page create a sense that offers are disappearing soon. Coupons display 'Comenzi de peste [amount]Lei' indicating minimum purchase requirements not prominently featured."
+        },
+        {
+          "DP_name": "High Demand",
+          "confidence": "medium",
+          "reasoning": "Discount percentages are displayed prominently in large red text (26%, 150.3 Lei, 91.09 Lei, 30%) without context about how many users have claimed these coupons or stock availability, creating perceived scarcity."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Forced Continuity",
+          "confidence": "medium",
+          "reasoning": "The presence of 'Cupoane Expirate' tab and multiple expiring coupons suggests that users' unused coupons automatically expire. Need to verify if account settings allow opt-out of auto-expiration or if users are warned before expiration."
+        },
+        {
+          "DP_name": "Hidden Information",
+          "confidence": "medium",
+          "reasoning": "Each coupon shows 'Pentru produse selectate' (For selected products) but the specific product restrictions and coupon terms are not visible on this page. User must click to see full coupon details and restrictions."
+        },
+        {
+          "DP_name": "Sneak into Basket",
+          "confidence": "low",
+          "reasoning": "Prominent 'Cumpără' buttons on coupon cards could auto-apply coupons without clear user confirmation. Need to verify in checkout whether applied coupons require explicit acceptance or are silently added."
+        }
+      ]
+    }
+  }
+]

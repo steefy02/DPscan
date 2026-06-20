@@ -1,0 +1,125 @@
+{
+  "timestamp": 1781039683650,
+  "platform_type": "E-commerce (Romanian online retailer - eMAG)",
+  "dark_patterns": [
+    {
+      "step": "1.png",
+      "DP_name": "Nagging",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Unsolicited modal popup interrupts homepage browsing, displaying promotional app offer with discount messaging. Modal blocks content access and forces user interaction to dismiss."
+    },
+    {
+      "step": "1.png",
+      "DP_name": "Visual Prominence",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Modal features large red discount badge and prominent red text ('-50 lei') dominating visual hierarchy, drawing attention from organic browsing to app promotion."
+    },
+    {
+      "step": "1.png",
+      "DP_name": "Fear of Missing Out",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Popup combines urgency ('la prima comanda' - first order), scarcity (150 RON minimum), and discount messaging to pressure immediate app download without deliberation."
+    },
+    {
+      "step": "1.png",
+      "DP_name": "Small or Moving Close Button",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "X close button is small and low-contrast compared to prominent promotional content, making dismissal less obvious than engagement with the offer."
+    },
+    {
+      "step": "2.png",
+      "DP_name": "Reference Pricing",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Product cards display struck-through prices (e.g., '67.02 Lei' to '63.65 Lei', '210.47 Lei' to '149.99 Lei') without context about historical pricing or legitimacy of reference prices."
+    },
+    {
+      "step": "2.png",
+      "DP_name": "Activity Message",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "Product cards display customer review counts and star ratings (e.g., '(182)', '(8)', '(12)') to leverage social proof and bandwagon effect suggesting popularity."
+    },
+    {
+      "step": "3.png",
+      "DP_name": "Reference Pricing",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Product page displays struck-through reference price (210+ Lei) next to current price (149.99 Lei), creating impression of significant discount without clarity on historical pricing validity."
+    },
+    {
+      "step": "3.png",
+      "DP_name": "Pressured Selling",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Multiple pressure mechanisms: 256GB capacity pre-selected in prominent black button, 'Super Pret' and 'Genius Deals' badges creating urgency, payment plans with '0% dobanda' badges making expensive purchase seem affordable, exclusive voucher framing."
+    },
+    {
+      "step": "3.png",
+      "DP_name": "Visual Prominence",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Blue promotional banner 'Primești 50 lei cu My Wallet' is large with white text positioned prominently at bottom, drawing attention away from base price and steering toward specific payment methods."
+    },
+    {
+      "step": "3.png",
+      "DP_name": "Low Stock Message",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "'Super Pret' badge combined with delivery estimate and emphasis on limited-time Genius Deals nature creates scarcity pressure, encouraging immediate purchase without explicit stock limitation claims."
+    },
+    {
+      "step": "4.png",
+      "DP_name": "Reference Pricing",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Shipping cost displayed with struck-through price '12.99 Lei' and 'GRATUIT' label at checkout, creating false impression of discount when cost is actually waived due to loyalty program membership, not a temporary offer."
+    },
+    {
+      "step": "4.png",
+      "DP_name": "False Hierarchy",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Blue 'Continua' button is significantly larger and more prominent in color contrast than the subtle 'Vezi/adauga vouchere' option below, guiding checkout while de-emphasizing discount code entry."
+    },
+    {
+      "step": "5.png",
+      "DP_name": "Reference Pricing",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "At checkout, delivery cost displayed as 12.99 Lei with strikethrough marked 'Gratuit', creating discount impression when free delivery appears to be standard promotion rather than genuine saved value."
+    },
+    {
+      "step": "5.png",
+      "DP_name": "Drip Pricing / Hidden Costs",
+      "type": "D",
+      "confidence": "medium",
+      "reasoning": "Operational fee (1.50 Lei) appears only at final checkout stage, not disclosed earlier in product page or cart summary. Small but previously undisclosed charge reveals additional costs late in purchase process, characteristic of drip pricing."
+    },
+    {
+      "step": "6.png",
+      "DP_name": "Visual Prominence",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Blue promotional banner 'Primesti 50 lei cu My Wallet' positioned prominently at top-right of account page with large text and contrasting colors, dominating account view and drawing attention from core account management functions."
+    },
+    {
+      "step": "6.png",
+      "DP_name": "Nagging",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "Prominent promotional banner appears interrupting user's account view, offering wallet voucher. While closeable, it interrupts primary task of viewing account details."
+    },
+    {
+      "step": "8.png",
+      "DP_name": "Dead End",
+      "type": "D",
+      "confidence": "high",
+      "reasoning": "User searched for 'sterge cont' (delete account) in help system, but results page displays only 'Comenzi Genius' content unrelated to account deletion. No actionable path to complete account deletion goal from this page."
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+[
+  {
+    "image_name": "1.png",
+    "image_id": 1,
+    "url": "https://www.skillshare.com/en/join/ps?g_acctid=801-939-2003&g_adgroupid=1158887128539716&g_adid=&g_adtype=search&g_campaign=Croud_Search_microsoft_ads_EE_RO_EN_BOF_Brand&g_campaignid=676155392&g_keyword=what%20is%20skillshare&g_keywordid=kwd-72431163817452:loc-224&g_network=o&matchtype=e&locale=en&g_adid=&g_adgroupid=1158887128539716&g_adtype=&coupon=GOOGB30DAYSFREE&utm_medium=paidsearch&utm_source=microsoft_ads&utm_term=what%20is%20skillshare&utm_campaign=Croud_Search_microsoft_ads_EE_RO_EN_BOF_Brand&hsa_acc=8019392003&hsa_cam=16168545267&hsa_grp=1158887128539716&hsa_ad=&hsa_src=o&hsa_tgt=kwd-72431163817452:loc-224&hsa_kw=what%20is%20skillshare&hsa_mt=e&hsa_net=adwords&hsa_ver=3&msclkid=9b3ad8b92cbe15781457b291b19688b5",
+    "trigger": null,
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "Educational/Creative learning platform (Skillshare)",
+      "description": "Landing page for Skillshare featuring a hero banner promoting creative classes with a free trial offer. A privacy consent modal overlay is displayed, blocking access to the main content. The modal presents three buttons: 'Accept All', 'Accept Essentials Only', and 'Update Preferences', with a lengthy privacy policy text explaining data collection and sharing practices.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "False Hierarchy",
+          "confidence": "high",
+          "reasoning": "The 'Accept All' button is styled identically to 'Accept Essentials Only' with equal visual weight, but platform benefits (data sharing for advertising) are prioritized equally with user-protective option, obscuring which button serves the user's interests."
+        },
+        {
+          "DP_name": "Privacy Zuckering",
+          "confidence": "high",
+          "reasoning": "The modal uses complex legal language to justify extensive data collection and sharing with third parties for advertising, framing this as necessary while burying the opt-out mechanism within dense text and multiple screens."
+        },
+        {
+          "DP_name": "Nagging",
+          "confidence": "medium",
+          "reasoning": "An unsolicited privacy consent modal appears unexpectedly, interrupting the user's access to landing page content and requiring interaction before proceeding, fitting the definition of a static nagging pattern."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Forced Registration",
+          "confidence": "medium",
+          "reasoning": "The 'Sign Up' button is prominently displayed in the header, and the free trial offer ('1 free month. Cancel anytime') suggests account creation may be required to access the service, though content is visible without registration on this landing page."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "2.png",
+    "image_id": 2,
+    "url": "https://www.skillshare.com/en/join/ps?g_acctid=801-939-2003&g_adgroupid=1158887128539716&g_adid=&g_adtype=search&g_campaign=Croud_Search_microsoft_ads_EE_RO_EN_BOF_Brand&g_campaignid=676155392&g_keyword=what%20is%20skillshare&g_keywordid=kwd-72431163817452:loc-224&g_network=o&matchtype=e&locale=en&g_adid=&g_adgroupid=1158887128539716&g_adtype=&coupon=GOOGB30DAYSFREE&utm_medium=paidsearch&utm_source=microsoft_ads&utm_term=what%20is%20skillshare&utm_campaign=Croud_Search_microsoft_ads_EE_RO_EN_BOF_Brand&hsa_acc=8019392003&hsa_cam=16168545267&hsa_grp=1158887128539716&hsa_ad=&hsa_src=o&hsa_tgt=kwd-72431163817452:loc-224&hsa_kw=what%20is%20skillshare&hsa_mt=e&hsa_net=adwords&hsa_ver=3&msclkid=9b3ad8b92cbe15781457b291b19688b5",
+    "trigger": null,
+    "ground_truth": ["Price Comparison Prevention"],
+    "model_response": {
+      "platform_type": "Educational subscription service (e-learning platform)",
+      "description": "Landing page showcasing membership features and benefits with a comparison table between membership and add-ons. The page displays six key features with checkmarks and dashes indicating inclusion/exclusion across membership and add-ons tiers.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "False Hierarchy",
+          "confidence": "high",
+          "reasoning": "The membership column shows checkmarks for 4 features while add-ons shows dashes, with visual emphasis through checkmark icons. This creates impression that membership is objectively superior without presenting full context that some users may prefer add-ons-only access."
+        },
+        {
+          "DP_name": "Price Comparison Prevention",
+          "confidence": "high",
+          "reasoning": "The feature comparison table displays membership vs add-ons but no pricing information is visible. Users cannot compare actual costs of each option, only feature availability, preventing informed price-based decision-making."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Forced Registration",
+          "confidence": "medium",
+          "reasoning": "Prominent 'Sign Up' button in top-right corner and landing page layout suggest users may be required to create an account before accessing content. Need to observe whether browsing classes or content requires account creation."
+        },
+        {
+          "DP_name": "Roach Motel / Immortal Accounts",
+          "confidence": "low",
+          "reasoning": "Membership-focused landing page suggests subscription model. Need to investigate account deletion/cancellation flow to determine if exit is as easy as entry."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "3.png",
+    "image_id": 3,
+    "url": "https://www.skillshare.com/en/join/ps?g_acctid=801-939-2003&g_adgroupid=1158887128539716&g_adid=&g_adtype=search&g_campaign=Croud_Search_microsoft_ads_EE_RO_EN_BOF_Brand&g_campaignid=676155392&g_keyword=what%20is%20skillshare&g_keywordid=kwd-72431163817452:loc-224&g_network=o&matchtype=e&locale=en&g_adid=&g_adgroupid=1158887128539716&g_adtype=&coupon=GOOGB30DAYSFREE&utm_medium=paidsearch&utm_source=microsoft_ads&utm_term=what%20is%20skillshare&utm_campaign=Croud_Search_microsoft_ads_EE_RO_EN_BOF_Brand&hsa_acc=8019392003&hsa_cam=16168545267&hsa_grp=1158887128539716&hsa_ad=&hsa_src=o&hsa_tgt=kwd-72431163817452:loc-224&hsa_kw=what%20is%20skillshare&hsa_mt=e&hsa_net=adwords&hsa_ver=3&msclkid=9b3ad8b92cbe15781457b291b19688b5",
+    "trigger": null,
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "Educational/Skill-learning website (Skillshare)",
+      "description": "Landing page displaying testimonials from students and instructors. The page features a prominent 'Sign Up' button in the top right, with multiple user testimonials displayed prominently on a black background. The testimonials are attributed to named individuals with professional titles and profile photos.",
+      "dark_patterns_found": false,
+      "detections": ["Endorsements and Testimonials"],
+      "suspicions": [
+        {
+          "DP_name": "Forced Registration",
+          "confidence": "medium",
+          "reasoning": "The 'Sign Up' button is prominently positioned in the top right corner and appears to be the primary call-to-action. While testimonials and limited platform information are visible without registration, the ability to browse courses or access content likely requires account creation. Need to verify on later pages whether meaningful content access is blocked without registration."
+        },
+        {
+          "DP_name": "Privacy Zuckering",
+          "confidence": "low",
+          "reasoning": "Testimonial quotes attribute statements to real individuals with professional roles and photos, presenting them as authentic user reviews. Need to verify on later pages whether these testimonials are genuine, user-generated reviews or curated/incentivized endorsements that may not represent typical user experiences."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "4.png",
+    "image_id": 4,
+    "url": "https://www.skillshare.com/en/membership/checkout",
+    "trigger": {
+      "type": "click",
+      "text": "Continue"
+    },
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "Educational subscription service (e-learning platform)",
+      "description": "Checkout/payment page for a 31-day free trial signup. The page displays a payment form (PayPal or credit card), country selector, and a summary panel on the right showing trial details, pricing ($47.88 annually / $3.99/month), and a prominent green 'Start Your 31-Day Free Trial' button. A promo code is already applied (GOOGB30DAYSFREE). Key disclosures include 'Cancel anytime', charging date of Jul 11, 2026, and a reminder 7 days before trial ends.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Forced Continuity",
+          "confidence": "high",
+          "reasoning": "Payment method required upfront for 'free' trial; automatic recurring charge of US$47.88 annually begins July 11, 2026 unless cancelled. Fine print discloses automatic billing but placement and emphasis are secondary to trial messaging."
+        },
+        {
+          "DP_name": "Hidden Information",
+          "confidence": "high",
+          "reasoning": "Critical automatic billing terms relegated to small fine print in gray text below the CTA button. The prominent messaging emphasizes 'free trial' and 'cancel anytime' while automatic charge details are de-emphasized and require active reading."
+        },
+        {
+          "DP_name": "Bad Defaults / Preselection",
+          "confidence": "high",
+          "reasoning": "Payment method and recurring annual charge are the default outcome unless user actively cancels before July 11, 2026. User must affirmatively cancel to avoid being charged; inaction results in platform-favoring outcome."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Reduced Friction",
+          "confidence": "medium",
+          "reasoning": "Promo code is pre-applied automatically (GOOGB30DAYSFREE visible in purple), reducing friction to proceed. Later pages should reveal whether cancellation is equally frictionless or intentionally difficult."
+        },
+        {
+          "DP_name": "Roach Motel (Immortal Accounts or Reduced Friction on Sign-out)",
+          "confidence": "medium",
+          "reasoning": "Signup flow is streamlined; must verify whether cancellation/account deletion requires equal ease. Reminder 7 days before trial ends suggests platform facilitates cancellation, but mechanism is unconfirmed."
+        }
+      ]
+    }
+  }
+]

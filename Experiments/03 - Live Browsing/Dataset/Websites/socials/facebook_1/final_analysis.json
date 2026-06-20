@@ -1,0 +1,76 @@
+{
+  "timestamp": 1781094085019,
+  "platform_type": "Social Media / Facebook / Meta Ecosystem",
+  "dark_patterns": [
+    {
+      "step": "1.png",
+      "DP_name": "Activity Message",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Birthday notification 'Iasmina Gavrilita's birthday is today' with gift icon exploits social obligation and bandwagon effect to drive engagement with that contact."
+    },
+    {
+      "step": "2.png",
+      "DP_name": "False Hierarchy",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Confirm button is bright blue and prominently placed above darker Remove button on friend request cards, creating unequal visual weight that steers users toward accepting requests rather than presenting both options equally."
+    },
+    {
+      "step": "2.png",
+      "DP_name": "Activity Message",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Friend request cards display 'Followed by 2.5K' and 'X mutual friends' metrics, exploiting social proof to encourage accepting requests from popular users."
+    },
+    {
+      "step": "3.png",
+      "DP_name": "Activity Message",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "'Just listed' badge on marketplace product creates social proof by indicating recent activity, exploiting bandwagon effect to suggest item is current and desirable."
+    },
+    {
+      "step": "4.png",
+      "DP_name": "False Hierarchy",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "'Turn on' button for push notifications is bright blue with high visual contrast, while 'Not now' is neutral grey. Unequal visual weight despite equal availability steers users toward enabling notifications."
+    },
+    {
+      "step": "4.png",
+      "DP_name": "Nagging",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "Persistent push notification settings prompt interrupts notification browsing task with 'Your push notifications are off' message and 'Turn on notifications to stay connected', unsolicited interruption designed to pressure re-engagement."
+    },
+    {
+      "step": "1.png",
+      "DP_name": "Addictive Design",
+      "type": "D",
+      "confidence": "moderate",
+      "reasoning": "Feed displays stories with auto-play carousel, multiple engagement triggers (birthdays, social invitations), and push notification prompts. The combination of infinite scroll capability, variable content rewards, and persistent notification pressure suggests systematic engagement optimization to drive compulsive return visits."
+    },
+    {
+      "step": "7.png",
+      "DP_name": "Privacy Maze",
+      "type": "D",
+      "confidence": "moderate",
+      "reasoning": "Privacy controls are scattered across multiple nested sections (Export, Access, Search history, Activity off Meta, App connections, Manage cookies, Identity confirmation) requiring extensive navigation. Step 5 showed settings hub with multiple categories, and step 6-7 confirm deep layering across multiple pages, making privacy settings labyrinthine to locate and modify."
+    },
+    {
+      "step": "7.png",
+      "DP_name": "Hidden Information",
+      "type": "D",
+      "confidence": "moderate",
+      "reasoning": "Privacy page displays options with only brief labels and right-facing arrows indicating expandable sections. Actual privacy settings and current user preferences are hidden behind nested sections across multiple pages, requiring additional clicks to reveal and access controls."
+    },
+    {
+      "step": "6.png",
+      "DP_name": "Immortal Accounts",
+      "type": "D",
+      "confidence": "low",
+      "reasoning": "Password and security settings page shows no visible 'Delete Account' or 'Close Account' option. Absence of account deletion controls in main security settings section, combined with navigation across multiple sidebar categories ('Manage accounts' section visible but not accessed), suggests account deletion may be absent or deeply hidden, preventing easy account closure."
+    }
+  ]
+}

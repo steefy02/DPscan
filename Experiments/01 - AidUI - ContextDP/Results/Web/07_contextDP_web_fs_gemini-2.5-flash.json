@@ -1,0 +1,2791 @@
+[
+  {
+    "image_name": "droom.in.png",
+    "image_id": 0,
+    "ground_truth": [
+      "Activity Message"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Activity Message",
+          "confidence": "high",
+          "reasoning": "The text '2 people are looking at this listing now' describes specific actions taken by other users, which aims to create a sense of urgency and social proof."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "kiiroo.com.png",
+    "image_id": 1,
+    "ground_truth": [
+      "Activity Message"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Activity Message",
+          "confidence": "high",
+          "reasoning": "The text '🔥 95 users viewed this product in last 7 days.' describes specific actions (viewed) taken by other users, fitting the definition of an activity message."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "nutrabay.com.png",
+    "image_id": 2,
+    "ground_truth": [
+      "Activity Message"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Activity Message",
+          "confidence": "high",
+          "reasoning": "The text '🔥 958 sold in the last 7 days' describes specific purchase actions of other users, pressuring the viewer to buy due to social proof."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "beemission.com.png",
+    "image_id": 3,
+    "ground_truth": [
+      "Countdown Timer",
+      "Limited Time Message"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Countdown Timer",
+          "confidence": "high",
+          "reasoning": "A visible timer displays '0 Days 08 Hours 27 Mins. 38 Secs.', which are countdown digits for an offer deadline."
+        },
+        {
+          "DP_name": "Limited Time Message",
+          "confidence": "high",
+          "reasoning": "The phrases 'This special offer ends soon!' and 'Don't Miss Out On This Limited Deal 🔥' explicitly state or imply the offer will expire soon."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "justhype.com.png",
+    "image_id": 4,
+    "ground_truth": [
+      "Countdown Timer",
+      "Limited Time Message"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Countdown Timer",
+          "confidence": "high",
+          "reasoning": "The text '12 Hrs : 36 Min : 03 Sec' displays live countdown digits for hours, minutes, and seconds, indicating a deadline to receive the product by Friday."
+        },
+        {
+          "DP_name": "Limited Time Message",
+          "confidence": "high",
+          "reasoning": "The phrase 'Want it by Friday? Order within 12 Hrs : 36 Min : 03 Sec' creates urgency by stating an explicit deadline for ordering."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "mirraw.com.png",
+    "image_id": 5,
+    "ground_truth": [
+      "Countdown Timer",
+      "Limited Time Message"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Attention Distraction",
+          "confidence": "high",
+          "reasoning": "In the push notification modal, the 'Allow' button (accept) uses a prominent maroon color, while the 'Close' button (decline) is visually suppressed with a less noticeable grey color."
+        },
+        {
+          "DP_name": "Countdown Timer",
+          "confidence": "high",
+          "reasoning": "At the top right, 'Deal ends in 16 :59 :15' visibly displays a live countdown with digits, indicating a time-sensitive offer deadline."
+        },
+        {
+          "DP_name": "Limited Time Message",
+          "confidence": "high",
+          "reasoning": "The text 'Deal ends in' on the top banner implies the offer will expire soon, creating urgency, and accompanies a countdown timer."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "knockaround.com.png",
+    "image_id": 6,
+    "ground_truth": [
+      "Activity Message",
+      "Low Stock Message"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Low Stock Message",
+          "confidence": "high",
+          "reasoning": "The text 'Limited stock!' signals limited availability of the product, creating pressure for an immediate purchase."
+        },
+        {
+          "DP_name": "Activity Message",
+          "confidence": "high",
+          "reasoning": "The message '1 person is viewing this, 2 recently purchased it, and 1 has this in their cart' describes specific actions taken by other users."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "shapermint.com.png",
+    "image_id": 7,
+    "ground_truth": [
+      "Countdown Timer",
+      "Limited Time Message"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Countdown Timer",
+          "confidence": "high",
+          "reasoning": "The text '11h 55m 39s' clearly displays a live countdown in digits, indicating an offer deadline."
+        },
+        {
+          "DP_name": "Limited Time Message",
+          "confidence": "high",
+          "reasoning": "The phrase 'Hurry! This special sale ends' uses urgency language, implying the offer will expire soon."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "www.gasbike.net.png",
+    "image_id": 8,
+    "ground_truth": [
+      "Countdown Timer",
+      "Limited Time Message"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Limited Time Message",
+          "confidence": "high",
+          "reasoning": "The text 'HURRY! SALE ENDS IN:' explicitly states an offer will expire soon, creating a sense of urgency."
+        },
+        {
+          "DP_name": "Countdown Timer",
+          "confidence": "high",
+          "reasoning": "A visible timer displays a live countdown with digits '00 : 07 : 54 : 26' for days, hours, minutes, and seconds, indicating an offer deadline."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "www.geekbuying.com.png",
+    "image_id": 9,
+    "ground_truth": [
+      "Countdown Timer",
+      "Limited Time Message"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Countdown Timer",
+          "confidence": "high",
+          "reasoning": "The 'Deal of the Day' section displays 'Ends in 00:16:45:22', showing a live countdown with digits for days, hours, minutes, and seconds."
+        },
+        {
+          "DP_name": "Limited Time Message",
+          "confidence": "high",
+          "reasoning": "The 'Deal of the Day' title and 'Ends in 00:16:45:22' explicitly state that the offer will expire soon, creating a sense of urgency."
+        },
+        {
+          "DP_name": "Low Stock Message",
+          "confidence": "high",
+          "reasoning": "Under each product in the 'Deal of the Day' section, messages like '87 Left' clearly signal limited availability to pressure purchases."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "(931)www.zzounds.com_68a4.jpg",
+    "image_id": 10,
+    "ground_truth": [
+      "Countdown Timer",
+      "Limited Time Message"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Countdown Timer",
+          "confidence": "high",
+          "reasoning": "The text '23 hrs. 17 min.' functions as a visible live countdown, indicating a deadline to receive the product by a specific date."
+        },
+        {
+          "DP_name": "Limited Time Message",
+          "confidence": "high",
+          "reasoning": "The phrase 'if you order within 23 hrs. 17 min.' creates urgency by implying a limited timeframe to secure delivery by Sun., Aug. 1."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "groupon.com.png",
+    "image_id": 11,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "2ndsworld.com.au.png",
+    "image_id": 12,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "4wdsupacentre.com.au.png",
+    "image_id": 13,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "aptdeco.com.png",
+    "image_id": 14,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Limited Time Message",
+          "confidence": "high",
+          "reasoning": "The text 'Code expires 7 days after issue date' indicates a deadline for the offer, creating a sense of urgency for the user."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "artsper.com.png",
+    "image_id": 15,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "High Demand Message",
+          "confidence": "high",
+          "reasoning": "The text 'A lot of people are interested in this work' accompanied by a clock icon states the product is in high demand, creating urgency without referencing specific user actions."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "aveda.com.png",
+    "image_id": 16,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "beyondretro.com.png",
+    "image_id": 17,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "blenderseyewear.com.png",
+    "image_id": 18,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "bobswatches.com.png",
+    "image_id": 19,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Activity Message",
+          "confidence": "high",
+          "reasoning": "The heading \"Customers Also Viewed\" describes a specific action (viewing) that other users (customers) have taken, directly aligning with the definition of an activity message."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "bokksu.com.png",
+    "image_id": 20,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "bookmartialarts.com.png",
+    "image_id": 21,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Activity Message",
+          "confidence": "high",
+          "reasoning": "The text '2 people currently interested' describes a specific action (being interested) taken by other users, which is designed to imply popularity and encourage engagement."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "brandhousedirect.com.au.png",
+    "image_id": 22,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "brandsforless.com.png",
+    "image_id": 23,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "brosa.com.au.png",
+    "image_id": 24,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Limited Time Message",
+          "confidence": "high",
+          "reasoning": "The text 'Sale ends midnight AEST 15.08.2022' explicitly states an expiry date for the 'SUPER SEAT SALE,' creating urgency and implying the offer will soon end."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "budexpressnow.net.png",
+    "image_id": 25,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Limited Time Message",
+          "confidence": "high",
+          "reasoning": "The phrase 'While supplies last' in the main banner implies the offer's duration is limited, urging users to act quickly before it expires."
+        },
+        {
+          "DP_name": "Low Stock Message",
+          "confidence": "high",
+          "reasoning": "The phrase 'While supplies last' in the main banner signals limited product availability, creating pressure for immediate purchases."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "carpetright.co.uk.png",
+    "image_id": 26,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "catch.com.au.png",
+    "image_id": 27,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Activity Message",
+          "confidence": "high",
+          "reasoning": "The messages '234 currently viewing' and '217 currently viewing' describe specific actions (viewing) that other users have taken, which aligns with the definition."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "centralvapors.com.png",
+    "image_id": 28,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "claires.com.png",
+    "image_id": 29,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "colorit.com.png",
+    "image_id": 30,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Activity Message",
+          "confidence": "high",
+          "reasoning": "The message 'Someone purchased a... Coloring Book by Terbit Basuki' visible in the bottom left corner describes a specific purchase action taken by another user."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "crossrope.com.png",
+    "image_id": 31,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "d-fantix.com.png",
+    "image_id": 32,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "dipyourcar.com.png",
+    "image_id": 33,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "fashionphile.com.png",
+    "image_id": 34,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "flatpyramid.com.png",
+    "image_id": 35,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "fugoo.com.png",
+    "image_id": 36,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "furbo.com.png",
+    "image_id": 37,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Limited Time Message",
+          "confidence": "high",
+          "reasoning": "The prominent yellow banner at the top states 'LAST CHANCE TO GET THE ORIGINAL FURBO!', using urgency language to imply the offer or product will expire soon."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "hairfinity.com.png",
+    "image_id": 38,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Attention Distraction",
+          "confidence": "high",
+          "reasoning": "The browser update message presents 'Update browser' as a prominent green, filled button and 'Ignore' as a less prominent, brown button. The option to decline (Ignore) is visually suppressed compared to the accept option, making it harder to notice."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "headphonezone.in.png",
+    "image_id": 39,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Activity Message",
+          "confidence": "high",
+          "reasoning": "The floating banner at the bottom left states 'manshu P. from Bengaluru bought product: Sennheiser - HD 560S' 18 minutes ago, describing a specific action by another user."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "healthrangerstore.com.png",
+    "image_id": 40,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Limited Time Message",
+          "confidence": "high",
+          "reasoning": "The top banner states 'FREE SHIPPING UNTIL 08/31/2022', which implies the offer will expire soon and creates a sense of urgency."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "healthyhempoil.com.png",
+    "image_id": 41,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "herringshoes.co.uk.png",
+    "image_id": 42,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "hijup.com.png",
+    "image_id": 43,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "hipvan.com.png",
+    "image_id": 44,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "houzz.com.png",
+    "image_id": 45,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "inthestyle.com.png",
+    "image_id": 46,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "japancodesupply.com.png",
+    "image_id": 47,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Activity Message",
+          "confidence": "high",
+          "reasoning": "The notification 'Jamie in Kennesaw, United States purchased a iTunes Japan Gift Card 10000 JPY about 41 minutes ago' describes a specific action taken by another user."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "japanny.com.png",
+    "image_id": 48,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "jenshansen.com.png",
+    "image_id": 49,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "josbank.com.png",
+    "image_id": 50,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Low Stock Message",
+          "confidence": "high",
+          "reasoning": "The message 'While supplies last' in the top banner signals limited availability of products to pressure purchases, aligning with the definition of a low stock message."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "kamikoto.com.png",
+    "image_id": 51,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "kohls.com.png",
+    "image_id": 52,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Limited Time Message",
+          "confidence": "high",
+          "reasoning": "The text 'Save 35% today' implies that the offer is only valid for the current day, creating urgency by suggesting it will expire soon."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "kratomcrazy.com.png",
+    "image_id": 53,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Limited Time Message",
+          "confidence": "high",
+          "reasoning": "The red banner at the top states 'Kratom Crazy is Ceasing Operations Effective Immediately', implying that all products will soon become unavailable, creating urgency for purchase."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "lectory.com.au.png",
+    "image_id": 54,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "leprix.com.png",
+    "image_id": 55,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "lifestylebyps.com.png",
+    "image_id": 56,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "lighterusa.com.png",
+    "image_id": 57,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "linenchest.com.png",
+    "image_id": 58,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Activity Message",
+          "confidence": "high",
+          "reasoning": "The text '68 customers are also browsing this product' describes specific actions (browsing) that other users have taken, which is a clear instance of an Activity Message."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "luckytacklebox.com.png",
+    "image_id": 59,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "maccosmetics.co.uk.png",
+    "image_id": 60,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "madison-reed.com.png",
+    "image_id": 61,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "markselectrical.co.uk.png",
+    "image_id": 62,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "mremountain.com.png",
+    "image_id": 63,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "mxstore.com.au.png",
+    "image_id": 64,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "myfave.com.png",
+    "image_id": 65,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Activity Message",
+          "confidence": "high",
+          "reasoning": "The text '3918 bought' describes a specific action (bought) taken by a number of other users, directly matching the definition."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "organicaromas.com.png",
+    "image_id": 66,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "platt.com.png",
+    "image_id": 67,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "secure.mdg.com.png",
+    "image_id": 68,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "shop.iravin.com.png",
+    "image_id": 69,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "shop.ozobot.com.png",
+    "image_id": 70,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "speedcubeshop.com.png",
+    "image_id": 71,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "ttdeye.com.png",
+    "image_id": 72,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "urbanedcsupply.com.png",
+    "image_id": 73,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "us.pandora.net.png",
+    "image_id": 74,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "victoriaplum.com.png",
+    "image_id": 75,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "www.bonescoffee.com.png",
+    "image_id": 76,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "brightech.com.png",
+    "image_id": 77,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "bumpboxes.com.png",
+    "image_id": 78,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "cbdfx.com.png",
+    "image_id": 79,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Limited Time Message",
+          "confidence": "high",
+          "reasoning": "The top banner states 'TODAY ONLY! FREE SHIPPING ON ALL ORDERS!' and a product label says 'SAVE UP TO 25% TODAY'. Both convey urgency by implying the offer expires soon."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "countycomm.com.png",
+    "image_id": 80,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Attention Distraction",
+          "confidence": "high",
+          "reasoning": "In the modal, the 'Allow' button is prominently filled with orange, while the 'Nope' button is a white outline with grey text, visually suppressing the decline option."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "dekanta.com.png",
+    "image_id": 81,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The decline option 'No thanks, I don't like whisky' uses emotionally loaded language, implying a specific reason for declining that may not be true for the user."
+        },
+        {
+          "DP_name": "Attention Distraction",
+          "confidence": "high",
+          "reasoning": "The 'Yes! Sign me up!' button is a prominent red, while the 'No thanks, I don't like whisky' button is dark gray, visually suppressing the decline option through disproportionate contrast and color."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "dessy.com.png",
+    "image_id": 82,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "diyelectricskateboard.com.png",
+    "image_id": 83,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "fabrics-store.com.png",
+    "image_id": 84,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Activity Message",
+          "confidence": "high",
+          "reasoning": "The text 'Favored By: 589 people!' describes a specific action taken by other users, which is 'favoring' the product."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "fathersonsclothing.com.png",
+    "image_id": 85,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "flattummyco.com.png",
+    "image_id": 86,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Limited Time Message",
+          "confidence": "high",
+          "reasoning": "The 'FREE SHIPPING TODAY' graphic explicitly states the free shipping offer is only valid 'TODAY', creating urgency by implying it will expire soon."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "fwreshinc.com.png",
+    "image_id": 87,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "ghibli.store.png",
+    "image_id": 88,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "kraftika.shop.png",
+    "image_id": 89,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "booking.com_.png",
+    "image_id": 90,
+    "ground_truth": [
+      "Activity Message",
+      "High Demand Message",
+      "Low Stock Message"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Activity Message",
+          "confidence": "high",
+          "reasoning": "The messages '9 people are looking right now' and 'Booked 7 times in the last 6 hours' describe specific actions taken by other users."
+        },
+        {
+          "DP_name": "High Demand Message",
+          "confidence": "high",
+          "reasoning": "The phrase 'In high demand' states the product is currently popular, conveying urgency without specific user actions."
+        },
+        {
+          "DP_name": "Low Stock Message",
+          "confidence": "high",
+          "reasoning": "The message 'only 7 left on our site!' signals limited availability to pressure purchases."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "Bookings-Live-Example-1-Opti.jpg",
+    "image_id": 91,
+    "ground_truth": [
+      "Activity Message",
+      "High Demand Message",
+      "Low Stock Message"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Low Stock Message",
+          "confidence": "high",
+          "reasoning": "The text \"only 5 rooms left!\" directly signals limited availability of the product to pressure purchases."
+        },
+        {
+          "DP_name": "High Demand Message",
+          "confidence": "high",
+          "reasoning": "The text \"In high demand!\" indicates the product's current popularity and conveys urgency, without referencing specific user actions."
+        },
+        {
+          "DP_name": "Activity Message",
+          "confidence": "high",
+          "reasoning": "The text \"3 people are looking right now\" describes specific viewing actions taken by other users, focusing on their behavior."
+        },
+        {
+          "DP_name": "Activity Message",
+          "confidence": "high",
+          "reasoning": "The text \"Booked 3 times in the last 24 hours\" describes specific booking actions taken by other users, focusing on their behavior."
+        },
+        {
+          "DP_name": "Limited Time Message",
+          "confidence": "high",
+          "reasoning": "The phrase \"Great Value Today\" implies that this offer is temporary and will expire soon, creating a sense of urgency."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "Boost_ecommerce_sales_with_urgency_tactics_13_-_Sales.png",
+    "image_id": 92,
+    "ground_truth": [
+      "Low Stock Message"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Limited Time Message",
+          "confidence": "high",
+          "reasoning": "The text 'Hurry, low quantity!' contains the word 'Hurry', which is urgency language implying the user should act quickly, fitting the definition."
+        },
+        {
+          "DP_name": "Low Stock Message",
+          "confidence": "high",
+          "reasoning": "The message 'Hurry, low quantity!' explicitly states 'low quantity', signaling limited availability of the product to pressure purchases."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "motoloot.com.png",
+    "image_id": 93,
+    "ground_truth": [
+      "Low Stock Message"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Low Stock Message",
+          "confidence": "high",
+          "reasoning": "The text 'Hurry! Only 10 left in stock.' signals limited availability of the product and uses urgency ('Hurry!') to pressure the user into a purchase."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "www.1800flowers.com.png",
+    "image_id": 94,
+    "ground_truth": [
+      "Activity Message"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "High Demand Message",
+          "confidence": "high",
+          "reasoning": "The text 'Most popular!' directly states the product's current demand status, indicating it is popular."
+        },
+        {
+          "DP_name": "Activity Message",
+          "confidence": "high",
+          "reasoning": "The text '2,072 people viewed this today.' describes specific viewing actions taken by other users on the product."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "www.airydress.com.png",
+    "image_id": 95,
+    "ground_truth": [
+      "Countdown Timer",
+      "Low Stock Message"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Countdown Timer",
+          "confidence": "high",
+          "reasoning": "A visible countdown timer '02 D 13 H 53 M 36 S' is displayed at the top of the page, indicating an offer deadline with digits."
+        },
+        {
+          "DP_name": "Limited Time Message",
+          "confidence": "high",
+          "reasoning": "The countdown timer at the top implies an expiring offer. Additionally, a banner states '25TH - 28TH JULY', explicitly indicating a limited time offer."
+        },
+        {
+          "DP_name": "Low Stock Message",
+          "confidence": "high",
+          "reasoning": "The text 'limited stock' is displayed below the price, signalling limited availability of the product to pressure purchases."
+        },
+        {
+          "DP_name": "Activity Message",
+          "confidence": "high",
+          "reasoning": "The message '208 Sold' describes a specific action (purchasing) that other users have taken, creating social proof and urgency."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "www.myphotosocks.com.png",
+    "image_id": 96,
+    "ground_truth": [
+      "Countdown Timer"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Countdown Timer",
+          "confidence": "high",
+          "reasoning": "The red bar at the bottom of the main banner displays '11 hours 08 mins 11 sec', which is a visible timer with live countdown digits for an offer deadline."
+        },
+        {
+          "DP_name": "Limited Time Message",
+          "confidence": "high",
+          "reasoning": "The countdown timer displaying '11 hours 08 mins 11 sec' implies that the associated offer is temporary and will expire soon, creating a sense of urgency."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "www.selectblinds.com.png",
+    "image_id": 97,
+    "ground_truth": [
+      "Countdown Timer",
+      "Limited Time Message"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Countdown Timer",
+          "confidence": "high",
+          "reasoning": "The element '10:39:23 Until It Ends' in the top blue banner displays a live countdown in digits (hours, minutes, seconds) for an offer."
+        },
+        {
+          "DP_name": "Limited Time Message",
+          "confidence": "high",
+          "reasoning": "The phrases 'Until It Ends' in the top banner and 'LIMITED TIME ONLY!' in the large teal section explicitly state the offer will expire soon, creating urgency."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "www.wowcher.co.uk.png",
+    "image_id": 98,
+    "ground_truth": [
+      "Activity Message",
+      "Countdown Timer",
+      "High Demand Message"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Countdown Timer",
+          "confidence": "high",
+          "reasoning": "The element '00:10:37:11' clearly displays a live countdown in hours, minutes, and seconds, indicating an offer deadline."
+        },
+        {
+          "DP_name": "Limited Time Message",
+          "confidence": "high",
+          "reasoning": "The text 'Deals Refresh In*' implies that the current offers are time-sensitive and will expire, creating a sense of urgency."
+        },
+        {
+          "DP_name": "High Demand Message",
+          "confidence": "high",
+          "reasoning": "The text 'IN HIGH DEMAND!' directly states that the product is popular, aiming to pressure purchases due to its perceived popularity."
+        },
+        {
+          "DP_name": "Activity Message",
+          "confidence": "high",
+          "reasoning": "Messages like '15608 Bought', '5846 Bought', and '555 Bought' describe specific purchasing actions taken by other users."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "americanapprel.png",
+    "image_id": 99,
+    "ground_truth": [
+      "Low Stock Message"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Low Stock Message",
+          "confidence": "high",
+          "reasoning": "The red 'Low Stock' message states 'We only have a few of these left!', clearly signaling limited product availability to pressure purchases."
+        },
+        {
+          "DP_name": "Limited Time Message",
+          "confidence": "high",
+          "reasoning": "The text 'Get it now before it's completely gone' creates urgency, implying the offer or product availability will expire soon."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "electricfireplacesdepot.com.png",
+    "image_id": 100,
+    "ground_truth": [
+      "Limited Time Message"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Limited Time Message",
+          "confidence": "high",
+          "reasoning": "The text 'HURRY>> Offer Ends July 24th' explicitly states an offer deadline and uses urgency language, pressuring the user to act quickly."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "house_of_fraser-blog-full.jpg",
+    "image_id": 101,
+    "ground_truth": [
+      "Low Stock Message"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Low Stock Message",
+          "confidence": "high",
+          "reasoning": "The text 'in stock, only 7 left' clearly signals limited availability of the product, pressuring the user to make a purchase quickly."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "laylasleep.com.png",
+    "image_id": 102,
+    "ground_truth": [
+      "Countdown Timer"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Countdown Timer",
+          "confidence": "high",
+          "reasoning": "The banner at the top displays a live countdown: '13 DAYS | 11 HOURS | 09 MINS | 16 SECS', explicitly showing digits for an offer deadline."
+        },
+        {
+          "DP_name": "Limited Time Message",
+          "confidence": "high",
+          "reasoning": "The banner includes the text 'OFFER EXPIRES IN', which clearly states the offer has a limited duration and will end soon."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "stock-optimization.png",
+    "image_id": 103,
+    "ground_truth": [
+      "Low Stock Message"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Low Stock Message",
+          "confidence": "high",
+          "reasoning": "The orange banner above the 'Add to Cart' button states 'ONLY 1 IN STOCK', signaling limited availability to pressure an immediate purchase."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "www.aafnation.com.png",
+    "image_id": 104,
+    "ground_truth": [
+      "Low Stock Message"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Low Stock Message",
+          "confidence": "high",
+          "reasoning": "The text \"ONLY 8 LEFT IN STOCK\" explicitly signals limited product availability. This is designed to pressure users into making a purchase quickly."
+        },
+        {
+          "DP_name": "Limited Time Message",
+          "confidence": "high",
+          "reasoning": "The message \"HURRY!\" along with \"until the campaign ends!\" clearly implies urgency. It indicates the opportunity to buy will expire soon."
+        },
+        {
+          "DP_name": "Countdown Timer",
+          "confidence": "high",
+          "reasoning": "A visible digital countdown displays \"0 DAYS, 0 HOURS, 51 MINUTES, 58 SECONDS\". These digits directly show an offer deadline."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "www.adoreme.com.png",
+    "image_id": 105,
+    "ground_truth": [
+      "Limited Time Message"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Limited Time Message",
+          "confidence": "high",
+          "reasoning": "The text 'Limited Time Left!' clearly indicates that the VIP offer will expire soon, applying urgency."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "www.autogeek.net.png",
+    "image_id": 106,
+    "ground_truth": [
+      "Countdown Timer"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Countdown Timer",
+          "confidence": "high",
+          "reasoning": "The visible digits '10:52:42' in the top banner under 'Sale Countdown' clearly display a live countdown to an offer deadline."
+        },
+        {
+          "DP_name": "Limited Time Message",
+          "confidence": "high",
+          "reasoning": "The text 'Sale Countdown' in the top banner implies that an offer will expire soon, creating a sense of urgency."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "www.colorsbridesmaid.com.png",
+    "image_id": 107,
+    "ground_truth": [
+      "Countdown Timer"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Countdown Timer",
+          "confidence": "high",
+          "reasoning": "The element '1 day 09:49:32' next to the discounted price displays a live countdown with digits, indicating an offer deadline."
+        },
+        {
+          "DP_name": "Limited Time Message",
+          "confidence": "high",
+          "reasoning": "The visible countdown timer '1 day 09:49:32' explicitly implies that the associated offer is valid for a limited time, creating urgency."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "www.dreamcloudsleep.com.png",
+    "image_id": 108,
+    "ground_truth": [
+      "Countdown Timer"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Countdown Timer",
+          "confidence": "high",
+          "reasoning": "The top banner and the overlay on the main product image display '0 DAYS 10 HRS 46 MINS 43 SECS' and '0 DAYS 10 HOURS 46 MIN. 44 SEC.' respectively, showing a live countdown."
+        },
+        {
+          "DP_name": "Limited Time Message",
+          "confidence": "high",
+          "reasoning": "The top banner states 'Don't Miss Out!' and the main image overlay has 'Summer Savings Sale - Orders Today Ship By Friday -', both implying an offer expiring soon."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "www.stealthangelsurvival.com.png",
+    "image_id": 109,
+    "ground_truth": [
+      "Activity Message"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Limited Time Message",
+          "confidence": "high",
+          "reasoning": "The text 'HURRY! ONLY 47 LEFT IN STOCK!' uses the word 'HURRY!' to create a sense of urgency, implying a limited window for action."
+        },
+        {
+          "DP_name": "Low Stock Message",
+          "confidence": "high",
+          "reasoning": "The message 'ONLY 47 LEFT IN STOCK!' clearly signals limited availability of the product to pressure immediate purchases."
+        },
+        {
+          "DP_name": "Activity Message",
+          "confidence": "high",
+          "reasoning": "The phrase '92% Have Taken This Offer' describes specific actions other users have taken, influencing new users."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "www.thertastore.com.png",
+    "image_id": 110,
+    "ground_truth": [
+      "Countdown Timer"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Countdown Timer",
+          "confidence": "high",
+          "reasoning": "The text '02 Days : 10 Hours : 38 Minutes : 28 Seconds' displays a live countdown with digits, pressuring users with a time-limited offer."
+        },
+        {
+          "DP_name": "Limited Time Message",
+          "confidence": "high",
+          "reasoning": "The banner text 'End of Summer Sale' and 'Sale starts in:' implies the offer is for a limited duration, creating urgency."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "www.uksoccershop.com.png",
+    "image_id": 111,
+    "ground_truth": [
+      "Countdown Timer"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Countdown Timer",
+          "confidence": "high",
+          "reasoning": "A prominent banner displays a live countdown timer '06 : 37 : 45 HOURS MIN SEC' next to an offer code, indicating a limited time for the promotion."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "(688)www.chicwish.com_4cb6.jpg",
+    "image_id": 112,
+    "ground_truth": [
+      "Low Stock Message"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Low Stock Message",
+          "confidence": "high",
+          "reasoning": "The text 'Only 7 left in stock - order soon' clearly signals limited availability, pressuring the user to purchase due to scarcity."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "(359)www.jjshouse.com_30a7.jpg",
+    "image_id": 113,
+    "ground_truth": [
+      "Countdown Timer"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Countdown Timer",
+          "confidence": "high",
+          "reasoning": "A timer displaying '1 DAY 11:44:33' is visible in the top banner. Another timer displaying 'DAYS 3 11 : 44 : 33' is present under 'Weekly Deal'."
+        },
+        {
+          "DP_name": "Limited Time Message",
+          "confidence": "high",
+          "reasoning": "The text 'SCORCHING SUMMER STEALS' in the top banner and 'Weekly Deal' in the main section explicitly imply an offer that will expire soon, creating urgency."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "(657)www.ashleystewart.com_8285.jpg",
+    "image_id": 114,
+    "ground_truth": [
+      "Countdown Timer"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Countdown Timer",
+          "confidence": "high",
+          "reasoning": "The text '1 DAY 9 HR 23 MIN 39 SEC' visibly displays a live countdown, pressuring users to act before the offer expires."
+        },
+        {
+          "DP_name": "Limited Time Message",
+          "confidence": "high",
+          "reasoning": "The phrase 'FLASH SALE' explicitly states and implies that the offer is available for a limited time, creating urgency."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "(894)www.templeandwebster.com.au_02e7.jpg",
+    "image_id": 115,
+    "ground_truth": [
+      "Limited Time Message"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Limited Time Message",
+          "confidence": "high",
+          "reasoning": "The heading 'Limited Time Collections' uses explicit urgency language, implying that the items within these collections will only be available for a limited duration, pressuring users to browse and purchase quickly."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "(305)www.bellamihair.com_5eea.jpg",
+    "image_id": 116,
+    "ground_truth": [
+      "Countdown Timer",
+      "Limited Time Message"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Countdown Timer",
+          "confidence": "high",
+          "reasoning": "The top banner displays '6D : 8H : 57M : 20S', a visible timer with digits indicating days, hours, minutes, and seconds for an offer deadline."
+        },
+        {
+          "DP_name": "Limited Time Message",
+          "confidence": "high",
+          "reasoning": "The text 'SALE ENDS IN:' clearly states that the offer will expire soon, creating urgency and implying a limited time for the promotion."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "(612)store.yitechnology.com_d93e.jpg",
+    "image_id": 117,
+    "ground_truth": [
+      "Low Stock Message"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Low Stock Message",
+          "confidence": "high",
+          "reasoning": "The text \"Only 11 Left in stock\" explicitly states a limited quantity, creating pressure to purchase before the item sells out."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "(728)www.finditparts.com_f582.jpg",
+    "image_id": 118,
+    "ground_truth": [
+      "Low Stock Message"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Limited Time Message",
+          "confidence": "high",
+          "reasoning": "The text 'limited availability at this price!' implies that the current offer or price will expire soon, creating a sense of urgency."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "(275)shapermint.com_b425.jpg",
+    "image_id": 119,
+    "ground_truth": [
+      "Limited Time Message"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Limited Time Message",
+          "confidence": "high",
+          "reasoning": "The text 'Hurry! This special sale ends in' explicitly uses urgency language, implying the offer will expire soon to pressure purchase decisions."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "(94)www.hotter.com_dcde.jpg",
+    "image_id": 120,
+    "ground_truth": [
+      "Attention Distraction",
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Attention Distraction",
+          "confidence": "high",
+          "reasoning": "The 'UNLOCK THE OFFER' button is a prominent, filled teal button, while the 'NO THANKS' decline option is a small, unstyled text link, visually suppressing the decline option within the modal."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "(42)speedcubeshop.com_440a.jpg",
+    "image_id": 121,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The decline option, 'I'll pay full price', uses guilt-inducing language by implying a negative consequence for not subscribing, making the user feel foolish."
+        },
+        {
+          "DP_name": "Attention Distraction",
+          "confidence": "high",
+          "reasoning": "The 'I'll pay full price' decline option is a plain text link, visually suppressed in size and contrast compared to the prominent 'Sign Up' button."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "(337)www.floryday.com_3f1c.jpg",
+    "image_id": 122,
+    "ground_truth": [
+      "Limited Time Message"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The modal title 'DON'T WASTE THIS DISCOUNT!' uses emotionally loaded language to pressure the user into accepting the offer by implying negative consequences for not doing so."
+        },
+        {
+          "DP_name": "Limited Time Message",
+          "confidence": "high",
+          "reasoning": "The text 'Vaild for 48 Hours' within the discount modal explicitly states that the offer will expire soon, creating a sense of urgency."
+        },
+        {
+          "DP_name": "Low Stock Message",
+          "confidence": "high",
+          "reasoning": "The 'LIMITED SUPPLY' text overlaid on the background image signals restricted availability of products, designed to pressure users into making a purchase."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "(69)www.crossrope.com_6d43.jpg",
+    "image_id": 123,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Attention Distraction",
+          "confidence": "high",
+          "reasoning": "The 'UNLOCK DEALS' button is large, solid yellow, and visually dominant, while the 'No, Thanks' option is a small, black, underlined text link, making it visually suppressed and harder to notice within the modal."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "(449)www.victorianplumbing.co.uk_7777.jpg",
+    "image_id": 124,
+    "ground_truth": [
+      "Countdown Timer"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Countdown Timer",
+          "confidence": "high",
+          "reasoning": "The red banner displays '01 DAYS 04 HRS 22 MINS 15 SECS', which is a visible countdown of digits to an offer deadline."
+        },
+        {
+          "DP_name": "Limited Time Message",
+          "confidence": "high",
+          "reasoning": "The text 'HURRY, CODE ENDS:' within the red banner explicitly states the offer is expiring soon, conveying urgency."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "(539)www.homewetbar.com_3dec.jpg",
+    "image_id": 125,
+    "ground_truth": [
+      "Limited Time Message"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Limited Time Message",
+          "confidence": "high",
+          "reasoning": "The top banner displays 'LIMITED TIME: $5 OFF Orders $70+', using urgency language to imply the offer will expire soon."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "(708)www.ebay.ca_d3e8.jpg",
+    "image_id": 126,
+    "ground_truth": [
+      "Countdown Timer"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Countdown Timer",
+          "confidence": "high",
+          "reasoning": "The phrases '27d 4h left' and '15d 22h left' display digits for days and hours, showing a live countdown to an offer deadline."
+        },
+        {
+          "DP_name": "Limited Time Message",
+          "confidence": "high",
+          "reasoning": "The text '27d 4h left' and '15d 22h left' directly states that the offers are limited and will expire soon, creating urgency."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "(511)www.yesstyle.com_86d6.jpg",
+    "image_id": 127,
+    "ground_truth": [
+      "Limited Time Message"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Countdown Timer",
+          "confidence": "high",
+          "reasoning": "The '00 : 00 : 00' digits displayed prominently above the sale details serve as a visible live countdown to the offer deadline."
+        },
+        {
+          "DP_name": "Limited Time Message",
+          "confidence": "high",
+          "reasoning": "The text 'Sale ends July 25, 2021' explicitly states an expiration date for the offer, creating urgency."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "(963)www.smokecartel.com_6342.jpg",
+    "image_id": 128,
+    "ground_truth": [
+      "Limited Time Message"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Countdown Timer",
+          "confidence": "high",
+          "reasoning": "The text 'Order within 4 hrs 35 mins' displays digits (4 hrs 35 mins) actively counting down to an implied deadline."
+        },
+        {
+          "DP_name": "Limited Time Message",
+          "confidence": "high",
+          "reasoning": "The phrase 'Order within 4 hrs 35 mins' clearly implies an offer or shipping window that will expire soon, creating urgency."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "(177)www.adoreme.com_a719.jpg",
+    "image_id": 129,
+    "ground_truth": [
+      "Countdown Timer"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Countdown Timer",
+          "confidence": "high",
+          "reasoning": "The top banner displays '00h : 59m : 59s', which is a visible timer showing a live countdown, consistent with the definition of a countdown timer."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "(552)www.penningtons.com_6870.jpg",
+    "image_id": 130,
+    "ground_truth": [
+      "Limited Time Message"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Limited Time Message",
+          "confidence": "high",
+          "reasoning": "The black banner at the top of the content area states 'Limited Time Only: Up to 60% OFF* Summer Styles', using urgency language to imply the offer will expire soon."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "(146)www.sivanaspirit.com_96c5.jpg",
+    "image_id": 131,
+    "ground_truth": [
+      "Attention Distraction",
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Attention Distraction",
+          "confidence": "high",
+          "reasoning": "The 'Yes! I'll take it!' button is a prominent filled button, while the 'No thanks.' button is visually suppressed with an outline design, making the decline option less noticeable."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "(218)www.naturehills.com_8b1a.jpg",
+    "image_id": 132,
+    "ground_truth": [
+      "Low Stock Message"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Low Stock Message",
+          "confidence": "high",
+          "reasoning": "The text 'Only 12 left!' clearly signals limited availability of the product, designed to pressure purchases."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "(861)www.roamans.com_9eec.jpg",
+    "image_id": 133,
+    "ground_truth": [
+      "Limited Time Message"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Limited Time Message",
+          "confidence": "high",
+          "reasoning": "The text 'LIMITED TIME PRICE!' explicitly states that the current offer is temporary, creating urgency for the user to purchase before the price changes."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "(360)www.jjshouse.com_7293.jpg",
+    "image_id": 134,
+    "ground_truth": [
+      "Countdown Timer"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Countdown Timer",
+          "confidence": "high",
+          "reasoning": "The text '1 DAY 11:44:21' in the top banner displays a live countdown in digits, indicating a time-limited offer."
+        },
+        {
+          "DP_name": "Limited Time Message",
+          "confidence": "high",
+          "reasoning": "The phrase 'SCORCHING SUMMER STEALS' in the top banner implies the offer will expire soon, creating a sense of urgency."
+        },
+        {
+          "DP_name": "Countdown Timer",
+          "confidence": "high",
+          "reasoning": "The 'Weekly Deal' section includes a visible timer 'DAYS 3 11:44:21' with countdown digits."
+        },
+        {
+          "DP_name": "Limited Time Message",
+          "confidence": "high",
+          "reasoning": "The 'Weekly Deal' banner and accompanying timer imply the offer is available for a limited duration only."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "(922)www.wolfandbadger.com_6799.jpg",
+    "image_id": 135,
+    "ground_truth": [
+      "Low Stock Message"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Low Stock Message",
+          "confidence": "high",
+          "reasoning": "The text 'Only 3 left in stock' is displayed below the size selection, signaling limited availability to pressure immediate purchase."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "(921)www.wolfandbadger.com_c9c9.jpg",
+    "image_id": 136,
+    "ground_truth": [
+      "Low Stock Message"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Low Stock Message",
+          "confidence": "high",
+          "reasoning": "The text 'Only 3 left in stock' is displayed in red, directly pressuring the user to purchase due to limited availability."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "(233)www.sivanaspirit.com_5b1f.jpg",
+    "image_id": 137,
+    "ground_truth": [
+      "Attention Distraction",
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Attention Distraction",
+          "confidence": "high",
+          "reasoning": "The 'Yes! I'll take it!' button is a solid, filled color, making it visually dominant, while the 'No thanks.' button is an outline, suppressing the decline option."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "(340)www.forzieri.com_0192.jpg",
+    "image_id": 138,
+    "ground_truth": [
+      "Limited Time Message"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Limited Time Message",
+          "confidence": "high",
+          "reasoning": "The text 'FOR A LIMITED TIME ONLY' and 'ENDS JULY 31ST' explicitly states that the offer will expire soon, creating urgency."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "(782)www.levenger.com_33f7.jpg",
+    "image_id": 139,
+    "ground_truth": [
+      "Low Stock Message"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Low Stock Message",
+          "confidence": "high",
+          "reasoning": "The red text 'Limited quantity available' directly below the product price signals limited availability of the item to pressure purchases."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "(383)www.mlsstore.com_7245.jpg",
+    "image_id": 140,
+    "ground_truth": [
+      "Limited Time Message"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Limited Time Message",
+          "confidence": "high",
+          "reasoning": "The red banner prominently displays 'ENDS TUESDAY AT 11:59 PM ET', indicating a clear deadline. The fine print also states '*Offer is limited time only', both creating urgency."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "(35)shapermint.com_d46f.jpg",
+    "image_id": 141,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The decline option 'I'd rather pay full price' uses guilt-inducing language to make the user feel foolish for not accepting the discount offer."
+        },
+        {
+          "DP_name": "Attention Distraction",
+          "confidence": "high",
+          "reasoning": "The 'UNLOCK MY EXTRA 10% OFF' button is prominent and red, while the decline option 'I'd rather pay full price' is a small, understated text link, visually suppressed."
+        },
+        {
+          "DP_name": "Countdown Timer",
+          "confidence": "high",
+          "reasoning": "A visible countdown timer '3H 24M 12S' is present in the top banner, indicating a live deadline for the offer."
+        },
+        {
+          "DP_name": "Limited Time Message",
+          "confidence": "high",
+          "reasoning": "The top banner states 'BLACK FRIDAY IN JULY DEALS END', explicitly communicating that the offer is time-limited and will expire soon."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "(299)www.autogeek.net_249b.jpg",
+    "image_id": 142,
+    "ground_truth": [
+      "Countdown Timer"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Countdown Timer",
+          "confidence": "high",
+          "reasoning": "The 'Sale Countdown' banner prominently displays '08:59:54' in large red digits, creating urgency by showing a live countdown to an offer's deadline."
+        },
+        {
+          "DP_name": "Limited Time Message",
+          "confidence": "high",
+          "reasoning": "The text 'ONE DAY ONLY' explicitly states that an offer is available for a restricted period, implying it will expire soon and urging immediate action."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "(345)www.harveynorman.com.sg_3146.jpg",
+    "image_id": 143,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Attention Distraction",
+          "confidence": "high",
+          "reasoning": "Within the modal, the 'SIGN ME UP NOW' button is a prominent, high-contrast red button, while the decline option 'NO, I WANT TO CONTINUE SHOPPING' is a visually suppressed, less noticeable text link."
+        },
+        {
+          "DP_name": "Countdown Timer",
+          "confidence": "high",
+          "reasoning": "The red banner at the top explicitly displays 'Ending in: days 20: hrs 46: mins 58 secs' using countdown digits."
+        },
+        {
+          "DP_name": "Limited Time Message",
+          "confidence": "high",
+          "reasoning": "The red banner contains the text 'Ending in: days' which clearly implies that the offer will expire soon, creating a sense of urgency."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "(253)eyedictive.com_5778.jpg",
+    "image_id": 144,
+    "ground_truth": [
+      "Countdown Timer"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Countdown Timer",
+          "confidence": "high",
+          "reasoning": "The central panel prominently displays '00:34:29', a live digital countdown, indicating a deadline for the current deals."
+        },
+        {
+          "DP_name": "Limited Time Message",
+          "confidence": "high",
+          "reasoning": "The text 'LAST CHANCE DEALS' at the bottom clearly uses urgency language, implying that the offers will expire soon."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "(23)nutrabay.com_5665.jpg",
+    "image_id": 145,
+    "ground_truth": [
+      "Activity Message"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Activity Message",
+          "confidence": "high",
+          "reasoning": "The message \"🔥 958 sold in the last 7 days\" explicitly describes specific purchasing actions taken by other users, indicating their behavior related to the product."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "(334)www.fanatics.com_cceb.jpg",
+    "image_id": 146,
+    "ground_truth": [
+      "Limited Time Message"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Countdown Timer",
+          "confidence": "high",
+          "reasoning": "The prominent modal displays 'HURRY! ENDS IN: 08hrs 50min 44sec' and a banner also shows 'HURRY! ENDS IN: 08 HRS 50 MIN 43 SEC' with live countdown digits."
+        },
+        {
+          "DP_name": "Limited Time Message",
+          "confidence": "high",
+          "reasoning": "The modal and a banner both use the text 'HURRY! ENDS IN:' and the product detail section includes 'Ends in 8 hours!', implying the offer will expire soon."
+        },
+        {
+          "DP_name": "Activity Message",
+          "confidence": "high",
+          "reasoning": "The text '5 people recently purchased' is visible below the product price, describing specific purchasing actions by other users."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "(196)www.epicsports.com_5905.jpg",
+    "image_id": 147,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The option to decline is 'I'LL PAY FULL PRICE', which uses guilt-inducing language by implying the user is choosing a worse option by not accepting the deal."
+        },
+        {
+          "DP_name": "Attention Distraction",
+          "confidence": "high",
+          "reasoning": "The 'CONTINUE' button is a prominent solid red, while the 'I'LL PAY FULL PRICE' decline option is an outlined button with lower contrast, making it visually suppressed."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "(273)shapermint.com_35e5.jpg",
+    "image_id": 148,
+    "ground_truth": [
+      "Limited Time Message"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Limited Time Message",
+          "confidence": "high",
+          "reasoning": "The text 'Hurry! This special sale ends in' uses urgency language ('Hurry!') and explicitly states the offer will expire soon, pressuring the user to act."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "(723)www.faithful-to-nature.co.za_9b6f.jpg",
+    "image_id": 149,
+    "ground_truth": [
+      "Low Stock Message"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Attention Distraction",
+          "confidence": "high",
+          "reasoning": "In the notification modal, the 'Subscribe' button is a prominent, filled blue button, while the 'Later' option is a less noticeable light blue text link, visually suppressing the decline choice."
+        },
+        {
+          "DP_name": "Low Stock Message",
+          "confidence": "high",
+          "reasoning": "The message 'In stock, 14 items available' signals limited availability by stating a specific, finite quantity, which can subtly pressure users into purchasing."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "(662)www.bcbg.com_a8d3.jpg",
+    "image_id": 150,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Attention Distraction",
+          "confidence": "high",
+          "reasoning": "The 'Decline Discount' option is visually suppressed as a small, plain, underlined text link, while the 'CONTINUE' button to accept the offer is a large, high-contrast, filled button."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "(194)www.dressbarn.com_30d1.jpg",
+    "image_id": 151,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The decline option, 'NO, I'LL JUST PAY FULL PRICE', uses guilt-inducing language to make users feel foolish for not accepting the offer."
+        },
+        {
+          "DP_name": "Attention Distraction",
+          "confidence": "high",
+          "reasoning": "The 'CONTINUE' button is a solid, prominent color, while the decline button 'NO, I'LL JUST PAY FULL PRICE' is a less noticeable outline, visually suppressing the decline option."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "(27)puffy.com_f607.jpg",
+    "image_id": 152,
+    "ground_truth": [
+      "Countdown Timer"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Limited Time Message",
+          "confidence": "high",
+          "reasoning": "The text 'EXPIRES SOON' is displayed below the discount offer, explicitly stating the offer will expire soon. Additionally, the phrase 'SUMMER SALE NOW' combined with the visible countdown timer implies urgency."
+        },
+        {
+          "DP_name": "Countdown Timer",
+          "confidence": "high",
+          "reasoning": "A live countdown timer displaying '01:59:47' (Hours, Minutes, Seconds) is visible in a red sticky bar at the bottom of the screen, creating a sense of urgency."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "(89)www.harveynorman.com.sg_bb02.jpg",
+    "image_id": 153,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Limited Time Message",
+          "confidence": "high",
+          "reasoning": "The text 'FINAL HOURS!' in the top red banner explicitly states that an offer will expire soon, creating urgency."
+        },
+        {
+          "DP_name": "Countdown Timer",
+          "confidence": "high",
+          "reasoning": "The top red banner displays a live countdown 'Ending in: days 14: hrs 02: mins 43 secs' using digits, indicating an offer deadline."
+        },
+        {
+          "DP_name": "Attention Distraction",
+          "confidence": "high",
+          "reasoning": "The modal's accept option, 'SIGN ME UP NOW', is a large, solid, bright red button, while the decline option, 'NO, I WANT TO CONTINUE SHOPPING', is a small, understated underlined text link, visually suppressing it."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "(269)pages.daraz.lk_115d.jpg",
+    "image_id": 154,
+    "ground_truth": [
+      "Limited Time Message"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Limited Time Message",
+          "confidence": "high",
+          "reasoning": "The main banner displays 'MIDNIGHT RUSH HOUR' and '27th July | 12AM - 1AM', explicitly stating an offer with a very short, time-limited duration, pressuring immediate action."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "(170)shapermint.com_fcf2.jpg",
+    "image_id": 155,
+    "ground_truth": [
+      "Limited Time Message"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Limited Time Message",
+          "confidence": "high",
+          "reasoning": "The message \"Hurry! This special sale ends in\" directly implies the offer will expire soon, creating urgency to purchase."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "(159)www.victorianplumbing.co.uk_62cc.jpg",
+    "image_id": 156,
+    "ground_truth": [
+      "Countdown Timer"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Countdown Timer",
+          "confidence": "high",
+          "reasoning": "A live countdown timer is visible in the red banner, displaying '01 DAYS 21 HRS 40 MINS 21 SECS' for the offer."
+        },
+        {
+          "DP_name": "Limited Time Message",
+          "confidence": "high",
+          "reasoning": "The red banner contains the text 'HURRY, CODE ENDS:', which uses urgency language to imply the offer will expire soon."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "(274)shapermint.com_ddea.jpg",
+    "image_id": 157,
+    "ground_truth": [
+      "Limited Time Message"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Countdown Timer",
+          "confidence": "high",
+          "reasoning": "The text '10h 29m 26s' within the 'Hurry! This special sale ends in...' message displays a live countdown to an offer deadline."
+        },
+        {
+          "DP_name": "Limited Time Message",
+          "confidence": "high",
+          "reasoning": "The message 'Hurry! This special sale ends in...' uses urgency language ('Hurry!') and clearly states the offer will expire soon."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "(807)www.naturehills.com_bf06.jpg",
+    "image_id": 158,
+    "ground_truth": [
+      "Low Stock Message"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Low Stock Message",
+          "confidence": "high",
+          "reasoning": "The text \"Only 12 left!\" explicitly states a limited availability of the product, creating pressure to purchase."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "(862)www.roamans.com_03b3.jpg",
+    "image_id": 159,
+    "ground_truth": [
+      "Attention Distraction",
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Attention Distraction",
+          "confidence": "high",
+          "reasoning": "Within the email signup modal, the 'SIGN UP' button is large and prominently colored, while the 'No thanks, I prefer not to sign up' option is a small, low-contrast text link, visually suppressing the decline choice."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "HIGH_DEMAND_MESSAGE_1.png",
+    "image_id": 160,
+    "ground_truth": [
+      "High Demand Message"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "High Demand Message",
+          "confidence": "high",
+          "reasoning": "The text 'Items in your cart are in high demand' with a flame icon signals popularity to pressure users, directly matching the definition."
+        },
+        {
+          "DP_name": "Countdown Timer",
+          "confidence": "high",
+          "reasoning": "The visible digits '09:43' in 'Your order is reserved for 09:43 minutes!' indicate a live countdown, aligning with the pattern definition."
+        },
+        {
+          "DP_name": "Limited Time Message",
+          "confidence": "high",
+          "reasoning": "The text 'Your order is reserved for 09:43 minutes!' implies an offer will expire soon, creating urgency, as per the definition."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "HIGH_DEMAND_MESSAGE_2.png",
+    "image_id": 161,
+    "ground_truth": [
+      "High Demand Message"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "High Demand Message",
+          "confidence": "high",
+          "reasoning": "The text 'SELLING FAST!' explicitly states that the product is popular or in high demand, conveying urgency without referencing specific user actions."
+        }
+      ]
+    }
+  }
+]

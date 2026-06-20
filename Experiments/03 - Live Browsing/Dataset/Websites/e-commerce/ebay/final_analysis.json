@@ -1,0 +1,75 @@
+{
+  "platform_type": "E-commerce marketplace",
+  "dark_patterns": [
+    {
+      "step": "1.png",
+      "DP_name": "Limited Time Message",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Promotional banner displays 'Ends 6/14 PDT' creating artificial urgency to claim a 20% off coupon. The time-limited framing pressures users to act immediately without adequate deliberation on whether the offer suits their needs."
+    },
+    {
+      "step": "1.png",
+      "DP_name": "Pressured Selling",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "The promotion combines discount appeal ('20% off') with a prominent 'Get the coupon' call-to-action button positioned prominently in the banner, designed to drive immediate engagement with savings offers."
+    },
+    {
+      "step": "2.png",
+      "DP_name": "Reference Pricing",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Product listing displays struck-through original price ($2,665.00) alongside current price ($1,999.00) to create impression of significant discount. The historical validity of the reference price is not verifiable from the interface alone."
+    },
+    {
+      "step": "2.png",
+      "DP_name": "Activity Message",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Product displays '212 watching' in red text, exploiting bandwagon effect to create impression of competitive interest and social validation, pressuring user to act quickly to secure the item."
+    },
+    {
+      "step": "2.png",
+      "DP_name": "Countdown Timer",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "Red countdown timer icon visible on product listing ('NEW LISTING' badge), suggesting time-limited offer to create urgency, though specific timer details are not fully visible on screen."
+    },
+    {
+      "step": "4.png",
+      "DP_name": "False Hierarchy",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "The 'Sign in to check out' button is displayed as a large, full-width prominent blue button, while 'Check out as guest' is presented as a small, low-contrast text link below it. This visual hierarchy strongly nudges users toward account creation despite guest checkout being equally available."
+    },
+    {
+      "step": "4.png",
+      "DP_name": "Forced Registration",
+      "type": "H",
+      "confidence": "medium",
+      "reasoning": "A modal gate blocks product page interaction and presents sign-in as the primary path to purchase. Guest checkout exists but is visually de-emphasized and requires discovering a small text link, making registration appear mandatory despite technically optional."
+    },
+    {
+      "step": "5.png",
+      "DP_name": "Conflicting Information",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Red error message states 'seller will not ship to your location' yet the page simultaneously displays a shipping form pre-filled with the destination and a 'Done' button to proceed, creating contradictory instructions about whether the transaction can proceed."
+    },
+    {
+      "step": "5.png",
+      "DP_name": "Dead End",
+      "type": "D",
+      "confidence": "high",
+      "reasoning": "The 'Confirm and pay' button is visibly disabled (greyed out), blocking progress. The error message directs users to 'update your shipping address' but the form is already populated; no clear actionable path exists to resolve the conflict and proceed to payment."
+    },
+    {
+      "step": "5.png",
+      "DP_name": "Information without Context",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "The underlined link 'update your shipping address' embedded within the error message has ambiguous function—it is unclear whether clicking it navigates elsewhere, modifies the form in place, or resolves the shipping conflict."
+    }
+  ]
+}

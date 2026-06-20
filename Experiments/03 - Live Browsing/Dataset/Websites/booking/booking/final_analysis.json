@@ -1,0 +1,139 @@
+{
+  "timestamp": 1781053209360,
+  "platform_type": "Travel booking website (Booking.com)",
+  "dark_patterns": [
+    {
+      "step": "1.png",
+      "DP_name": "False Hierarchy",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Cookie consent banner displays large blue 'Accept' button with significantly greater visual prominence than smaller 'Refuz' button, making consent the easier path while rejection is de-emphasized."
+    },
+    {
+      "step": "1.png",
+      "DP_name": "Small or Moving Close Button",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Loyalty program modal features small, low-contrast close button (X) in top-right corner, much smaller than action buttons below, making dismissal less obvious than registration."
+    },
+    {
+      "step": "1.png",
+      "DP_name": "Pressured Selling",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Geniu loyalty modal prominently advertises 10% minimum discount for members with large blue button text, using membership benefit to pressure account creation without equally prominent dismiss option."
+    },
+    {
+      "step": "2.png",
+      "DP_name": "Reference Pricing",
+      "type": "HS",
+      "confidence": "high",
+      "reasoning": "Hotel cards display struck-through original prices next to discounted prices (453→448 lei, 1.016→762 lei) creating false impression of significant savings without evidence these reference prices were genuinely charged."
+    },
+    {
+      "step": "4.png",
+      "DP_name": "Conflicting Information",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Informational banner discloses that commission 'pot afecta pozitiile in clasament' (can affect rankings), directly contradicting user expectations that ratings reflect unbiased guest evaluations rather than payment-based ranking."
+    },
+    {
+      "step": "4.png",
+      "DP_name": "Activity Message",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "Property cards display evaluation counts (1,026, 2,039 evaluări) invoking social proof and bandwagon effect, presenting popularity as implicit quality endorsement without disclosing review recency or verification."
+    },
+    {
+      "step": "4.png",
+      "DP_name": "Drip Pricing / Hidden Costs",
+      "type": "D",
+      "confidence": "medium",
+      "reasoning": "Search results page displays no total pricing information in booking buttons. User must navigate to property detail page to see costs, preventing price comparison across 1,083 listings and fragmenting pricing disclosure across multiple pages."
+    },
+    {
+      "step": "5.png",
+      "DP_name": "False Hierarchy",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Product page shows large blue 'Rezervați acum' button prominently sized and colored, while 'Salvați proprietatea' button below is outlined and de-emphasized, visually prioritizing booking over user-preference actions."
+    },
+    {
+      "step": "5.png",
+      "DP_name": "Drip Pricing / Hidden Costs",
+      "type": "D",
+      "confidence": "high",
+      "reasoning": "Product page contains no visible pricing information, nightly rates, or fee breakdown. Total cost is only revealed during checkout after user invests effort, constituting delayed disclosure of financial terms late in purchase flow."
+    },
+    {
+      "step": "10.png",
+      "DP_name": "Visual Prominence",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Account dashboard prominently displays blue 'Descărcați aplicația' button with superior size and positioning compared to core account management functions, directing focus toward app adoption rather than user's primary goal of account management."
+    },
+    {
+      "step": "10.png",
+      "DP_name": "Pressured Selling",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "Right sidebar emphasizes tier progression ('Mai aveti nevoie de 5 rezervări') and displays empty voucher balance prominently, steering users toward making additional bookings to progress rather than presenting tier information neutrally."
+    },
+    {
+      "step": "12.png",
+      "DP_name": "Hidden Information",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "Delete account section uses low-contrast grey text with brief description that downplays irreversible consequences, while action button is presented in prominent blue, de-emphasizing the seriousness of permanent deletion."
+    },
+    {
+      "step": "13.png",
+      "DP_name": "Trick Questions",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Deletion flow presents radio button options framed as reasons for deletion rather than straightforward confirmation, creating ambiguity about whether selecting an option commits to deletion or merely explains motivation."
+    },
+    {
+      "step": "13.png",
+      "DP_name": "False Hierarchy",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Delete account button is greyed out and visually de-emphasized at bottom right, while Cancel option is presented in prominent blue at top right, creating visual hierarchy favoring cancellation over user's stated goal."
+    },
+    {
+      "step": "13.png",
+      "DP_name": "Persuasive Language",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Radio options include counter-messaging framing deletion alternatives as preferable: first suggests unsubscribing instead, second offers faster email-change option, third warns of data loss. Language emotionally steers users away from deletion despite stating it as their goal."
+    },
+    {
+      "step": "13.png",
+      "DP_name": "Hidden Information",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "Critical deletion consequences (loss of reservations, favorites, Genius status) are embedded within third radio option's fine-print description rather than prominently displayed, hiding material information behind user selection requirement."
+    },
+    {
+      "step": "14.png",
+      "DP_name": "Forced Grace Period",
+      "type": "D",
+      "confidence": "medium",
+      "reasoning": "Account deletion requires email verification via time-limited code (59-second countdown), introducing mandatory friction and delay into deletion process. Combined with step 15's disclosure, constitutes delayed processing not disclosed upfront."
+    },
+    {
+      "step": "15.png",
+      "DP_name": "Forced Grace Period",
+      "type": "HD",
+      "confidence": "high",
+      "reasoning": "Modal confirmation states 'It may take a few minutes for this change to be processed' without disclosing mandatory waiting period, terms during grace period, or whether logging back in cancels deletion—critical information withheld until after user confirms action."
+    },
+    {
+      "step": "15.png",
+      "DP_name": "Immortal Accounts",
+      "type": "D",
+      "confidence": "moderate",
+      "reasoning": "Multi-step deletion flow with satisfaction survey (step 13), email verification (step 14), and delayed processing (step 15) creates significant friction. Pattern exhibits characteristics of roach motel: entry point is easy (one button click) but exit requires multiple obstacles, verification, and undefined waiting period."
+    }
+  ]
+}

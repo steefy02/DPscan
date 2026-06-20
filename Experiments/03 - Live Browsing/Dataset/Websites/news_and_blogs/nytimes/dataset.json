@@ -1,0 +1,251 @@
+[
+  {
+    "image_name": "1.png",
+    "image_id": 1,
+    "url": "https://www.nytimes.com/2026/05/19/business/google-seach-bar-ai-gemini.html",
+    "trigger": null,
+    "ground_truth": ["Nagging"],
+    "model_response": {
+      "platform_type": "News/Media Website",
+      "description": "The New York Times homepage showing an article headline with a registration/login gate. The page displays a prominent article about Google's search box changes, followed by a 'Create a free account, or log in' section with an email input field, a black 'Continue' button, and terms of service links at the bottom. Top navigation includes AI-related topic links and subscription/login buttons in the header.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Forced Registration",
+          "confidence": "high",
+          "reasoning": "A registration gate blocks access to article content with an email field and Continue button. The gate is presented before the user can read the full article, requiring account creation or login to proceed, despite news reading not inherently requiring personalization."
+        },
+        {
+          "DP_name": "Privacy Zuckering",
+          "confidence": "medium",
+          "reasoning": "The registration prompt frames account creation as necessary to 'gain access to limited free articles, news alerts, select newsletters, podcasts and some daily games,' but the justification appears designed to collect email addresses primarily for marketing purposes rather than strictly necessary service delivery."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Forced Continuity",
+          "confidence": "medium",
+          "reasoning": "The mention of 'limited free articles' and subscription prominently displayed in the header suggests a freemium model that may transition to paid without explicit warning after trial articles are consumed."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "2.png",
+    "image_id": 2,
+    "url": "https://www.nytimes.com/subscription/onboarding-offer?campaignId=7JFJX&redirect_uri=https%3A%2F%2Fwww.nytimes.com%2F2026%2F05%2F19%2Fbusiness%2Fgoogle-seach-bar-ai-gemini.html&EXIT_URI=https%3A%2F%2Fwww.nytimes.com%2F2026%2F05%2F19%2Fbusiness%2Fgoogle-seach-bar-ai-gemini.html&login=google&auth=login-google",
+    "trigger": {
+      "type": "click",
+      "text": "Reject all"
+    },
+    "ground_truth": ["False Hierarchy"],
+    "model_response": {
+      "platform_type": "News/Media - Subscription service (The New York Times)",
+      "description": "Subscription offer page presenting 'All Access' plan with pricing and checkout options. User arrived here after rejecting all (likely cookie consent or tracking). Page displays subscription tier with discounted introductory pricing (€0.50/week for 6 months, then €12), payment options, and a prominent 'Continue to checkout' button alongside a PayPal option. A smaller 'Continue without subscribing' link appears below the subscription card.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "False Hierarchy",
+          "confidence": "high",
+          "reasoning": "The 'Continue to checkout' button is displayed in large, prominent black with high contrast, while the 'Continue without subscribing' option is relegated to small, underlined text below the subscription card, visually de-emphasizing the option aligned with user autonomy."
+        },
+        {
+          "DP_name": "Visual Prominence",
+          "confidence": "high",
+          "reasoning": "The subscription card with pricing information dominates the upper portion of the page, while the non-subscription alternative ('Continue without subscribing') is positioned below and styled minimally, drawing focus away from the free alternative."
+        },
+        {
+          "DP_name": "Drip Pricing / Hidden Costs",
+          "confidence": "medium",
+          "reasoning": "The pricing disclosure reveals a two-tiered cost structure (€0.50/week intro, then €12 thereafter) but the substantial price jump after six months (from €2 to €12 every 4 weeks) may not be immediately salient to users scanning the offer."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Forced Continuity",
+          "confidence": "medium",
+          "reasoning": "The offer describes an introductory period followed by automatic billing at a higher tier. Need to verify in checkout/account pages whether explicit reminders or opt-in are required before charging the higher €12 rate."
+        },
+        {
+          "DP_name": "Roach Motel (Immortal Accounts / Forced Continuity)",
+          "confidence": "medium",
+          "reasoning": "The phrase 'Cancel anytime' appears within the subscription card, suggesting easy cancellation, but this requires verification through the actual account management or cancellation flow to confirm the claim is accurate."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "3.png",
+    "image_id": 3,
+    "url": "https://www.nytimes.com/2026/05/19/business/google-seach-bar-ai-gemini.html",
+    "trigger": {
+      "type": "click",
+      "text": "SKIP TO CONTENT\nSKIP TO SITE INDEX\nSECTION NAVIGATION\nSearch\nSUBSCRIBE FOR €0.50/WEEK\nAccount\n\nArtif"
+    },
+    "ground_truth": ["Nagging"],
+    "model_response": {
+      "platform_type": "News/Media - Subscription-based digital publication",
+      "description": "Landing page showing a featured article about Google's search box changes, with a subscription offer section below. The page presents two subscription tiers with pricing information and a 'Continue to checkout' button. The upper tier (€0.50/week) is pre-selected with a filled radio button, while the lower tier (€90 €20/year) is unselected and labeled 'BEST VALUE'.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "False Hierarchy",
+          "confidence": "high",
+          "reasoning": "The €0.50/week plan is pre-selected (filled radio button) and presented first, despite the €20/year plan being labeled 'BEST VALUE'. The pre-selection combined with placement order prioritizes the higher-cost weekly option over the objectively better annual deal."
+        },
+        {
+          "DP_name": "Bad Defaults / Preselection",
+          "confidence": "high",
+          "reasoning": "The €0.50/week subscription tier is pre-selected via filled radio button before any user interaction, requiring active deselection to choose the 'BEST VALUE' annual option, nudging users toward the more expensive recurring payment."
+        },
+        {
+          "DP_name": "Drip Pricing / Hidden Costs",
+          "confidence": "medium",
+          "reasoning": "The €0.50/week tier discloses small text stating 'Billed as €2 every four weeks for your first six months, then €12 thereafter,' obscuring the true cost escalation until committed. The initial low price does not reflect the actual amount charged."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Forced Continuity",
+          "confidence": "medium",
+          "reasoning": "Subscription pricing suggests automatic recurring billing. Need to observe checkout process and account settings to confirm whether the subscription automatically renews without explicit warnings or cancellation mechanisms."
+        },
+        {
+          "DP_name": "Roach Motel (Immortal Accounts)",
+          "confidence": "low",
+          "reasoning": "This is a subscription entry point. Need to observe account cancellation or subscription management flows to determine if subscription cancellation is deliberately obstructed or requires contacting support."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "4.png",
+    "image_id": 4,
+    "url": "https://www.nytimes.com/account?source=vi.mum",
+    "trigger": {
+      "type": "click",
+      "text": "Reject all"
+    },
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "News/Media - Subscription-based digital journalism",
+      "description": "Account settings page for The New York Times. User is logged in as steffbunaciu488@gmail.com and shows account information including account number, email address, password status, and connected accounts (Google). The page displays a greeting 'Good evening' and notes user has 'supported independent journalism since 2026'. Left sidebar contains 'Account' section with 'Email and settings' option and 'Help' link. Main content area shows 'Account information' and 'Your profile' sections with various account management options (Update, Create, Manage links). User arrived here via a 'Reject all' action, suggesting they dismissed a consent banner or similar dialog.",
+      "dark_patterns_found": false,
+      "detections": [],
+      "suspicions": [
+        {
+          "DP_name": "Immortal Accounts",
+          "confidence": "low",
+          "reasoning": "Account settings page visible but no account deletion or deactivation option is present on this screen. Cannot confirm whether deletion is hidden elsewhere, unavailable, or replaced with deactivation without seeing full navigation."
+        },
+        {
+          "DP_name": "Privacy Maze",
+          "confidence": "low",
+          "reasoning": "This appears to be the main account settings page, but privacy-related controls are not visible. Need to observe whether privacy settings require navigating through multiple pages or are buried in unexpected locations."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "5.png",
+    "image_id": 5,
+    "url": "https://www.nytimes.com/account?source=vi.mum",
+    "trigger": null,
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "News/Media (The New York Times)",
+      "description": "Account settings page showing user profile information with editable fields (Name, Username, Saved places, Profile icon) and a subscription promotion section. The profile section displays empty fields with 'Update' links. Below is a 'Become a subscriber' section with promotional text ('Gain full access to news, recipes, puzzles and more') and a 'Learn more' button.",
+      "dark_patterns_found": false,
+      "detections": [],
+      "suspicions": [
+        {
+          "DP_name": "Forced Continuity",
+          "confidence": "low",
+          "reasoning": "The 'Become a subscriber' section on an account settings page suggests subscription enrollment. Need to verify if free trials auto-convert to paid subscriptions without explicit warning."
+        },
+        {
+          "DP_name": "Immortal Accounts",
+          "confidence": "low",
+          "reasoning": "Account settings page visible but no account deletion or deactivation option present on this screen. Need to check if deletion functionality exists elsewhere in settings or is completely absent."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "6.png",
+    "image_id": 6,
+    "url": "https://www.nytimes.com/account?source=vi.mum",
+    "trigger": null,
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "News/Media website (subscription-based)",
+      "description": "Account settings page for The New York Times. Left sidebar contains navigation options including 'Email and settings' and 'Help'. Main content area shows 'Share The Times' section with gift subscriptions, 'Your content' section with newsletters and saved articles, 'Privacy' section with privacy policy link, and 'Delete your account' option at the bottom with a right-pointing arrow.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Hidden Information",
+          "confidence": "high",
+          "reasoning": "The 'Delete your account' option is presented with minimal visual emphasis and a vague description ('You will lose access to all history associated with this account'). The actual deletion process is not visible on this screen, requiring navigation to confirm terms, conditions, or potential friction in the deletion flow."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Immortal Accounts",
+          "confidence": "medium",
+          "reasoning": "Account deletion option is present but appears as a simple link with minimal prominence at the bottom of the page. Need to verify in the deletion flow whether there are mandatory waiting periods, deactivation-only options, or other friction preventing permanent account removal."
+        },
+        {
+          "DP_name": "Forced Grace Period",
+          "confidence": "medium",
+          "reasoning": "The deletion option exists but provides no detail about the deletion process terms. Need to observe the actual deletion flow to determine whether a mandatory grace period or other delaying mechanisms are imposed between requesting deletion and permanent account removal."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "7.png",
+    "image_id": 7,
+    "url": "https://www.nytimes.com/account/delete-account",
+    "trigger": {
+      "type": "click",
+      "text": "Delete your account\n\nYou will lose access to all history associated with this account."
+    },
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "News/Media - Subscription and Account Management",
+      "description": "Account deletion confirmation page for The New York Times. User is presented with warnings about permanent data loss and required to check a confirmation checkbox before deletion can proceed. Page clearly discloses consequences and requires explicit confirmation via checkbox.",
+      "dark_patterns_found": false,
+      "detections": [],
+      "suspicions": [
+        {
+          "DP_name": "Forced Grace Period",
+          "confidence": "low",
+          "reasoning": "Page states deletion consequences but does not explicitly disclose whether a mandatory waiting period exists before deletion takes effect or if the user can reverse the action by logging back in. Requires observing post-confirmation behavior to confirm."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "8.png",
+    "image_id": 8,
+    "url": "https://www.nytimes.com/account/delete-account/confirmation",
+    "trigger": {
+      "type": "click",
+      "text": "Delete account"
+    },
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "News/Media - Subscription-based journalism",
+      "description": "Account deletion confirmation page for The New York Times. User clicked 'Delete account' and arrived at this page showing confirmation that deletion is in progress. The page displays: headline 'Your New York Times account is being deleted', email confirmation (steffbunaciju488@gmail.com), notice that action takes a few minutes and user will be logged out immediately on all devices, and statement that no further action is needed and user may close window. Standard footer with company links and copyright.",
+      "dark_patterns_found": false,
+      "detections": [],
+      "suspicions": [
+        {
+          "DP_name": "Forced Grace Period",
+          "confidence": "medium",
+          "reasoning": "Page states deletion 'may take a few minutes' but does not disclose whether there is a mandatory waiting period before permanent deletion or whether logging back in cancels the request, which would require investigation on subsequent pages or in user documentation."
+        }
+      ]
+    }
+  }
+]

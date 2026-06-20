@@ -1,0 +1,48 @@
+{
+  "timestamp": 1781040936724,
+  "platform_type": "News/Media Website",
+  "dark_patterns": [
+    {
+      "step": "2.png",
+      "DP_name": "False Hierarchy",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Cookie consent modal presents 'I agree' and 'I do not agree' buttons with identical styling and visual weight, but positions 'I agree' on the right (default/platform-favored position), creating implicit hierarchy favoring consent without visual differentiation."
+    },
+    {
+      "step": "2.png",
+      "DP_name": "Hidden Information",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Two critical consent categories ('Store and/or access information' and 'Personalised advertising...') are collapsed behind expandable sections, hiding detailed information about data collection and usage from immediate view, requiring additional user clicks to reveal."
+    },
+    {
+      "step": "2.png",
+      "DP_name": "Persuasive Language",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "Modal heading frames consent as 'Let us know you agree' rather than neutral choice presentation, and explanatory text emphasizes platform benefits ('help fund BBC services') over user interests, using persuasive framing to encourage consent."
+    },
+    {
+      "step": "3.png",
+      "DP_name": "Nagging",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Unsolicited registration modal overlays article content immediately upon clicking a news story, interrupting user's intended task (reading article) and forcing engagement with registration prompt before allowing content access."
+    },
+    {
+      "step": "3.png",
+      "DP_name": "False Hierarchy",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Registration modal presents blue 'Register' button with high contrast and prominence alongside small grey 'Sign in' link, creating visual hierarchy that strongly favors registration over sign-in despite offering both options equally."
+    },
+    {
+      "step": "3.png",
+      "DP_name": "Small or Moving Close Button",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Small white-on-black X close button positioned in top-right corner of modal is substantially less discoverable and clickable than the prominent blue Register button, discouraging dismissal and encouraging registration engagement."
+    }
+  ]
+}

@@ -1,0 +1,317 @@
+[
+  {
+    "image_name": "1.png",
+    "image_id": 1,
+    "url": "https://www.tripadvisor.com/",
+    "trigger": null,
+    "ground_truth": ["False Hierarchy", "Privacy Zuckering"],
+    "model_response": {
+      "platform_type": "Travel and tourism booking website (TripAdvisor)",
+      "description": "Landing page with a privacy consent modal overlay. The page shows the main search interface ('Where to?') with tabs for different search categories (Search All, Things to Do, Hotels, Restaurants, Cruises), a search bar, and 'Ask AI' and 'Search' buttons. A large modal dialog has appeared with the heading 'We Care About Your Privacy' containing a disclosure about data collection by TripAdvisor and 620 partners. The modal presents two buttons: 'I Accept' (black, prominent) and 'Show Purposes' (white outline, less prominent).",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "False Hierarchy",
+          "confidence": "high",
+          "reasoning": "The 'I Accept' button is styled in solid black with high visual prominence, while 'Show Purposes' uses a white outline with lower contrast. This visual differentiation steers users toward accepting all tracking without reviewing purposes."
+        },
+        {
+          "DP_name": "Bad Defaults / Preselection",
+          "confidence": "high",
+          "reasoning": "The modal presents acceptance of all data collection to 620 partners as the default action, requiring users to click 'Show Purposes' to understand or modify consent choices rather than presenting granular opt-in controls upfront."
+        },
+        {
+          "DP_name": "Privacy Zuckering",
+          "confidence": "high",
+          "reasoning": "The disclosure frames tracking as necessary ('to support the purposes shown') while burying the true scope (620 partners, geolocation, device scanning, personalized content) in small text. The framing obscures that much of this data collection may serve advertising purposes rather than core service functionality."
+        },
+        {
+          "DP_name": "Complex Language",
+          "confidence": "medium",
+          "reasoning": "The privacy notice uses dense, legalistic phrasing ('unique identifiers,' 'trackers disabled,' 'resurfacing this menu') that obscures the practical implications of the consent choice for average users."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Automatic Accept Third Party Terms",
+          "confidence": "high",
+          "reasoning": "The modal mentions that selecting 'I Accept' enables sharing with 620 partners. Need to verify if this consent applies to all third parties by default or if users can subsequently opt out of individual partner sharing."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "2.png",
+    "image_id": 2,
+    "url": "https://www.tripadvisor.com/",
+    "trigger": {
+      "type": "click",
+      "text": "I Accept"
+    },
+    "ground_truth": ["Activity Message"],
+    "model_response": {
+      "platform_type": "Travel booking and review platform (e-commerce/travel)",
+      "description": "TripAdvisor homepage displaying curated travel experiences with ratings, reviews, and per-adult pricing. Header includes navigation, search, 'Plan with AI' feature, and sign-in option. Main content shows 'Experiences travelers love' section with four featured tours displayed in a carousel with heart icons, ratings, review counts, and starting prices. The page appears clean and organized with no obvious interruptions or overlays visible.",
+      "dark_patterns_found": false,
+      "detections": [],
+      "suspicions": [
+        {
+          "DP_name": "Reduced Friction",
+          "confidence": "low",
+          "reasoning": "The 'Plan with AI' button is visually prominent (green highlight, top-right position) compared to other navigation options. If this feature automates booking or purchases without explicit user action, it could constitute reduced friction favoring platform objectives."
+        },
+        {
+          "DP_name": "Drip Pricing / Hidden Costs",
+          "confidence": "low",
+          "reasoning": "Prices shown are 'from $X per adult' with no indication of total costs, additional fees, taxes, or per-group pricing. Full pricing may only be revealed during checkout, characteristic of drip pricing in travel booking."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "3.png",
+    "image_id": 3,
+    "url": "https://www.tripadvisor.com/",
+    "trigger": null,
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "Travel & tourism review website (TripAdvisor)",
+      "description": "Landing page featuring TripAdvisor's main navigation, a Tripadvisor Foundation donation campaign with testimonial imagery, and an embedded advertisement for Adobe Creative Cloud Pro positioned at the bottom of the visible area.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Disguised Ads",
+          "confidence": "high",
+          "reasoning": "The Adobe Creative Cloud advertisement at the bottom of the page is styled identically to native content with no visible 'Advertisement' or 'Sponsored' label. It blends into the page layout as if it were organic content rather than a paid placement."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Visual Prominence",
+          "confidence": "medium",
+          "reasoning": "The 'Plan with AI' button in the header uses a prominent green background distinct from other navigation items, visually emphasizing this feature. Whether this directs users toward premium/paid features requires observing interaction."
+        },
+        {
+          "DP_name": "Forced Registration",
+          "confidence": "low",
+          "reasoning": "The 'Sign in' button is positioned prominently in the top-right corner with dark green background. Whether content requires registration before access is visible requires navigating to content pages."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "4.png",
+    "image_id": 4,
+    "url": "https://www.tripadvisor.com/Rewards",
+    "trigger": {
+      "type": "click",
+      "text": "Rewards"
+    },
+    "ground_truth": ["Visual Prominence", "Hidden Information"],
+    "model_response": {
+      "platform_type": "Travel and leisure booking platform (TripAdvisor)",
+      "description": "Landing page for TripAdvisor's Rewards membership program. Bright lime-green banner with dark text and illustrations. Headline 'Plan. Book. Share. Earn rewards.' with descriptive text stating the program is free to join. Primary CTA is 'Join in the app' (dark button, center). Secondary link 'Terms apply' in small text below. Below the banner are three benefit statements with icons: '5% back in Trip Cash', 'Earn bonus Trip Cash', and 'Price match guarantee'.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Visual Prominence",
+          "confidence": "high",
+          "reasoning": "The 'Join in the app' button is prominently displayed in dark color with large text, dominating the center of the page and drawing maximum visual attention. This directs users toward app download rather than web-based signup, potentially restricting user choice."
+        },
+        {
+          "DP_name": "Hidden Information",
+          "confidence": "medium",
+          "reasoning": "Terms of the rewards program are referenced via small underlined 'Terms apply' link in low-contrast styling, practically undiscoverable amidst the dominant visual elements. Users may commit to the program without understanding its conditions."
+        },
+        {
+          "DP_name": "Pressured Selling",
+          "confidence": "medium",
+          "reasoning": "Benefit messaging ('5% back', 'bonus Trip Cash', 'price match guarantee') is prominently displayed with conditional qualifiers in fine print ('Only when booking in the app'), creating impression of unconditional benefits while hiding restrictive conditions."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Forced Registration",
+          "confidence": "medium",
+          "reasoning": "The page redirects users to join via app without offering a clear web-based signup alternative. Need to verify if web signup exists or if app download is mandatory to access rewards."
+        },
+        {
+          "DP_name": "Roach Motel (Immortal Accounts)",
+          "confidence": "low",
+          "reasoning": "Page promotes easy enrollment in rewards program ('free to join') but provides no information about cancellation ease. Dynamic verification needed to assess deletion/cancellation flow."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "5.png",
+    "image_id": 5,
+    "url": "https://www.tripadvisor.com/Rewards",
+    "trigger": null,
+    "ground_truth": ["Persuasive Language", "Visual Prominence"],
+    "model_response": {
+      "platform_type": "Travel and tourism booking website (TripAdvisor)",
+      "description": "Landing page for TripAdvisor Rewards program. Features a hero image with user-generated content (@584shachip handle visible), prominently displaying 'Trip Cash +$19.32' incentive. Right side lists six key benefits of membership with checkmarks. Top navigation includes search, 'Plan with AI', Rewards, Discover, Review, currency selector, and Sign in button.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Persuasive Language",
+          "confidence": "high",
+          "reasoning": "Headline 'The perks are packed' uses emotionally charged language. Subheading 'No points. No tiers. No hidden fees. Just great benefits.' uses double negatives and positive framing to manipulate perception of value proposition without providing concrete information."
+        },
+        {
+          "DP_name": "Activity Message",
+          "confidence": "medium",
+          "reasoning": "User handle @584shachip displayed prominently on hero image suggests recent user activity and social proof. This exploits bandwagon effect by implying active community engagement to encourage sign-up."
+        },
+        {
+          "DP_name": "Visual Prominence",
+          "confidence": "medium",
+          "reasoning": "Trip Cash incentive '+$19.32' displayed in bright lime-green box with large typography on hero image, drawing disproportionate attention. The specific dollar amount is arbitrary and designed to create perceived immediate value to incentivize enrollment."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Forced Registration",
+          "confidence": "medium",
+          "reasoning": "Rewards program benefits are prominently advertised but require sign-up. Need to verify on subsequent pages whether accessing core travel booking functionality requires account creation."
+        },
+        {
+          "DP_name": "Forced Continuity",
+          "confidence": "low",
+          "reasoning": "Reference to 'Cancel for Any Reason' under flexible booking options suggests potential automatic charging model. Requires observation of booking and payment flow to confirm."
+        },
+        {
+          "DP_name": "Hidden Information",
+          "confidence": "medium",
+          "reasoning": "Price match guarantee marked with '**' indicating footnote or terms. Asterisk suggests qualifying conditions are not displayed on this screen, potentially hidden in fine print or separate page."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "6.png",
+    "image_id": 6,
+    "url": "https://www.tripadvisor.com/TravelersChoice",
+    "trigger": {
+      "type": "click",
+      "text": "Travelers' Choice"
+    },
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "Travel/Booking Website",
+      "description": "Landing page for 'Travelers' Choice Awards Best of the Best 2026'. Page displays two large featured destination cards with images (a yellow temple/building and a beach scene), each labeled '2026' in the top-right corner. The heading is prominent at the top. This appears to be a marketing/awards showcase page designed to highlight curated travel destinations. The page uses high-quality travel imagery and award branding to establish credibility and drive engagement with destination content.",
+      "dark_patterns_found": false,
+      "detections": [],
+      "suspicions": [
+        {
+          "DP_name": "Endorsements and Testimonials",
+          "confidence": "low",
+          "reasoning": "The 'Travelers' Choice Awards' branding uses award status to establish credibility and social proof. If these awards are not independently verified or are self-generated by the platform, this could constitute misleading endorsement. Requires context from other pages to confirm whether awards are legitimate third-party recognition."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "7.png",
+    "image_id": 7,
+    "url": "https://www.tripadvisor.com/TravelersChoice",
+    "trigger": null,
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "Travel/Lifestyle Booking or Review Platform",
+      "description": "Landing page featuring a hero section with 'Restaurants' category prominently displayed, followed by a categorical navigation section titled 'Explore all of the Best of the Best categories' with five clickable cards: Restaurants, Beaches, Things to do, Destinations, and Hotels. The page appears to be a content discovery or booking aggregator.",
+      "dark_patterns_found": false,
+      "detections": [],
+      "suspicions": [
+        {
+          "DP_name": "Customisation",
+          "confidence": "low",
+          "reasoning": "The page shows category cards and personalized content sections. Need to observe whether recommendations on subsequent pages are tailored to user behavior in ways that exploit vulnerabilities rather than serve user goals."
+        },
+        {
+          "DP_name": "Addictive Design",
+          "confidence": "low",
+          "reasoning": "Multiple clickable category cards and visual hierarchy designed to encourage exploration. Need to verify if subsequent pages employ infinite scroll, auto-play, or variable rewards to extend engagement."
+        },
+        {
+          "DP_name": "Forced Registration",
+          "confidence": "low",
+          "reasoning": "Platform presents content categories upfront. Need to determine whether accessing detailed information, booking, or reviews requires account creation when technically unnecessary."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "8.png",
+    "image_id": 8,
+    "url": "https://www.tripadvisor.com/Attractions",
+    "trigger": {
+      "type": "click",
+      "text": "Book traveler-backed things to do\n@stefanielO412UB"
+    },
+    "ground_truth": ["Nagging", "Limited Time Message", "False Hierarchy"],
+    "model_response": {
+      "platform_type": "Travel & Booking / Things to Do (TripAdvisor)",
+      "description": "TripAdvisor landing page showing curated travel experiences with a promotional modal overlay. Modal displays a $25 discount offer with urgency messaging ('before June 30'), minimum spend requirement ($200+), and a prominent 'Activate discount now' button. Close button (X) is small and positioned in top-right corner of modal.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Nagging",
+          "confidence": "high",
+          "reasoning": "Unsolicited modal pop-up interrupts user's browsing task, blocking access to page content with promotional offer and discount activation."
+        },
+        {
+          "DP_name": "Limited Time Message",
+          "confidence": "high",
+          "reasoning": "Modal displays 'before June 30' deadline creating artificial urgency, combined with $25 credit framing to pressure immediate action without deliberation."
+        },
+        {
+          "DP_name": "False Hierarchy",
+          "confidence": "high",
+          "reasoning": "Dark green 'Activate discount now' button is visually dominant and action-oriented, while the small X close button is understated, steering toward activation over dismissal."
+        },
+        {
+          "DP_name": "Pressured Selling",
+          "confidence": "medium",
+          "reasoning": "Discount offer combined with time-limit and minimum spend requirement ($200+) exploits scarcity and anchoring to pressure booking decisions without sufficient deliberation."
+        }
+      ],
+      "suspicions": []
+    }
+  },
+  {
+    "image_name": "9.png",
+    "image_id": 9,
+    "url": "https://www.tripadvisor.com/Cruises",
+    "trigger": {
+      "type": "click",
+      "text": "Cruises"
+    },
+    "ground_truth": ["Reference Pricing"],
+    "model_response": {
+      "platform_type": "Booking website (cruise travel)",
+      "description": "Landing page for cruise search and discovery. Displays search filters (destination, departure month), three feature categories (awards, reviews, prices), and a 'Featured cruise deals' section with four cruise listings showing original prices struck-through with discounted prices displayed prominently.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Reference Pricing",
+          "confidence": "high",
+          "reasoning": "All four cruise deals display struck-through original prices (e.g., $500.029, $500.015, $8,933) alongside lower current prices ($420, $1,427, $1,764, $1,151). The substantial visual contrast between original and discounted prices creates impression of significant savings without evidence these were genuine historical prices."
+        },
+        {
+          "DP_name": "Visual Prominence",
+          "confidence": "medium",
+          "reasoning": "The bright green 'Search' button is significantly larger and more visually prominent than the search filter dropdowns, drawing user attention away from modifying search parameters toward immediate action despite limited search criteria being specified."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Drip Pricing / Hidden Costs",
+          "confidence": "medium",
+          "reasoning": "Cruise listings show per-person pricing ('pp') but absence of total cost calculation, taxes, or booking fees visible at this stage. User may discover additional charges only during checkout after substantial effort invested in selection."
+        }
+      ]
+    }
+  }
+]

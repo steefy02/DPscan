@@ -1,0 +1,76 @@
+{
+  "timestamp": 1781049936340,
+  "platform_type": "Educational subscription service (Skillshare - e-learning platform)",
+  "dark_patterns": [
+    {
+      "step": "1.png",
+      "DP_name": "Privacy Zuckering",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Privacy consent modal uses complex legal language to justify extensive data collection and sharing with third parties for advertising, framing as necessary while burying opt-out within dense text."
+    },
+    {
+      "step": "1.png",
+      "DP_name": "Nagging",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "Unsolicited privacy consent modal appears unexpectedly, interrupting user access to landing page content and requiring interaction before proceeding."
+    },
+    {
+      "step": "2.png",
+      "DP_name": "Forced Continuity",
+      "type": "D",
+      "confidence": "high",
+      "reasoning": "Free trial offer ('1 free month') with small 'Cancel anytime*' disclaimer indicates automatic charging after trial period. Asterisk and fine print suggest terms not fully transparent upfront, confirmed on checkout page (step 5) showing automatic annual charge of $47.88 unless canceled by July 11, 2026."
+    },
+    {
+      "step": "2.png",
+      "DP_name": "Hidden Information",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "Fine print legal disclaimers at bottom of sign-up card containing critical cancellation and data-sharing terms rendered in small, de-emphasized text, making them practically inaccessible."
+    },
+    {
+      "step": "3.png",
+      "DP_name": "Price Comparison Prevention",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Feature comparison table displays membership vs add-ons without showing any pricing information, preventing users from comparing actual costs and making informed price-based decisions."
+    },
+    {
+      "step": "3.png",
+      "DP_name": "False Hierarchy",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Membership column shows checkmarks for features while add-ons shows dashes, creating visual impression that membership is objectively superior without presenting full context or pricing comparison."
+    },
+    {
+      "step": "5.png",
+      "DP_name": "Forced Continuity",
+      "type": "D",
+      "confidence": "high",
+      "reasoning": "Payment method required upfront for 'free' trial; automatic recurring charge of $47.88 annually begins July 11, 2026 unless canceled. Critical automatic billing terms relegated to small fine print below CTA button while prominent messaging emphasizes 'free trial' and 'cancel anytime'."
+    },
+    {
+      "step": "5.png",
+      "DP_name": "Bad Defaults / Preselection",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Payment method and recurring annual charge are default outcome unless user actively cancels before July 11, 2026. User must affirmatively cancel to avoid being charged; inaction results in platform-favoring outcome."
+    },
+    {
+      "step": "5.png",
+      "DP_name": "Hidden Information",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Automatic billing terms including specific charge date (July 11, 2026) and reminder timing (7 days before trial ends) relegated to small gray text below CTA button, de-emphasized relative to prominent 'free trial' messaging."
+    },
+    {
+      "step": "1.png, 2.png, 3.png, 4.png",
+      "DP_name": "Forced Registration",
+      "type": "H",
+      "confidence": "medium",
+      "reasoning": "Prominent 'Sign Up' button appears consistently across landing pages as primary call-to-action. While testimonials and limited platform information visible without registration, meaningful content access (browsing classes, enrolling in courses) requires account creation, making registration a prerequisite to use the core service."
+    }
+  ]
+}

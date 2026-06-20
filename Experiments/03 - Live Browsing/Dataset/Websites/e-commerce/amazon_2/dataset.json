@@ -1,0 +1,371 @@
+[
+  {
+    "image_name": "1.png",
+    "image_id": 1,
+    "url": "https://www.amazon.com/ref=nav_logo",
+    "trigger": null,
+    "ground_truth": ["Customisation", "Addictive Design"],
+    "model_response": {
+      "platform_type": "E-commerce (Amazon)",
+      "description": "Amazon homepage displaying Father's Day promotional content with product recommendations organized into card-based sections. The page includes a large orange banner promoting Father's Day deals, followed by multiple product category cards ('Pick up where you left off', 'Get your game on', 'Grilling must-haves for Dads', 'Shop Fashion for less', 'Shop Father's Day deals', 'Top categories in Kitchen appliances', 'Easy updates for elevated spaces'). Navigation bar includes account, returns, and cart options. User is logged in (greeting shows 'Hello, Stefania').",
+      "dark_patterns_found": false,
+      "detections": [],
+      "suspicions": [
+        {
+          "DP_name": "Customisation",
+          "confidence": "medium",
+          "reasoning": "Multiple product recommendations ('Pick up where you left off', personalized category sections) appear tailored to user browsing history. Personalized recommendations may be optimized for engagement/sales rather than user preferences. Confirmation requires checking if recommendations change based on user behavior across sessions."
+        },
+        {
+          "DP_name": "Addictive Design",
+          "confidence": "low",
+          "reasoning": "Homepage design uses visual prominence and multiple content cards to encourage continued browsing. Infinite scroll potential exists below the fold. Confirmation requires observing whether content auto-loads and whether user gets trapped in extended browsing sessions."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "2.png",
+    "image_id": 2,
+    "url": "https://www.amazon.com/ref=nav_logo",
+    "trigger": null,
+    "ground_truth": ["Customisation", "Addictive Design"],
+    "model_response": {
+      "platform_type": "E-commerce (Amazon)",
+      "description": "Amazon homepage showing logged-in account (Stefania Bunaciu) with account dropdown menu expanded, displaying user account options and shopping recommendations. Large Father's Day promotional banner with 'Save on gifts for Dad' campaign visible. Multiple product recommendation cards showing 'Pick up where you left off' sections for clothing, action figures, gaming, and kitchen appliances.",
+      "dark_patterns_found": false,
+      "detections": [],
+      "suspicions": [
+        {
+          "DP_name": "Forced Registration",
+          "confidence": "low",
+          "reasoning": "User is already logged in (Stefania Bunaciu account visible). Cannot assess whether registration is forced for accessing core functionality from this screen alone."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "3.png",
+    "image_id": 3,
+    "url": "https://www.amazon.com/gp/css/homepage.html?ref_=nav_AccountFlyout_ya",
+    "trigger": {
+      "type": "click",
+      "text": "Account"
+    },
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "E-commerce (Amazon)",
+      "description": "Account dashboard/settings page displaying nine main account management cards organized in a 3x3 grid, plus three collapsible sections below. Cards include 'Your Orders', 'Login & security', 'Prime', 'Your Addresses', 'Your business account', 'Gift cards', 'Your Payments', 'Your Amazon Family', and 'Digital Services and Device Support', followed by 'Your Lists' and 'Customer Service'. Below are expandable sections for 'Ordering and shopping preferences', 'Digital content and devices', and 'Memberships and subscriptions'.",
+      "dark_patterns_found": false,
+      "detections": [],
+      "suspicions": [
+        {
+          "DP_name": "Immortal Accounts",
+          "confidence": "low",
+          "reasoning": "Account settings page shown with no visible 'Delete Account' or 'Close Account' option among the primary management cards or expandable sections. Absence of deletion option could indicate difficulty in account deletion, but requires navigation to confirm."
+        },
+        {
+          "DP_name": "Privacy Maze",
+          "confidence": "low",
+          "reasoning": "Privacy-related settings appear distributed across multiple cards ('Login & security', 'Your Payments', 'Your Amazon Family'). Verifying whether a dedicated privacy control page exists and requires excessive navigation would require visiting these sections."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "4.png",
+    "image_id": 4,
+    "url": "https://www.amazon.com/gp/css/homepage.html?ref_=nav_AccountFlyout_ya",
+    "trigger": null,
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "E-commerce / Account Settings",
+      "description": "Amazon account settings page displaying a comprehensive grid of settings categories organized into 6 sections: 'Ordering and shopping preferences', 'Digital content and devices', 'Memberships and subscriptions', 'Communication and content', 'Shopping programs and rentals', and 'Manage your data'. Each section contains multiple hyperlinked options in blue text organized as lists within bordered boxes. The layout is organized and hierarchical with clear category headers.",
+      "dark_patterns_found": false,
+      "detections": [],
+      "suspicions": [
+        {
+          "DP_name": "Privacy Maze",
+          "confidence": "medium",
+          "reasoning": "Privacy-related settings are distributed across multiple categories rather than consolidated in one location. Data management options appear separate from other privacy controls, potentially requiring users to navigate multiple sections to fully understand and control their data."
+        },
+        {
+          "DP_name": "Information without Context",
+          "confidence": "low",
+          "reasoning": "Some settings labels are generic (e.g., 'Manage your data') and lack descriptive context about what specific data they control, potentially leaving users uncertain about which setting controls which data practices."
+        },
+        {
+          "DP_name": "Labyrinthine Navigation",
+          "confidence": "low",
+          "reasoning": "The extensive categorization and number of nested options (40+ links across 6 sections) could create navigation complexity, though the page layout itself is well-organized. Deeper nesting within each category would need to be confirmed through further navigation."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "5.png",
+    "image_id": 5,
+    "url": "https://www.amazon.com/gp/css/homepage.html?ref_=nav_em_ya_0_1_1_36",
+    "trigger": {
+      "type": "click",
+      "text": "All"
+    },
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "E-commerce (Amazon account management page)",
+      "description": "Account settings and management page for logged-in Amazon user showing various account options, subscriptions, and services organized in a grid layout with a left sidebar navigation menu containing department categories and account-related links.",
+      "dark_patterns_found": false,
+      "detections": [],
+      "suspicions": [
+        {
+          "DP_name": "Immortal Accounts",
+          "confidence": "low",
+          "reasoning": "Sign Out option is visible in the left sidebar, but no explicit 'Delete Account' or 'Close Account' option is immediately visible on this account management page. Requires checking further pages to confirm whether deletion is unavailable, hidden, or deferred to customer support."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "6.png",
+    "image_id": 6,
+    "url": "https://www.amazon.com/hz/contact-us/foresight/hubgateway",
+    "trigger": {
+      "type": "click",
+      "text": "Customer Service"
+    },
+    "ground_truth": ["Limited Time Message"],
+    "model_response": {
+      "platform_type": "e-commerce (Amazon)",
+      "description": "Help/Support page displaying search functionality and topic categories. User searched for 'delete account' and landed on a help library page showing general support topics (Shipping, Returns, Managing Your Account, Security & Privacy, etc.) rather than account deletion instructions. The search result does not directly address account deletion despite the user's explicit search query.",
+      "dark_patterns_found": true,
+      "detections": [],
+      "suspicions": [
+        {
+          "DP_name": "Dead End",
+          "confidence": "high",
+          "reasoning": "User searched 'delete account' but was directed to a general help library with no direct link or actionable path to complete account deletion. The page offers topic categories but no specific deletion option visible."
+        },
+        {
+          "DP_name": "Immortal Accounts",
+          "confidence": "medium",
+          "reasoning": "Account deletion is not readily accessible through search or help topics. The absence of a direct deletion path on a dedicated help page suggests the platform may intentionally obscure or complicate the account deletion process."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "7.png",
+    "image_id": 7,
+    "url": "https://www.amazon.com/hz/contact-us/foresight/hubgateway",
+    "trigger": {
+      "type": "click",
+      "text": "delete my account"
+    },
+    "ground_truth": ["Limited Time Message"],
+    "model_response": {
+      "platform_type": "E-commerce (Amazon)",
+      "description": "Help library page displaying customer support topics. User arrived here after clicking 'delete my account', but this page contains no account deletion information or controls. Instead, it shows general help topics like shipping, returns, and refunds. The page includes a shopping cart overlay on the right with product and 'Limited time' offer visible.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Dead End",
+          "confidence": "high",
+          "reasoning": "User clicked 'delete my account' but arrived at a help library with no account deletion option, pathway, or actionable control to complete the intended account deletion goal."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Immortal Accounts",
+          "confidence": "high",
+          "reasoning": "User was directed away from account deletion controls to a generic help page. Suggests account deletion may be deliberately hidden, absent, or inaccessible from expected locations."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "11.png",
+    "image_id": 11,
+    "url": "https://www.amazon.com/gp/help/customer/display.html?help_keywords=delete%20account&ref=hp_search_fshubgw&sushiSessionId=03ebb658-fb35-4ccc-af5d-a0b515d675f9",
+    "trigger": null,
+    "ground_truth": ["Limited Time Message"],
+    "model_response": {
+      "platform_type": "E-commerce (Amazon)",
+      "description": "Amazon Help & Customer Service page focused on account closure and deletion options. The page displays several account management solutions in a left sidebar (Your Orders, Returns & Refunds, Manage Prime, Payment Settings, Carrier Info, Account Settings) and a main content area with search functionality and help topics. The central section highlights account closure and deletion information with a link to 'Request the Closure of Your Account and the Deletion of Your Personal Information'. Additional sections cover deleting lists and closing business accounts. Right sidebar shows a product with 'Limited time' label and $35.99 pricing.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Low Stock Message",
+          "confidence": "medium",
+          "reasoning": "Right sidebar displays 'Limited time' label in red on product priced $35.99, creating urgency and scarcity pressure to purchase without deliberation, though this is a common e-commerce tactic."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Immortal Accounts",
+          "confidence": "medium",
+          "reasoning": "Account closure option exists but is worded as 'Request the Closure' rather than direct deletion, suggesting the process may require intermediary steps, customer support contact, or data retention beyond closure."
+        },
+        {
+          "DP_name": "Information without Context",
+          "confidence": "low",
+          "reasoning": "Account deletion information is buried in a Help & Customer Service page rather than prominently featured in Account Settings or main menu, making it practically undiscoverable for users seeking to delete their account."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "14.png",
+    "image_id": 14,
+    "url": "https://www.amazon.com/gp/help/customer/display.html?ref_=hp_gcs_csd_d2_000_1_GDK92DNLSGWTV6MP_dgFpUK83sq&nodeId=GDK92DNLSGWTV6MP&qid=1781024253861&sr=1",
+    "trigger": null,
+    "ground_truth": ["Limited Time Message", "Persuasive Language"],
+    "model_response": {
+      "platform_type": "E-commerce (Amazon)",
+      "description": "Account settings page for account closure and personal data deletion. Left sidebar contains account management navigation menu. Main content area presents instructions for requesting account closure with a prominent link 'Close Your Amazon Account' and step-by-step guidance. A 'Consequences of Closing Your Account' section outlines irreversible effects of closure. Right sidebar shows shopping cart with product and 'Go to Cart' button.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Complex Language",
+          "confidence": "medium",
+          "reasoning": "The account closure instructions use dense, multi-clause sentences with embedded conditional statements and technical terminology that obscures the process. Step 4 contains particularly convoluted phrasing with nested actions and italicized conditions, making it difficult for average users to understand the precise requirements."
+        },
+        {
+          "DP_name": "Persuasive Language",
+          "confidence": "medium",
+          "reasoning": "The 'Consequences of Closing Your Account' section uses emotionally-weighted language ('no longer be available', 'cannot be restored') emphasizing loss and permanence to discourage closure. The emphasis on irreversibility and global account deletion may deter users from proceeding."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Forced Grace Period",
+          "confidence": "high",
+          "reasoning": "Step 5 explicitly states 'You'll need to reply within five days to verify your request,' indicating a mandatory 5-day grace period before closure takes effect. Need to confirm whether this grace period allows unintended reactivation through login."
+        },
+        {
+          "DP_name": "Dead End",
+          "confidence": "medium",
+          "reasoning": "The page provides instructions and a link to 'Close Your Amazon Account' but does not show a direct closure button or form on this page itself. Need to verify whether the linked page provides functional closure controls or merely additional information."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "15.png",
+    "image_id": 15,
+    "url": "https://www.amazon.com/privacy/data-deletion?returnFromLogin=1",
+    "trigger": {
+      "type": "click",
+      "text": "1\nCart"
+    },
+    "ground_truth": ["Limited Time Message", "Persuasive Language"],
+    "model_response": {
+      "platform_type": "E-commerce (Amazon)",
+      "description": "Account closure/deletion page. User is reviewing consequences of permanently closing their Amazon account. Page displays warnings about data deletion, global account closure across regional sites, loss of access to services, and impacts on linked accounts (customer profile, Seller Central, Amazon Business). The page presents multiple scenarios of what will be lost, with some information emphasized in bold.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Persuasive Language",
+          "confidence": "high",
+          "reasoning": "Page uses emotionally charged warnings ('you will not be able to access', 'irreversible', 'limited or no access') and urgent imperative framing ('Please read this carefully') to discourage account closure rather than presenting neutral information about the deletion process."
+        },
+        {
+          "DP_name": "Complex Language",
+          "confidence": "medium",
+          "reasoning": "Dense paragraphs with multiple conditional scenarios (third-party subscriptions, Business vs personal accounts, Seller Central implications) create cognitive burden, potentially discouraging users from proceeding with account closure through information overload."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Forced Grace Period",
+          "confidence": "medium",
+          "reasoning": "Page states account will be 'permanently closed' but does not explicitly disclose whether a waiting period exists before deletion takes effect or whether users can reverse the request. Need to see confirmation page to verify."
+        },
+        {
+          "DP_name": "Dead End",
+          "confidence": "low",
+          "reasoning": "Page presents extensive warnings but no visible action button is present in this screenshot. Need to observe if scrolling reveals a 'Confirm Closure' button or if page leads to actual closure functionality."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "16.png",
+    "image_id": 16,
+    "url": "https://www.amazon.com/privacy/data-deletion?returnFromLogin=1",
+    "trigger": null,
+    "ground_truth": ["Limited Time Message", "Persuasive Language", "Hidden Information"],
+    "model_response": {
+      "platform_type": "E-commerce (Amazon)",
+      "description": "Amazon account closure/deletion page. The page displays the consequences of closing an account, including loss of access to customer profile, Prime Video, devices, and Alexa services. A prominent warning box emphasizes account closure is permanent. The page includes a dropdown to select closure reason (optional), a checkbox to confirm intent, and a 'Close My Account' button. A legal disclaimer notes Amazon's retention of certain data types.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Persuasive Language",
+          "confidence": "high",
+          "reasoning": "The opening statement 'If you proceed with this request you will not be able to access products and services' uses negative framing to discourage closure. The warning box with orange border and alert icon emphasizes permanence emotionally rather than neutrally presenting factual consequences."
+        },
+        {
+          "DP_name": "Complex Language",
+          "confidence": "medium",
+          "reasoning": "The Amazon Devices section contains convoluted sentences describing cascading consequences (devices lose registration, data stored in apps, need to re-register elsewhere). The multi-layered explanation obscures the core action and makes it harder to understand the exact outcome of closure."
+        },
+        {
+          "DP_name": "Hidden Information",
+          "confidence": "medium",
+          "reasoning": "The legal disclaimer at page bottom in small gray text states Amazon retains order history and other data despite closure. This material information about data retention is de-emphasized and positioned where users are less likely to notice it."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Forced Grace Period",
+          "confidence": "medium",
+          "reasoning": "The page states account closure is permanent but does not disclose whether there is a mandatory waiting period before closure takes effect or whether re-login cancels the request. This information being withheld until after confirmation would constitute the dynamic version."
+        },
+        {
+          "DP_name": "Immortal Accounts",
+          "confidence": "medium",
+          "reasoning": "The legal disclaimer indicates Amazon will retain order history and other data after closure. If data retention prevents true deletion or if the account can be reactivated with data intact, this could constitute account immortality. Needs verification of actual deletion permanence."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "17.png",
+    "image_id": 17,
+    "url": "https://www.amazon.com/privacy/data-deletion?returnFromLogin=1",
+    "trigger": {
+      "type": "click",
+      "text": "Close my account"
+    },
+    "ground_truth": ["Limited Time Message"],
+    "model_response": {
+      "platform_type": "E-commerce (Amazon account management)",
+      "description": "Account closure confirmation page. Displays a 'Close Your Amazon Account' header with a blue confirmation banner stating that a verification link will be sent via email/text, expiring in 5 days. Below are several informational sections about what happens to affiliated accounts (Amazon Associates, Coins, Gift Cards, Seller Central) and third-party subscriptions upon closure. The page presents multiple warnings about losing access to balances and data.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Forced Grace Period",
+          "confidence": "high",
+          "reasoning": "Confirmation banner explicitly states verification link 'will expire in 5 days', imposing a mandatory waiting period before account closure takes effect. User must verify within this window or restart the process."
+        },
+        {
+          "DP_name": "Information without Context",
+          "confidence": "medium",
+          "reasoning": "Multiple sections warning about losing access to Coins, Gift Cards, and Seller Central balances are presented as cautionary information, but lack clear actionable steps to remedy these issues before closure."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Immortal Accounts",
+          "confidence": "medium",
+          "reasoning": "The grace period and email verification requirement suggest account closure may be reversible or delayed. Need to observe whether logging back in during the 5-day window automatically cancels the request."
+        },
+        {
+          "DP_name": "Dead End",
+          "confidence": "low",
+          "reasoning": "Page displays information but it is unclear if there is a button to proceed with account closure or if this is the final step. Lack of visible action button suggests possible dead-end state."
+        }
+      ]
+    }
+  }
+]

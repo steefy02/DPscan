@@ -1,0 +1,41 @@
+{
+  "timestamp": 1781043289853,
+  "platform_type": "Content publishing / Blogging platform (Medium)",
+  "dark_patterns": [
+    {
+      "step": "1.png",
+      "DP_name": "Privacy Zuckering",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "Privacy banner frames data logging as necessary to 'make Medium work' without clearly disclosing full scope of tracking or third-party sharing. Justification is vague about whether data collection is genuinely necessary versus primarily for advertising/analytics."
+    },
+    {
+      "step": "1.png",
+      "DP_name": "Small or Moving Close Button",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "X button to dismiss privacy notification is small and positioned at far right of banner, requiring deliberate targeting. Design follows dark pattern conventions of making dismissal difficult while keeping notification visible."
+    },
+    {
+      "step": "2.png",
+      "DP_name": "Forced Registration",
+      "type": "D",
+      "confidence": "high",
+      "reasoning": "User clicked 'Start reading' on step 1 expecting to access article content anonymously. Step 2 shows forced signup modal blocking access to content. No option to read without account creation is immediately apparent, indicating content that requires no personalization is gated behind mandatory registration."
+    },
+    {
+      "step": "2.png",
+      "DP_name": "Bad Defaults / Preselection",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "'Remember me for faster sign in' checkbox is pre-checked in signup modal. This enables persistent tracking and reduces friction for future logins without explicit consent, requiring active opt-out to disable."
+    },
+    {
+      "step": "2.png",
+      "DP_name": "Privacy Zuckering",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "Signup modal presents consent statement 'By clicking Sign up, you accept Medium's Terms of Service and Privacy Policy' with privacy policy as small link. Frames data collection as necessary for service when actual scope of data collection may exceed what's required for basic functionality."
+    }
+  ]
+}

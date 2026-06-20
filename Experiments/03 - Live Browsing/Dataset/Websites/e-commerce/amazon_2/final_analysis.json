@@ -1,0 +1,61 @@
+{
+  "platform_type": "E-commerce (Amazon)",
+  "dark_patterns": [
+    {
+      "step": "6.png, 10.png",
+      "DP_name": "Dead End",
+      "type": "D",
+      "confidence": "high",
+      "reasoning": "User explicitly searched for 'delete account' and clicked 'delete my account' link but was directed to a generic help library page with no account deletion option, actionable pathway, or functional controls to complete the deletion goal. The page exists but provides no means to proceed with the intended action."
+    },
+    {
+      "step": "14.png, 16.png, 17.png",
+      "DP_name": "Forced Grace Period",
+      "type": "D",
+      "confidence": "high",
+      "reasoning": "Step 14 states user must 'reply within five days to verify your request.' Step 17 confirmation banner explicitly states verification link 'will expire in 5 days.' This imposes a mandatory 5-day waiting period before account closure takes effect, during which the user could potentially re-login and cancel the request, though the flow does not show whether re-login during this window cancels the deletion."
+    },
+    {
+      "step": "14.png, 15.png, 16.png",
+      "DP_name": "Persuasive Language",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Step 14 emphasizes loss through phrases like 'no longer be available' and 'cannot be restored.' Step 15 uses urgent framing ('Please read this carefully') with emotionally charged warnings. Step 16 opens with negative framing ('you will not be able to access') and uses an orange-bordered warning box with alert icon to emotionally discourage closure rather than presenting neutral information."
+    },
+    {
+      "step": "14.png, 15.png, 16.png",
+      "DP_name": "Complex Language",
+      "type": "S",
+      "confidence": "moderate",
+      "reasoning": "Step 14 contains dense multi-clause sentences with embedded conditional statements and italicized technical conditions obscuring the process. Step 15 presents multiple conditional scenarios (third-party subscriptions, Business vs personal accounts) creating cognitive burden. Step 16 contains convoluted explanations of cascading consequences for Amazon Devices that obscure the core outcome."
+    },
+    {
+      "step": "16.png",
+      "DP_name": "Hidden Information",
+      "type": "S",
+      "confidence": "moderate",
+      "reasoning": "Step 16 legal disclaimer at page bottom in small gray text states Amazon retains order history and other data despite account closure. This material information about data retention after closure is de-emphasized through size, color, and positioning at the bottom of the page where users are less likely to notice it."
+    },
+    {
+      "step": "3.png, 5.png, 11.png",
+      "DP_name": "Information without Context",
+      "type": "D",
+      "confidence": "moderate",
+      "reasoning": "Account deletion functionality is buried in Help & Customer Service pages (step 11) rather than prominently featured in Account Settings (steps 3, 5) where users would naturally look. Deletion option is contextually separated from primary account management, making it practically undiscoverable through the expected user flow."
+    },
+    {
+      "step": "11.png",
+      "DP_name": "Low Stock Message",
+      "type": "S",
+      "confidence": "moderate",
+      "reasoning": "Step 11 right sidebar displays product with 'Limited time' label in red styling, creating urgency and scarcity pressure during account closure process. The placement of this promotional element on a sensitive account management page is inappropriate and appears designed to redirect user attention toward purchase."
+    },
+    {
+      "step": "3.png, 5.png, 11.png, 14.png",
+      "DP_name": "Immortal Accounts",
+      "type": "D",
+      "confidence": "moderate",
+      "reasoning": "Steps 3 and 5 show no account deletion option visible in primary Account Settings interface. Step 11 requires multiple navigation steps to find closure option. Step 16 legal disclaimer indicates Amazon retains order history after closure. The combination of: (1) no deletion option in expected location, (2) requirement to navigate to Help section, (3) mandatory 5-day waiting period, and (4) data retention after closure all suggest intentional obscuration or complication of true account deletion."
+    }
+  ]
+}

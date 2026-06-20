@@ -1,0 +1,139 @@
+{
+  "timestamp": 1781062024198,
+  "platform_type": "Social media platform (Instagram) with integrated privacy/account management center (Meta ecosystem)",
+  "dark_patterns": [
+    {
+      "step": "2.png",
+      "DP_name": "Auto-Play",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Instagram Stories automatically plays audio (music track SAVAGE) without user interaction, extending engagement by default."
+    },
+    {
+      "step": "3.png",
+      "DP_name": "Addictive Design",
+      "type": "D",
+      "confidence": "high",
+      "reasoning": "Infinite grid of auto-playing short-form video content with no natural endpoint, combined with variable rewards (likes/comments) and rapid content switching, creates slot-machine-like engagement loop designed to extend session duration."
+    },
+    {
+      "step": "3.png",
+      "DP_name": "Infinite Scrolling",
+      "type": "D",
+      "confidence": "high",
+      "reasoning": "Explore feed displays continuous grid of video content extending beyond viewport with no pagination or stopping point. Content loads continuously as user scrolls, removing natural opportunities to consciously disengage."
+    },
+    {
+      "step": "3.png",
+      "DP_name": "Customisation",
+      "type": "D",
+      "confidence": "high",
+      "reasoning": "'For you' vs 'Not personalized' tabs reveal algorithm-driven content curation. Feed personalizes content to individual user behavior to maximize engagement rather than serving user goals."
+    },
+    {
+      "step": "4.png",
+      "DP_name": "Auto-Play",
+      "type": "D",
+      "confidence": "high",
+      "reasoning": "Multiple video tiles display play buttons indicating auto-playing content. Videos automatically play as users scroll without deliberate choice, removing conscious decision-making about engagement continuation across multiple feed states."
+    },
+    {
+      "step": "5.png",
+      "DP_name": "Privacy Zuckering",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Data usage for AI model development is framed as based on 'legitimate interests' with objection process positioned as secondary right rather than prominent opt-out at point of collection, minimizing perception of data sharing scope."
+    },
+    {
+      "step": "5.png",
+      "DP_name": "Hidden Information",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Critical information about AI data usage presented in de-emphasized format within light grey box, requiring users to parse dense text with multiple hyperlinks to understand data collection scope and objection rights."
+    },
+    {
+      "step": "5.png",
+      "DP_name": "Complex Language",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "AI data usage explanation employs dense legal terminology ('legitimate interests', 'generative AI models') that obscures core issue—commercial use of user data—making implications incomprehensible to average users."
+    },
+    {
+      "step": "7.png",
+      "DP_name": "Complex Language",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Privacy policy uses convoluted phrasing and legal jargon ('de-identify', 'aggregated information', 'anonymize') with multiple embedded hyperlinks and conditional clauses that fragment comprehension of data usage practices."
+    },
+    {
+      "step": "7.png",
+      "DP_name": "Hidden Information",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "Critical information about data sharing scope embedded within hyperlinked text ('across Meta Company Products', 'across your devices') rather than plain text, requiring multiple clicks to understand full scope and hiding key details behind interaction barriers."
+    },
+    {
+      "step": "9.png",
+      "DP_name": "Information without Context",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "'Deactivation or deletion' option combines two distinct actions with only brief mention of difference in small text. Consequences and procedures for each path unexplained, requiring click-through to discover critical distinctions."
+    },
+    {
+      "step": "10.png",
+      "DP_name": "Bad Defaults / Preselection",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "'Deactivate account' option is pre-selected with blue radio button, steering users toward temporary deactivation that preserves data rather than permanent deletion, requiring active intervention to switch choice."
+    },
+    {
+      "step": "10.png",
+      "DP_name": "Forced Grace Period",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Text explicitly states 'You can only deactivate your account once a week,' imposing mandatory cooldown where account remains active and user can reverse decision by logging back in before grace period expires."
+    },
+    {
+      "step": "10.png",
+      "DP_name": "False Hierarchy",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "'Continue' button rendered in bright blue with high visual prominence while 'Cancel' is grey and de-emphasized, asymmetric styling nudges users toward proceeding rather than reconsidering their choice."
+    },
+    {
+      "step": "11.png",
+      "DP_name": "Infinite Scrolling",
+      "type": "D",
+      "confidence": "high",
+      "reasoning": "Reels feed designed as infinite scroll with no natural stopping point. Each reel auto-advances or loads new content as user scrolls, removing opportunity for conscious engagement decisions across multiple reel transitions."
+    },
+    {
+      "step": "11.png",
+      "DP_name": "Addictive Design",
+      "type": "D",
+      "confidence": "high",
+      "reasoning": "Reels combines infinite scrolling, auto-play, variable reward notifications (engagement metrics visible), and short-form video format specifically engineered to create compulsive checking behavior and extended sessions."
+    },
+    {
+      "step": "12.png",
+      "DP_name": "Auto-Play",
+      "type": "D",
+      "confidence": "high",
+      "reasoning": "Videos automatically play as users scroll through Reels feed without action, designed to extend session duration. Auto-play continues across multiple content transitions (steps 11-12), creating continuous engagement loop."
+    },
+    {
+      "step": "12.png",
+      "DP_name": "Infinite Scrolling",
+      "type": "D",
+      "confidence": "high",
+      "reasoning": "Feed displays continuously loading video content with no endpoint. Multiple Reels visible across different step states confirm endless vertical scrolling persists, removing natural stopping points for disengagement."
+    },
+    {
+      "step": "12.png",
+      "DP_name": "Addictive Design",
+      "type": "D",
+      "confidence": "high",
+      "reasoning": "Combination of auto-play videos, infinite scroll, social engagement metrics (likes, comments), and rapid content switching creates variable reward loop. Persistence across steps 11-12 confirms this is systematic design rather than isolated feature."
+    }
+  ]
+}

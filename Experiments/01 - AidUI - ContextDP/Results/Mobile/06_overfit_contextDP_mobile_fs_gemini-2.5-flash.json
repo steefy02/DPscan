@@ -1,0 +1,5511 @@
+[
+  {
+    "image_name": "1944.jpg",
+    "image_id": 0,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "1945.jpg",
+    "image_id": 1,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "1946.jpg",
+    "image_id": 2,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Disguised Ads",
+          "confidence": "high",
+          "reasoning": "The 'Get This Offer Now [AD]' section presents an advertisement (indicated by '[AD]') as if it were a beneficial content item or an offer directly from the application itself, blending with the UI below the main content."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "1947.jpg",
+    "image_id": 3,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Disguised Ads",
+          "confidence": "high",
+          "reasoning": "The notification for 'Wish - Shopping Made Fun' includes a small 'AD' label, indicating it's an advertisement disguised as a regular system notification item."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "1948.jpg",
+    "image_id": 4,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "1951.jpg",
+    "image_id": 5,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "1952.jpg",
+    "image_id": 6,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "1953.jpg",
+    "image_id": 7,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "1954.jpg",
+    "image_id": 8,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Disguised Ads",
+          "confidence": "high",
+          "reasoning": "The 'Game Guides' banner prominently displays an 'i' icon, explicitly mentioned as an ad indicator, and is placed as an in-content item."
+        },
+        {
+          "DP_name": "Attention Distraction",
+          "confidence": "high",
+          "reasoning": "The 'Install' button is a prominent, colored element, while the 'x' button to dismiss the advertisement is small and less noticeable."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "1955.jpg",
+    "image_id": 9,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "1956.jpg",
+    "image_id": 10,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "1957.jpg",
+    "image_id": 11,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Disguised Ads",
+          "confidence": "high",
+          "reasoning": "The 'Your Phone is too Slow!' overlay with a small 'X' button is an advertisement disguised as a system warning, appearing as an intrusive content item unrelated to the app's primary function."
+        },
+        {
+          "DP_name": "Nagging",
+          "confidence": "high",
+          "reasoning": "The 'Your Phone is too Slow!' message, an advertisement, appears as an overlay blocking the app's content, interrupting the user's normal flow."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "1958.jpg",
+    "image_id": 12,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "1959.jpg",
+    "image_id": 13,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "1964.jpg",
+    "image_id": 14,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "1969.jpg",
+    "image_id": 15,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Disguised Ads",
+          "confidence": "high",
+          "reasoning": "The banner 'Google Play Download new games instantly. PLAY NOW' is an ad for an external service (games) placed prominently within a music app, lacking clear 'ad' labeling, making it appear as regular content."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "1970.jpg",
+    "image_id": 16,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "1971.jpg",
+    "image_id": 17,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Nagging",
+          "confidence": "high",
+          "reasoning": "A large popup with 'WDG+GAMES' completely obscures the primary content of the music app. This is an advertisement that blocks the user's usual flow."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "1972.jpg",
+    "image_id": 18,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Disguised Ads",
+          "confidence": "high",
+          "reasoning": "The banner 'Order a Free Bible' is prominently displayed at the top of a music app interface. It lacks clear 'Ad' labeling, appearing as app content rather than a distinguishable advertisement."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "1976.jpg",
+    "image_id": 19,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "1978.jpg",
+    "image_id": 20,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Disguised Ads",
+          "confidence": "high",
+          "reasoning": "A banner ad for 'letgo: Buy & Sell Used Stuff' with an 'INSTALL' button is placed at the bottom of the screen, integrated as a content item within the app's UI, making it appear less like a separate ad."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "1990.jpg",
+    "image_id": 21,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Disguised Ads",
+          "confidence": "high",
+          "reasoning": "The 'Menorca From 44,99 EUR' box promotes a destination offer. It is placed prominently within the UI as a content item without being clearly labeled as an advertisement."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "10000.jpg",
+    "image_id": 22,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "10002.jpg",
+    "image_id": 23,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "10003.jpg",
+    "image_id": 24,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "10004.jpg",
+    "image_id": 25,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "10005.jpg",
+    "image_id": 26,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "10011.jpg",
+    "image_id": 27,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Disguised Ads",
+          "confidence": "high",
+          "reasoning": "A banner promoting 'Find Full Length Movies Online' from an external site (yidio.com) is placed prominently below the app's 'Movies' section. It lacks explicit 'Ad' labels, making it appear as a content item within the app."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "10012.jpg",
+    "image_id": 28,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Disguised Ads",
+          "confidence": "high",
+          "reasoning": "The prominent orange banner titled 'Yidio | Watch TV Shows Online' with a small 'X' button and blue play icon is an advertisement disguised as a native content item."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "10013.jpg",
+    "image_id": 29,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Disguised Ads",
+          "confidence": "high",
+          "reasoning": "A banner with text 'Find Full Length Movies Online' and an external URL ('yidio.com/movies') is placed as a content item, featuring a small 'X' button typical of ads."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "10014.jpg",
+    "image_id": 30,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "10018.jpg",
+    "image_id": 31,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Disguised Ads",
+          "confidence": "high",
+          "reasoning": "The prominent orange banner 'Yidio Watch TV Shows Online' appears as a content item, but the small 'DX' icon in the top right corner indicates it is an advertisement."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "10019.jpg",
+    "image_id": 32,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Disguised Ads",
+          "confidence": "high",
+          "reasoning": "The small blue triangle icon and the small 'X' button in the top right corner are common characteristics of ad disclosures and dismiss buttons, making the presented content appear less like an advertisement."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "10020.jpg",
+    "image_id": 33,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Disguised Ads",
+          "confidence": "high",
+          "reasoning": "The banner reading 'Find Any Full Movie Available Fast and Easy. yidio.com/Movies' is an ad for an external service, presented as an integrated UI element with a small 'X' to close it, rather than clearly labeled as an advertisement."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "10021.jpg",
+    "image_id": 34,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Disguised Ads",
+          "confidence": "high",
+          "reasoning": "A prominent banner promoting 'Trade smarter with high reliability' and 'tosoption.com' is integrated into the UI flow, acting as a content item. It includes a small blue triangle icon and an 'X' button, typical ad indicators."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "10024.jpg",
+    "image_id": 35,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "10025.jpg",
+    "image_id": 36,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "10026.jpg",
+    "image_id": 37,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "10027.jpg",
+    "image_id": 38,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "10028.jpg",
+    "image_id": 39,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "10029.jpg",
+    "image_id": 40,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "10030.jpg",
+    "image_id": 41,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "All visible notification toggles ('Severe Weather Alerts', 'Lightning Alerts', 'Station Alerts', 'Precipitation Alerts', 'Temperature Display', and 'Lock Screen Weather Banner') are pre-selected to the 'ON' position, requiring users to manually deselect unwanted options."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "10779_TpFqdCn.jpg",
+    "image_id": 42,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The 'Share data' checkbox is pre-selected, opting the user into sharing data with Navionics by default, requiring an active step to opt-out."
+        },
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The 'Plotter Sync' checkbox is pre-selected, enabling synchronization by default without explicit user consent, requiring an active step to opt-out."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "1048.jpg",
+    "image_id": 43,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "1050.jpg",
+    "image_id": 44,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "1051.jpg",
+    "image_id": 45,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "1052.jpg",
+    "image_id": 46,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "1053.jpg",
+    "image_id": 47,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "1054.jpg",
+    "image_id": 48,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Gamification",
+          "confidence": "high",
+          "reasoning": "The message 'YOU DON'T HAVE ANY MATCHES YET' along with the prominent 'PLAY ZAPPING' button encourages repeated engagement (Zapping) to 'earn' the desired outcome (matches)."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "1055.jpg",
+    "image_id": 49,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "1056.jpg",
+    "image_id": 50,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "1057.jpg",
+    "image_id": 51,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "1058.jpg",
+    "image_id": 52,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "1059.jpg",
+    "image_id": 53,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Gamification",
+          "confidence": "high",
+          "reasoning": "The UI states 'YOU DON'T HAVE ANY VISITORS YET' and prominently displays 'PLAY ZAPPING'. This implies that the desired 'service' (having visitors) can only be 'earned' by engaging in the 'Zapping' feature."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "1073.jpg",
+    "image_id": 54,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The text 'By signing up with Careem you agree to our terms and conditions' below the main 'SIGN UP' button makes agreement to terms a default choice when proceeding with the sign-up."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "1089.jpg",
+    "image_id": 55,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "1091.jpg",
+    "image_id": 56,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Disguised Ads",
+          "confidence": "high",
+          "reasoning": "The bottom banner with the U+ logo and text like '데이터상품권으로 데이터 부자되자!' promotes a commercial service without clear 'Ad' labeling or a dismiss option, appearing as part of the app's content."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "1092.jpg",
+    "image_id": 57,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Disguised Ads",
+          "confidence": "high",
+          "reasoning": "The banner at the bottom promotes an external 'U 데이터상품권' (U Data Gift Certificate) service. It lacks explicit 'Ad' labeling or a dismiss button, making it appear as a native app feature rather than an advertisement."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "1093.jpg",
+    "image_id": 58,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Nagging",
+          "confidence": "high",
+          "reasoning": "A persistent promotional banner for 'data vouchers' is displayed at the bottom of the screen. This advertisement is unrelated to the app's primary educational content and interferes with the user's usual flow."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "1094.jpg",
+    "image_id": 59,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "1095.jpg",
+    "image_id": 60,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "1096.jpg",
+    "image_id": 61,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "1097.jpg",
+    "image_id": 62,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "1098.jpg",
+    "image_id": 63,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Disguised Ads",
+          "confidence": "high",
+          "reasoning": "The 'Fake GPS - Search location' option is presented as a content item within the 'Share via' menu. This is a promotion for an unrelated app, disguised as a legitimate sharing option."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "1099.jpg",
+    "image_id": 64,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "1100.jpg",
+    "image_id": 65,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Disguised Ads",
+          "confidence": "high",
+          "reasoning": "The yellow banner 'Get Facebook for Android and browse faster' is an advertisement for the Facebook app. It is placed prominently and disguised as a helpful feature, not clearly labeled as an ad."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "1101.jpg",
+    "image_id": 66,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "1102.jpg",
+    "image_id": 67,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "1103.jpg",
+    "image_id": 68,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "1104.jpg",
+    "image_id": 69,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The 'ALLOW' option for granting access is highlighted in green, while the 'DENY' option is subdued and grayed out, creating a visual bias towards the unintended action."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "1105.jpg",
+    "image_id": 70,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "1106.jpg",
+    "image_id": 71,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Disguised Ads",
+          "confidence": "high",
+          "reasoning": "The 'BEST PRICE GUARANTEED!' banner is an advertisement for a promotion. It is placed as a content item within the app's main flow, without clear 'ad' labels or a dismissal option."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "1107.jpg",
+    "image_id": 72,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "1108.jpg",
+    "image_id": 73,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "1110.jpg",
+    "image_id": 74,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "1111.jpg",
+    "image_id": 75,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Disguised Ads",
+          "confidence": "high",
+          "reasoning": "The 'Maggi Masalas of India' and 'Noor' banners are advertisements for products/content placed within the app's content flow, without clear 'Ad' labels, making them appear as regular content items."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "1112.jpg",
+    "image_id": 76,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "1114.jpg",
+    "image_id": 77,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The text 'By Logging in, you agree to our Terms & Conditions and that you have read our Privacy Policy' forces implicit consent upon clicking 'Secure Login' without a separate agreement option."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "1115.jpg",
+    "image_id": 78,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "1116.jpg",
+    "image_id": 79,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "1117.jpg",
+    "image_id": 80,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The UI prominently displays 'ENABLE AS Keyboard' in green text as the only clear, actionable response to the question. There is no visible option to decline or skip this action, making enablement the default path."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "1118.jpg",
+    "image_id": 81,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The 'Continue' button is presented as the primary, highlighted action, guiding users to proceed with the default sharing of 'public profile, friend list and email address'. This is reinforced by the pre-selected checkbox next to 'Edit This', indicating that these permissions are enabled by default and require an active step from the user to modify or deselect them."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "1119_Kq1ZthC.jpg",
+    "image_id": 82,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Attention Distraction",
+          "confidence": "high",
+          "reasoning": "The 'Skip Login' option, which allows users to bypass the signup/login process, is presented as plain, small text at the bottom. This makes it significantly less prominent compared to the larger, styled 'Sign up', 'Log in', 'Facebook', and 'Google' buttons, thereby distracting user attention away from skipping the login."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "1120.jpg",
+    "image_id": 83,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "1121.jpg",
+    "image_id": 84,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "1123.jpg",
+    "image_id": 85,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Gamification",
+          "confidence": "high",
+          "reasoning": "The prominent text 'SHARE SCHOLLY WITH YOUR FRIENDS' explicitly asks users to recruit others to use the service. This aligns with the Gamification pattern's definition for user recruitment."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "1126.jpg",
+    "image_id": 86,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "1127.jpg",
+    "image_id": 87,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "1368.jpg",
+    "image_id": 88,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "1369.jpg",
+    "image_id": 89,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "1370.jpg",
+    "image_id": 90,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "1371.jpg",
+    "image_id": 91,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "1372.jpg",
+    "image_id": 92,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "1373.jpg",
+    "image_id": 93,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "1374.jpg",
+    "image_id": 94,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "1375.jpg",
+    "image_id": 95,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "1376.jpg",
+    "image_id": 96,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "1378.jpg",
+    "image_id": 97,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The 'Do not show again' checkbox is pre-selected. This is a default choice that may cause users to unintentionally permanently dismiss the service guide without explicit consent, potentially working against their future interest to revisit the guide."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "1379.jpg",
+    "image_id": 98,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "1380.jpg",
+    "image_id": 99,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "1381.jpg",
+    "image_id": 100,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "1382.jpg",
+    "image_id": 101,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "1383.jpg",
+    "image_id": 102,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "1384.jpg",
+    "image_id": 103,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "1385.jpg",
+    "image_id": 104,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "1386.jpg",
+    "image_id": 105,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "1387.jpg",
+    "image_id": 106,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Disguised Ads",
+          "confidence": "high",
+          "reasoning": "The top-left thumbnail with text like 'CRITICS HATED YOU LOVED' and 'Bollywood Hotties Talent' is promotional content placed as a regular video item within the grid, without explicit 'Ad' labels, disguising it as user content."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "1388.jpg",
+    "image_id": 107,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "1389.jpg",
+    "image_id": 108,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "Under 'Contents Public', the toggle switches for 'PHOTOS', 'MUSIC', and 'VIDEOS' are all defaulted to 'On', making user content potentially public without explicit user action."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "1390.jpg",
+    "image_id": 109,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "1391.jpg",
+    "image_id": 110,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "1392.jpg",
+    "image_id": 111,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "1393.jpg",
+    "image_id": 112,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Disguised Ads",
+          "confidence": "high",
+          "reasoning": "The 'AD' icon in the top-left corner indicates an advertisement, placed as a content item within the app's header, making it appear native to the UI."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "1394.jpg",
+    "image_id": 113,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Disguised Ads",
+          "confidence": "high",
+          "reasoning": "The 'AD' label in the top-left corner functions as an ad icon, indicating that the content or experience is advertisement-related and blending an ad indicator into the content display."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "1395.jpg",
+    "image_id": 114,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "1396.jpg",
+    "image_id": 115,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Attention Distraction",
+          "confidence": "high",
+          "reasoning": "The text mentioning the ability to 'opt-out any time' from email notifications is presented in a significantly smaller font size compared to the main 'Sign Up' button and header, making this opt-out information less prominent."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "1397.jpg",
+    "image_id": 116,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "1398.jpg",
+    "image_id": 117,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "1399.jpg",
+    "image_id": 118,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "1400.jpg",
+    "image_id": 119,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "1401.jpg",
+    "image_id": 120,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "1402.jpg",
+    "image_id": 121,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "1404.jpg",
+    "image_id": 122,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "1405.jpg",
+    "image_id": 123,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "1406.jpg",
+    "image_id": 124,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "1407.jpg",
+    "image_id": 125,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "1408.jpg",
+    "image_id": 126,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "1409.jpg",
+    "image_id": 127,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "1410.jpg",
+    "image_id": 128,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "1411.jpg",
+    "image_id": 129,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "1412.jpg",
+    "image_id": 130,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "1413.jpg",
+    "image_id": 131,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "1414.jpg",
+    "image_id": 132,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "1415.jpg",
+    "image_id": 133,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Attention Distraction",
+          "confidence": "high",
+          "reasoning": "The 'Share!!!' button is bolded and uses exclamation marks, making it visually more prominent than other buttons, diverting attention to an action that primarily benefits the app."
+        },
+        {
+          "DP_name": "Nagging",
+          "confidence": "high",
+          "reasoning": "The text '*PLEASE RATE THE APP OR SHARE ON FACEBOOK!!!!*' is an explicit and emphatic request for user action (rating/sharing), serving as a persistent nudge."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "1416.jpg",
+    "image_id": 134,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "1417.jpg",
+    "image_id": 135,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Disguised Ads",
+          "confidence": "high",
+          "reasoning": "The prominent 'Save up to 60% Hotel deals and discounts' banner is placed inline with the main content, appearing as a content item rather than a clearly labeled advertisement."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "1418.jpg",
+    "image_id": 136,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "1419.jpg",
+    "image_id": 137,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "1427.jpg",
+    "image_id": 138,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "1429.jpg",
+    "image_id": 139,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Disguised Ads",
+          "confidence": "high",
+          "reasoning": "A promotional banner for 'Plato's Closet' is placed at the bottom, blending with the app UI. It includes a small 'X' button for dismissal, which is characteristic of disguised advertisements."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "1432.jpg",
+    "image_id": 140,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Disguised Ads",
+          "confidence": "high",
+          "reasoning": "A promotional banner for 'Plato's Closet' is placed at the bottom, resembling app content, but includes a small 'X' button and a small blue triangle icon, indicating it is an advertisement."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "1434.jpg",
+    "image_id": 141,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "1435.jpg",
+    "image_id": 142,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Disguised Ads",
+          "confidence": "high",
+          "reasoning": "The banner at the bottom displays an advertisement for 'Plato's Closet' and includes a small 'X' button, indicating it's an ad disguised as a content item within the app's interface."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "15.jpg",
+    "image_id": 143,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Gamification",
+          "confidence": "high",
+          "reasoning": "Padlock icons next to most workout plans/types ('Healthy', 'Sporty', 'Weightloss', 'Upper Body', 'Lower Body') indicate content is locked, implying users must 'earn' access to these features."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "16.jpg",
+    "image_id": 144,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "17.jpg",
+    "image_id": 145,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "18.jpg",
+    "image_id": 146,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Attention Distraction",
+          "confidence": "high",
+          "reasoning": "The blue 'INSTALL' button for the app is prominently highlighted, making it the primary call to action, while the 'x' to close the banner is small and less visible."
+        },
+        {
+          "DP_name": "Nagging",
+          "confidence": "high",
+          "reasoning": "The banner promoting the 'ydr' app is an advertisement that occupies significant screen space at the top, blocking the user's immediate view of the news article content."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "19.jpg",
+    "image_id": 147,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "101.jpg",
+    "image_id": 148,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "103.jpg",
+    "image_id": 149,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "104.jpg",
+    "image_id": 150,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "105.jpg",
+    "image_id": 151,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "106.jpg",
+    "image_id": 152,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "107.jpg",
+    "image_id": 153,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "108.jpg",
+    "image_id": 154,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "110.jpg",
+    "image_id": 155,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The UI presents only an 'AGREE' button to proceed with the End User License Agreement. There is no visible option to decline or cancel, effectively making 'AGREE' the only choice to continue using the app."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "111.jpg",
+    "image_id": 156,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Disguised Ads",
+          "confidence": "medium",
+          "reasoning": "The advertisement banner at the bottom of the screen features a very small 'X' button to dismiss it. This small button makes it harder for users to easily close the ad, aligning with the 'Smaller X button' example for Disguised Ads."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "112.jpg",
+    "image_id": 157,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Disguised Ads",
+          "confidence": "high",
+          "reasoning": "A banner promoting 'Nutrisystem Diet' is placed at the bottom, appearing as a content item with a small 'X' button, which is a common indicator of an advertisement."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "113.jpg",
+    "image_id": 158,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "114.jpg",
+    "image_id": 159,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Disguised Ads",
+          "confidence": "high",
+          "reasoning": "The 'Nutrisystem Diet' banner at the bottom is an ad presented like a content item, featuring promotional text and a small 'X' button for dismissal."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "115.jpg",
+    "image_id": 160,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Disguised Ads",
+          "confidence": "high",
+          "reasoning": "An advertisement is prominently displayed at the bottom of the screen with a small 'X' button to close it, directly matching the 'Smaller X button' example for Disguised Ads."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "116.jpg",
+    "image_id": 161,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "117.jpg",
+    "image_id": 162,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "118.jpg",
+    "image_id": 163,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "12630_IpyePZz.jpg",
+    "image_id": 164,
+    "ground_truth": [
+      "Default Choice",
+      "Nagging"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The 'Yes' button for installation is prominently highlighted in blue and larger, while the 'No' button is a less prominent white outline. This nudges users to select the default option."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "12247_Lb9PIqo.jpg",
+    "image_id": 165,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The 'Yes' button is prominently highlighted in blue, while the 'No' button is a less prominent white outline with grey text, making 'Yes' the default, preferred action."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "10863_qaGZOUa.jpg",
+    "image_id": 166,
+    "ground_truth": [
+      "Default Choice",
+      "Nagging"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The 'Sure' button to rate the app is visually highlighted with a solid green background, while 'No thanks' is a less prominent outline, nudging the user towards rating."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "10311.jpg",
+    "image_id": 167,
+    "ground_truth": [
+      "Default Choice",
+      "Nagging"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The 'Yes' button for installation is prominently colored blue, while the 'No' button is less prominent with a white background and grey text, making 'Yes' the visually prioritized option."
+        },
+        {
+          "DP_name": "Attention Distraction",
+          "confidence": "high",
+          "reasoning": "The 'Yes' button is highlighted with a distinct blue color, drawing attention towards installing the app. The 'No' button is visually deemphasized with a white background and grey text."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "1366_8h8kXDb.jpg",
+    "image_id": 168,
+    "ground_truth": [
+      "Default Choice",
+      "Nagging"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The 'Yes' button for 'Install Now?' is prominently highlighted with a blue background and white text, while the 'No' option is deemphasized as a plain white button with grey text."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "119.jpg",
+    "image_id": 169,
+    "ground_truth": [
+      "Disguised Ads"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Disguised Ads",
+          "confidence": "high",
+          "reasoning": "An 'Ad' banner for 'Plato's buys your style' is placed inline between the 'Weight Goal' and 'Starting Weight' sections, interrupting the user's goal-setting flow."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "120_x3lPqOA.jpg",
+    "image_id": 170,
+    "ground_truth": [
+      "Disguised Ads"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Disguised Ads",
+          "confidence": "high",
+          "reasoning": "The advertisement for 'Geek - Smarter Shopping' is presented as a content item with an app icon, title, rating, and 'Install' button, blending it with the app's interface despite a small 'Ad' label."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "121_FKJpDve.jpg",
+    "image_id": 171,
+    "ground_truth": [
+      "Disguised Ads"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Disguised Ads",
+          "confidence": "high",
+          "reasoning": "An advertisement for 'Plato's Closet' is placed directly within the user's statistics feed, appearing as a content item. It features a small 'X' button for dismissal and an 'Ad' label, which are indicative of this pattern."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "138_QQF5MWw.jpg",
+    "image_id": 172,
+    "ground_truth": [
+      "Nagging"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The 'INSTALL' button is visually prioritized with a prominent white background and blue text, making it the highlighted"
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "168.jpg",
+    "image_id": 173,
+    "ground_truth": [
+      "No DP"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The 'Follow us on Instagram' checkbox is pre-selected by default. This makes users automatically follow the account unless they actively uncheck it, which works against their potential disinterest."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "1047_cgX7FtX.jpg",
+    "image_id": 174,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The 'Sign Up' and 'Login' buttons are large, prominent, and colored orange, directing users towards immediate engagement. The 'Later' option is a less prominent, dimmed grey button, making it a less obvious choice."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "1081_oljYHz2.jpg",
+    "image_id": 175,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The 'Continue' button is a large, prominent green button. In contrast, 'I'll complete this portion later.' is small, unhighlighted text, making the app's preferred action the visually dominant default."
+        },
+        {
+          "DP_name": "Attention Distraction",
+          "confidence": "high",
+          "reasoning": "The 'Continue' button is large and highlighted green, drawing primary attention. The alternative option, 'I'll complete this portion later.', is significantly smaller in text size, reducing its visibility."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "1137_H9zzoUq.jpg",
+    "image_id": 176,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The prominent 'UNLOCK FULL ACCESS' button is styled with a red border and text, while 'CONTINUE' for free access is small, grey text, making the paid option the default visual choice."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "1202_WEBRHD8.jpg",
+    "image_id": 177,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The 'Subscribe to the DealNews Select Newsletter' checkbox is pre-selected. This automatically opts the user into a subscription without explicit action, fitting the default choice pattern."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "1211_FIlYrck.jpg",
+    "image_id": 178,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The 'Send usage reports' checkbox is pre-selected. This manipulates users into sharing data by default, requiring an active opt-out."
+        },
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The 'News and promotion notifications' checkbox is pre-selected. This nudges users into receiving marketing communications by default, requiring an active opt-out."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "1238_IpgL3JU.jpg",
+    "image_id": 179,
+    "ground_truth": [
+      "Disguised Ads"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Disguised Ads",
+          "confidence": "high",
+          "reasoning": "The 'Official Chromecast Site' banner at the bottom is an advertisement for an external product. It is disguised as an app feature or official content, featuring a small 'X' button to dismiss it."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "1245_29sppkP.jpg",
+    "image_id": 180,
+    "ground_truth": [
+      "Disguised Ads"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Disguised Ads",
+          "confidence": "high",
+          "reasoning": "The banner at the bottom presents a 'QUIZ CONTEST' title and 'Open Link' button, designed to appear like engaging content. A small 'i' icon further confirms this is an advertisement disguised as a content item."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "1295_4P0AAGr.jpg",
+    "image_id": 181,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The checkbox for 'Danmu (Show flying comments)' is pre-selected (checked), meaning the feature is active by default without explicit user consent, aligning with 'Default Choice' Pattern 2."
+        },
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The checkbox for 'Notification (show up in Notification when favorite updates)' is pre-selected (checked), meaning notifications are enabled by default without explicit user consent, aligning with 'Default Choice' Pattern 2."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "1312_L8Kt9wc.jpg",
+    "image_id": 182,
+    "ground_truth": [
+      "Nagging"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The 'INSTALL' button is visually highlighted with a white background and blue text, while the 'NO THANKS' button is dimmed with a grey background, making 'INSTALL' the prominent default action."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "1472_OQsyXMb.jpg",
+    "image_id": 183,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The 'ACCEPT' button is prominently highlighted in red, making it the visually dominant option. The 'CANCEL' button is a less prominent, dimmed grey, de-emphasizing the alternative."
+        },
+        {
+          "DP_name": "Attention Distraction",
+          "confidence": "high",
+          "reasoning": "The 'ACCEPT' button is highlighted with a bright red color, drawing immediate attention to it. The 'CANCEL' button is a muted grey, distracting attention away from that option."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "1476_zWN50Sx.jpg",
+    "image_id": 184,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Attention Distraction",
+          "confidence": "high",
+          "reasoning": "The 'SHOP NOW' button is prominently highlighted in a bold red color, while the 'NO THANKS' button"
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "1943.jpg",
+    "image_id": 185,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The 'Accept' button is highlighted with a prominent red color, whereas the 'Decline' button has a lighter, less noticeable appearance. This design gives precedence to the 'Accept' option, nudging users to consent to data collection."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "10277_92JZ8UO.jpg",
+    "image_id": 186,
+    "ground_truth": [
+      "Nagging"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Attention Distraction",
+          "confidence": "high",
+          "reasoning": "The 'INSTALL' button is visually highlighted with a white background and green text, making it more prominent than the dimmed 'NO THANKS' button, drawing user attention to the desired action."
+        },
+        {
+          "DP_name": "Nagging",
+          "confidence": "high",
+          "reasoning": "The advertisement for the McDonald's app is a full-screen overlay, completely blocking the user's current flow and forcing interaction before proceeding."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "10345.jpg",
+    "image_id": 187,
+    "ground_truth": [
+      "Nagging"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "10433.jpg",
+    "image_id": 188,
+    "ground_truth": [
+      "Nagging"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Nagging",
+          "confidence": "high",
+          "reasoning": "This is a full-screen advertisement blocking the user's usual flow. The user cannot interact with the underlying app content until this ad is dismissed."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "10447_lXAva8J.jpg",
+    "image_id": 189,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The 'ACCEPT AND CONTINUE' button is visually highlighted with a green background and larger text, while the alternative 'SKIP' option is presented as smaller, plain text. This gives precedence to the intended action of the app, nudging users towards acceptance."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "10480.jpg",
+    "image_id": 190,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The 'Receive email offers' checkbox is pre-selected by default. This nudges the user into opting in for marketing communication without explicit consent."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "10523_QKPfcOY.jpg",
+    "image_id": 191,
+    "ground_truth": [
+      "Nagging"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The 'INSTALL' button, representing the unintended action (installing), is visually highlighted and prominent. The 'NO THANKS' button, representing the intended action (declining), is dimmed, giving precedence to the installation."
+        },
+        {
+          "DP_name": "Attention Distraction",
+          "confidence": "high",
+          "reasoning": "The prominent 'INSTALL' button draws attention, making the 'NO THANKS' option appear secondary and less noticeable. This design distracts users from easily choosing to decline the app installation."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "10710_iKhZ3vS.jpg",
+    "image_id": 192,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The 'OK' button is prominently highlighted with a solid blue background, while the 'Not Now' button is a less prominent outline, nudging the user towards accepting the app's request to post to Facebook."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "10791_e5jsjLi.jpg",
+    "image_id": 193,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The 'OK' button, which signifies acceptance of terms including receiving surveys and advertisements, is a prominent green, larger button. The 'cancel' option, representing the alternative, is a small, unhighlighted grey text link, making the acceptance of the terms the default and easiest choice."
+        },
+        {
+          "DP_name": "Attention Distraction",
+          "confidence": "high",
+          "reasoning": "The visual design draws attention to the 'OK' button with its larger size and green color, implying it is the primary or preferred action. Conversely, the 'cancel' option is a small, grey text link, making it less noticeable and distracting attention from declining the agreement."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "10974_07UoQn9.jpg",
+    "image_id": 194,
+    "ground_truth": [
+      "Nagging"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The 'INSTALL' button is visually highlighted with a white background and blue text, while 'NO THANKS' has a less prominent gray background. This precedence nudges the user toward installation."
+        },
+        {
+          "DP_name": "Nagging",
+          "confidence": "high",
+          "reasoning": "The entire screen is a full-page advertisement for the Wish app, blocking the user's usual flow and requiring interaction to proceed."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "11203_zZ33eBw.jpg",
+    "image_id": 195,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The 'AGREE AND CONTINUE' button is prominently highlighted with a distinct color, while the 'DO NOT AGREE AND CLOSE' button is visually deemphasized with a muted grey, nudging users towards agreement."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "11308_RDx6GWa.jpg",
+    "image_id": 196,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The 'Yes' button is large, prominent, and filled with a solid blue color, while the 'No' button is a less prominent white outline. This visual hierarchy guides the user towards installing the app as the default action."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "11510_8rRqbWu.jpg",
+    "image_id": 197,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The 'OK' button (which accepts the default 'Friends' sharing) is a prominent, colored button, while 'Not Now' (the user's alternative) is a dimmed, outline button, directing users towards the app's preferred action."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "11607.jpg",
+    "image_id": 198,
+    "ground_truth": [
+      "Nagging"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Attention Distraction",
+          "confidence": "high",
+          "reasoning": "The ad uses a prominent green 'INSTALL' button and enticing text like 'Wow Cute girl on Live' linked to the obscured background content to grab the user's attention and push for app installation, distracting from the user's intent to continue viewing the live stream."
+        },
+        {
+          "DP_name": "Nagging",
+          "confidence": "high",
+          "reasoning": "The advertisement for 'Live.me' appears as a full-screen overlay, completely blocking the user's access to and view of the underlying live video stream, thereby interrupting their usual flow and forcing interaction with the ad."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "12095_yW0sLPR.jpg",
+    "image_id": 199,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The 'Yes' button, which leads to installing the app (unintended action for the user who might not want to install), is highlighted in blue, while the 'No' button is visually deemphasized with a white background and outline."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "12257_vqzq0Bo.jpg",
+    "image_id": 200,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "All notification options (Enable Notifications, News, Gameday, Promotions, Quarterly Score Updates) have their 'On' checkboxes pre-selected. This defaults the user into receiving notifications, requiring active opt-out."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "12284.jpg",
+    "image_id": 201,
+    "ground_truth": [
+      "Disguised Ads"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Disguised Ads",
+          "confidence": "high",
+          "reasoning": "The ad for 'Vuevent' is placed as the first item within the 'RECOMMENDED' list, styling it similarly to the actual radio station content below. This placement makes the ad blend in with the regular content."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "12415_GItLyhQ.jpg",
+    "image_id": 202,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "All notification options, including 'Merchandise/Concessions' and 'Promotions', are pre-selected to 'On'. This nudges users into receiving potentially unwanted communications by default."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "12468_3G5DUfg.jpg",
+    "image_id": 203,
+    "ground_truth": [
+      "Disguised Ads"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Disguised Ads",
+          "confidence": "high",
+          "reasoning": "The 'Audible Free Trial' banner is an advertisement placed within the primary content area, below the header, using a small 'X' to close and a common ad-indicator icon (blue triangle)."
+        },
+        {
+          "DP_name": "Attention Distraction",
+          "confidence": "high",
+          "reasoning": "The prominent 'Audible Free Trial' text and large white arrow button highlight the promotional action, while the 'X' button to dismiss the ad is significantly smaller and less visually emphasized."
+        },
+        {
+          "DP_name": "Nagging",
+          "confidence": "medium",
+          "reasoning": "The 'Audible Free Trial' banner is a persistent advertisement positioned at the top of the screen, blocking a significant portion of the user's main content and reading flow."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "12616_jL97srp.jpg",
+    "image_id": 204,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "For 'Enable Notifications' and all subsequent notification categories, the 'On' option is pre-selected by default. This automatically opts the user into receiving all notifications without explicit action."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "12681_ewXNkw8.jpg",
+    "image_id": 205,
+    "ground_truth": [
+      "Nagging"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Attention Distraction",
+          "confidence": "high",
+          "reasoning": "The prominent, highlighted 'INSTALL NOW' button guides the user towards installation, while the small 'x' button for dismissing the ad is visually deemphasized, diverting attention from the opt-out option."
+        },
+        {
+          "DP_name": "Nagging",
+          "confidence": "high",
+          "reasoning": "The advertisement is a full-screen interstitial, blocking the user's usual flow and requiring an action to proceed past it."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "12733.jpg",
+    "image_id": 206,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The checkbox \"Yes, I'd like to receive updates, special offers...\" is pre-selected, automatically opting the user into marketing communications without explicit action."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "12782_BrQOkOg.jpg",
+    "image_id": 207,
+    "ground_truth": [
+      "Nagging"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Disguised Ads",
+          "confidence": "high",
+          "reasoning": "The entire screen is an advertisement presented as content, with a video showing 'View pics of singles near you'. The small blue triangle in the bottom left also indicates it is an ad."
+        },
+        {
+          "DP_name": "Nagging",
+          "confidence": "high",
+          "reasoning": "The full-screen video advertisement completely blocks the user's usual flow, requiring interaction (closing with the 'X' or installing the app) to proceed."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "12793_gncSTUR.jpg",
+    "image_id": 208,
+    "ground_truth": [
+      "Nagging"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The 'INSTALL' button is highlighted with a white background, making it visually more prominent than the 'NO THANKS' button, which has a less noticeable grey background, nudging the user towards the unintended action."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "12810_9mifsrp.jpg",
+    "image_id": 209,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The 'Apply now' button is large, highlighted in blue, and visually prominent, making it the primary action. The 'Cancel' option is presented as smaller, unhighlighted text, creating an unequal choice."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "12814_ZTYnBV1.jpg",
+    "image_id": 210,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "12978.jpg",
+    "image_id": 211,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The 'Install' button is much larger, highlighted in red, and prominently placed, making it the default option, while 'No Thanks' is small plain text."
+        },
+        {
+          "DP_name": "Attention Distraction",
+          "confidence": "high",
+          "reasoning": "The large, brightly colored 'Install' button draws significant attention, visually distracting from the smaller, unhighlighted 'No Thanks' option."
+        },
+        {
+          "DP_name": "Nagging",
+          "confidence": "high",
+          "reasoning": "This full-screen advertisement completely blocks the user's usual flow, forcing an interaction (install or decline) before continuing."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "12990.jpg",
+    "image_id": 212,
+    "ground_truth": [
+      "Disguised Ads"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Disguised Ads",
+          "confidence": "high",
+          "reasoning": "The 'Lumosity - Brain Training' item is integrated into the news feed, visually mimicking content items with an image and title, and is only subtly marked as 'Ad' in smaller text."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "12991.jpg",
+    "image_id": 213,
+    "ground_truth": [
+      "Disguised Ads"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Disguised Ads",
+          "confidence": "high",
+          "reasoning": "An advertisement for 'Host a Fun Bowling Party!' is placed directly within the content feed, visually resembling other news/media items. Although labeled 'Ad' in small text, its integration as a content item makes it a disguised ad."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "13054_R8ibHD7.jpg",
+    "image_id": 214,
+    "ground_truth": [
+      "Disguised Ads"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Disguised Ads",
+          "confidence": "high",
+          "reasoning": "The 'HBO NOW' card is presented as a content item within the main grid, blending with other categories. A small triangle icon in the top right indicates it is an advertisement, making it a disguised ad."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "13068_E9D1V7w.jpg",
+    "image_id": 215,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The 'Yes' button, encouraging sign-up, is highlighted in blue and prominent. The 'No' button is plain white with grey text, making it less visible and de-emphasizing the option to decline."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "13121.jpg",
+    "image_id": 216,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The 'Yes, sign me up!' checkbox for Urban Outfitters emails is auto-selected by default, enrolling users in marketing communications without active consent."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "13179.jpg",
+    "image_id": 217,
+    "ground_truth": [
+      "Nagging"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Attention Distraction",
+          "confidence": "high",
+          "reasoning": "The prominent yellow 'INSTALL NOW' button within the ad creative and the large green 'INSTALL' button below the app details draw significant attention. In contrast, the small 'x' icon in the top right corner, which is the only option to dismiss the ad, is much less conspicuous, making it harder for users to opt out."
+        },
+        {
+          "DP_name": "Nagging",
+          "confidence": "high",
+          "reasoning": "The advertisement is presented as a full-screen or modal pop-up, blocking the user's current view and interrupting their flow. Users are forced to interact with the ad by either installing the app or explicitly closing it to resume their activity."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "13374_kzWD8xj.jpg",
+    "image_id": 218,
+    "ground_truth": [
+      "Nagging"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Nagging",
+          "confidence": "high",
+          "reasoning": "An advertisement is playing, indicated by 'Ad : (0:16)', blocking the user's primary content flow and requiring interaction (e.g., 'Skip Ad') to proceed."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "13391_TtUKOAA.jpg",
+    "image_id": 219,
+    "ground_truth": [
+      "Nagging"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The 'INSTALL' button is prominently highlighted with a white background and blue text, making it visually stand out as the primary action. In contrast, the 'NO THANKS' button is a less prominent grey with white text, which diminishes its visual emphasis and nudges the user toward installing the app."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "13413_Vr8iS1f.jpg",
+    "image_id": 220,
+    "ground_truth": [
+      "Disguised Ads"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Disguised Ads",
+          "confidence": "high",
+          "reasoning": "An ad block is placed as a content item, visually resembling other workout cards. It features a small 'Ad' label and a tiny 'X' button for dismissal."
+        },
+        {
+          "DP_name": "Nagging",
+          "confidence": "high",
+          "reasoning": "An advertisement is placed inline within the main content feed, interrupting the user's usual flow of browsing workout content."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "13468_dhFOYaP.jpg",
+    "image_id": 221,
+    "ground_truth": [
+      "Nagging"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Attention Distraction",
+          "confidence": "high",
+          "reasoning": "The 'INSTALL' button is visually highlighted with a solid background and colored text, making it significantly more prominent than the 'NO THANKS' button which has a transparent background and less emphasis. This draws the user's attention towards the installation action."
+        },
+        {
+          "DP_name": "Disguised Ads",
+          "confidence": "medium",
+          "reasoning": "The small blue triangle icon in the top right corner is a common visual cue used to identify advertisements within mobile applications. The entire screen functions as an interstitial advertisement promoting an app."
+        },
+        {
+          "DP_name": "Nagging",
+          "confidence": "high",
+          "reasoning": "The full-screen prompt is an advertisement that completely blocks the user's current activity, requiring interaction ('INSTALL' or 'NO THANKS') to proceed, thus disrupting the user's usual flow."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "13538.jpg",
+    "image_id": 222,
+    "ground_truth": [
+      "Nagging"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Nagging",
+          "confidence": "high",
+          "reasoning": "The full-screen overlay advertisement for eBay completely blocks the user's access to the underlying content, interrupting their normal interaction flow."
+        },
+        {
+          "DP_name": "Attention Distraction",
+          "confidence": "high",
+          "reasoning": "The 'INSTALL' button is large, highlighted, and prominently colored, drawing user attention, while the 'No Thanks' opt-out option is significantly smaller and less visually prominent."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "13621_4urtKkx.jpg",
+    "image_id": 223,
+    "ground_truth": [
+      "Nagging"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Nagging",
+          "confidence": "high",
+          "reasoning": "The advertisement is displayed as an overlay, fully blocking the user's usual flow within the application or webpage in the background, forcing interaction with the ad."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "13686.jpg",
+    "image_id": 224,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Attention Distraction",
+          "confidence": "high",
+          "reasoning": "The 'OK' button to allow notifications is large, highlighted in red, and prominent, while the 'Not Now' option to decline is small, grey text, significantly distracting attention from the opt-out choice."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "13761_lRqlNk0.jpg",
+    "image_id": 225,
+    "ground_truth": [
+      "Nagging"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The 'INSTALL' button is visually highlighted with a white background, making it more prominent. The 'NO THANKS' button is deemphasized with a grey background, subtly nudging users towards installation."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "13822.jpg",
+    "image_id": 226,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The 'Sign me up' button is prominently highlighted with color and larger text, making it the default and easier choice compared to the small, plain text 'No thanks' option."
+        },
+        {
+          "DP_name": "Attention Distraction",
+          "confidence": "high",
+          "reasoning": "The prominent blue 'Sign me up' button draws user attention, while the smaller, plain text 'No thanks' minimizes the visibility of the alternative, intended action."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "13842_Uxr3SUv.jpg",
+    "image_id": 227,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The 'Enable push notifications' checkbox is pre-selected. This automatically opts the user into receiving notifications, requiring them to actively deselect it if not desired."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "14056_gEiLUmA.jpg",
+    "image_id": 228,
+    "ground_truth": [
+      "Nagging"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Nagging",
+          "confidence": "high",
+          "reasoning": "An advertisement is playing in the primary content area (indicated by 'Ad : (0:24)'), blocking the user's immediate access to the expected video content."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "14080_mD4Dl14.jpg",
+    "image_id": 229,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The 'Push Notifications ON/OFF' toggle is pre-selected to 'ON', requiring users to actively disable notifications, which is a clear instance of a default choice."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "14369_HGZAT0T.jpg",
+    "image_id": 230,
+    "ground_truth": [
+      "Nagging"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Disguised Ads",
+          "confidence": "medium",
+          "reasoning": "The ad for the Walgreens app features a very small, partially visible blue triangle icon at the bottom left edge, which typically indicates ad disclosure. Its minute size and placement make it"
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "14882.jpg",
+    "image_id": 231,
+    "ground_truth": [
+      "Nagging"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Attention Distraction",
+          "confidence": "high",
+          "reasoning": "The 'Download' button is significantly larger and more visually prominent, while the 'No Thanks' opt-out text is small and less noticeable. This design directs user attention towards the download, making the refusal option less visible."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "music_14--Voice-Recorder-4-55_39ce.jpg",
+    "image_id": 232,
+    "ground_truth": [
+      "Nagging"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Nagging",
+          "confidence": "high",
+          "reasoning": "A modal pop-up appears, interrupting the user's flow and explicitly requesting a 'Rate me 5 stars'"
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "music_17--Free-Music-3-8_c3bb.jpg",
+    "image_id": 233,
+    "ground_truth": [
+      "Disguised Ads"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Disguised Ads",
+          "confidence": "high",
+          "reasoning": "The item 'Great farm & city game' is listed amidst actual Adele songs and includes a small 'Ad' label on the right. This design choice places an advertisement directly within the main content stream, making it appear as a regular content item rather than a separate advertisement."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "music_19--Free-Music-Downloader-0-43_ed0b.jpg",
+    "image_id": 234,
+    "ground_truth": [
+      "Nagging"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Nagging",
+          "confidence": "high",
+          "reasoning": "Both the top banner ad for 'Puzzle Blast' and the bottom banner ad for 'ESO: Morrowind' are persistent advertisements that occupy significant screen space, obstructing the"
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "music_3--Drum-Pad-0-33_8b90.jpg",
+    "image_id": 235,
+    "ground_truth": [
+      "Nagging"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Disguised Ads",
+          "confidence": "high",
+          "reasoning": "The 'AdChoices' label prominently displayed in the top left corner clearly indicates that the content is an advertisement, which is presented as a full-screen video, making it a disguised ad placed as a content item."
+        },
+        {
+          "DP_name": "Nagging",
+          "confidence": "medium",
+          "reasoning": "The full-screen video advertisement with a visible timer (00:36) suggests it is blocking the user's usual flow, forcing them to engage with or wait through the ad before proceeding, which aligns with the definition of nagging."
+        },
+        {
+          "DP_name": "Gamification",
+          "confidence": "medium",
+          "reasoning": "The presence of a countdown timer '00:36' during an advertisement implies a forced waiting period or that an action (like skipping or accessing content) can only be 'earned' after a certain time, fitting the 'x seconds remaining' example for gamification."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "music_2--Youtube-Music-3-57_1da0.jpg",
+    "image_id": 236,
+    "ground_truth": [
+      "Nagging"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Nagging",
+          "confidence": "high",
+          "reasoning": "The screen displays an advertisement labeled \"Ad\" with a remaining time of \"0:13\", which is interrupting the user's flow to view the intended content, \"Too Good at Goodbyes\". This constitutes an advertisement blocking the user's usual flow."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "music_17--Free-Music-8-0_a0a2.jpg",
+    "image_id": 237,
+    "ground_truth": [
+      "Nagging"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Nagging",
+          "confidence": "high",
+          "reasoning": "The full-screen advertisement with the text \"6 seconds remaining\" blocks the user's usual flow, forcing them"
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "music_15--Volume-Booster-6-38_606b.jpg",
+    "image_id": 238,
+    "ground_truth": [
+      "Nagging"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Disguised Ads",
+          "confidence": "high",
+          "reasoning": "The banner ad for 'Woody Block Puzzle' is integrated at the top of the screen, partially obscuring the game's 'Score' display, presenting itself as an element of the current application's interface rather than a clearly distinct advertisement."
+        },
+        {
+          "DP_name": "Nagging",
+          "confidence": "high",
+          "reasoning": "The persistent advertisement banner for 'Woody Block Puzzle' remains fixed at the top of the screen, covering part of the main game's UI and blocking the user's usual flow during gameplay."
+        },
+        {
+          "DP_name": "Attention Distraction",
+          "confidence": "high",
+          "reasoning": "The 'Install' button within the ad banner is prominently colored green, drawing significant attention to the action of installing another application and distracting the user from engaging with the current game."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "music_8--Free-Music-Unlimited-Offline-4-17_3cb5.jpg",
+    "image_id": 239,
+    "ground_truth": [
+      "Gamification",
+      "Nagging"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Attention Distraction",
+          "confidence": "high",
+          "reasoning": "The prominent, highlighted green \"INSTALL\" button for the Wish app draws significant visual attention at the top of the screen, distracting the user from the video content they are presumably watching below. This design choice emphasizes an action (installing the app) that is likely an unintended diversion from the user's current activity."
+        },
+        {
+          "DP_name": "Nagging",
+          "confidence": "high",
+          "reasoning": "A persistent advertisement for \"Wish\" occupies a large portion of the screen above the video, effectively blocking the user's usual flow of consuming media content. This intrusive placement and size force the user to contend with an ad while attempting to engage with the video."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "entertainment_29--Smash-DIY-7-42_77d6.jpg",
+    "image_id": 240,
+    "ground_truth": [
+      "Gamification",
+      "Nagging"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The prominent green 'Install' button is highlighted and sized to be the default and primary action, giving it precedence"
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "music_24--Simple-Radio-0-20_589f.jpg",
+    "image_id": 241,
+    "ground_truth": [
+      "Attention Distraction",
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The 'Unlock Everything for CHF 3.00' button is prominent and highlighted with a white background, making it the most visually appealing option. In contrast, 'Return to Simple Radio' is presented as a smaller, less noticeable text link, guiding the user towards the purchase rather than letting them easily exit."
+        },
+        {
+          "DP_name": "Attention Distraction",
+          "confidence": "high",
+          "reasoning": "The 'Unlock Everything for CHF 3.00' button is significantly larger and visually emphasized with its contrasting white background, drawing the user's attention. This design makes the purchase option stand out, diverting focus from the less prominent 'Return to Simple Radio' text link."
+        },
+        {
+          "DP_name": "Nagging",
+          "confidence": "high",
+          "reasoning": "The entire screen is a full-page advertisement prompting the user to purchase an upgrade. This blocks the user's usual flow within the app, forcing them to interact with the upsell before proceeding with their intended use of the application."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "music_2--Youtube-Music-3-14_3f38.jpg",
+    "image_id": 242,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Attention Distraction",
+          "confidence": "high",
+          "reasoning": "The '1 MONTH FREE' button, which leads to a subscription, is visually highlighted with"
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "entertainment_19--Face-Secret-Master-0-7_b147.jpg",
+    "image_id": 243,
+    "ground_truth": [
+      "Attention Distraction",
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The '3-Day Free Trial' option is pre-selected, which automatically extends to an annual subscription. The prominent 'CONTINUE' button leads directly to this auto-renewing commitment, while the alternative monthly plan is unselected and dimmed."
+        },
+        {
+          "DP_name": "Attention Distraction",
+          "confidence": "high",
+          "reasoning": "The critical information about the free trial automatically extending to an annual subscription for CHF 95.00/year, and details on how to cancel, are presented in significantly smaller, lighter, and less prominent text at the bottom."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "music_30--Music-Bass-Equalizer-0-6_6cef.jpg",
+    "image_id": 244,
+    "ground_truth": [
+      "Attention Distraction",
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The 'Yes, I agree.' option is presented as a large, blue, filled button, giving it significant visual precedence. In contrast, the 'No, thank you.' option is a smaller, less prominent text link, which encourages users towards the 'agree' action."
+        },
+        {
+          "DP_name": "Attention Distraction",
+          "confidence": "high",
+          "reasoning": "The 'Yes, I agree.' button is made visually dominant through its large size and bright blue color. This design choice draws attention away from the 'No, thank you.' option, which is a small, understated text link, making it harder for users to identify and select the refusal option."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "entertainment_19--Face-Secret-Master-4-30_cc29.jpg",
+    "image_id": 245,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The 'OK' button, which leads to watching an ad for access, is prominently highlighted with a bright color, while the 'Cancel' option is muted, guiding the user towards the ad."
+        },
+        {
+          "DP_name": "Nagging",
+          "confidence": "high",
+          "reasoning": "The popup acts as an advertisement ('Watch a video ad could get...') blocking the user's flow to 'GET MY RESULT', pushing them to watch an ad for access."
+        },
+        {
+          "DP_name": "Gamification",
+          "confidence": "high",
+          "reasoning": "The interface presents '1-time free access' as something to be 'earned' by watching a video ad, aligning with earning access through a sponsored session."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "communication_1--messenger-text-and-video-0-11_5c9f.jpg",
+    "image_id": 246,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The 'CONTINUE' button is large and highlighted in blue, promoting the action of giving access. The alternative, 'NOT NOW', is small, plain text, making it less prominent."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "communication_14--hangout-1-26_aedf.jpg",
+    "image_id": 247,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The 'Show notifications' toggle switch is set to ON by default, making the user's interaction with the app more prominent without explicit consent."
+        },
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The 'Vibrate' toggle switch is set to ON by default, meaning vibrations for notifications are enabled without requiring the user to opt-in."
+        },
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The 'Show notification dot' toggle switch is set to ON by default, enabling notification dots without explicit user selection."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "communication_20--call-free-free-online-0-21_7616.jpg",
+    "image_id": 248,
+    "ground_truth": [
+      "Gamification"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Gamification",
+          "confidence": "high",
+          "reasoning": "The phrase 'Sign Up gift credits!' explicitly offers a reward for signing up, aligning with the definition of earning credits/rewards for signup."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "communication_3--textnow-0-16_24d9.jpg",
+    "image_id": 249,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The 'Set Up' button is prominently displayed as a large, colored button, while the alternative 'Not Now' option is presented as smaller, plain text. This design gives precedence"
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "communication_5--discord-1-19_b02f.jpg",
+    "image_id": 250,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The main 'Show notifications' toggle switch is pre-selected to 'on', making users receive notifications unless they actively disable it."
+        },
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "All individual notification category checkboxes (Call, Direct Messages, etc.) are pre-selected by default, leading users to receive all types of notifications without active consent."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "music_21--TuneIn-Radio-3-24_7184.jpg",
+    "image_id": 251,
+    "ground_truth": [
+      "Nagging"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Nagging",
+          "confidence": "high",
+          "reasoning": "The popup 'Do you love TuneIn Radio?' with 'thumbs up' and 'thumbs down' icons is a direct request for user feedback or a rating, which interrupts the user's flow within the application, matching the definition of a nagging dark pattern."
+        },
+        {
+          "DP_name": "Attention Distraction",
+          "confidence": "high",
+          "reasoning": "The 'MAYBE LATER' option, which allows the user to defer the feedback request, is presented in smaller text at the bottom. This makes it less prominent than the two large, equally sized 'thumbs up' and 'thumbs down' buttons, thus distracting attention from the less desired action of postponing feedback."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "entertainment_2--Google-Play-Games-0-17-b_c427.jpg",
+    "image_id": 252,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The 'Automatically sign in to supported games' toggle switch is in the 'on' position (green), constituting a default choice that may lead to unintended automatic sign-ins."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "communication_21--Marco-Polo-1-49_eafd.jpg",
+    "image_id": 253,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The UI pre-selects multiple notification options (e.g., 'Chats', 'Groups', 'Birthdays') via checked checkboxes and an 'on' toggle for 'Show notifications' under 'NEW MESSAGES', requiring users to opt-out actively."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "music_8--Free-Music-Unlimited-Offline-5-2_b930.jpg",
+    "image_id": 254,
+    "ground_truth": [
+      "Disguised Ads"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Disguised Ads",
+          "confidence": "high",
+          "reasoning": "The 'Free Ringtones for Android™' item is presented as a content card within the 'Popular Playlist' section, similar to the music albums. This ad is disguised as an app recommendation or feature, blending in with the actual music content. The small blue triangle icon in the top right corner of its container is a subtle indicator that it is an advertisement."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "entertainment_14--Daily-Pixel---Color-By-Number-7-49_5329.jpg",
+    "image_id": 255,
+    "ground_truth": [
+      "Nagging"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Disguised Ads",
+          "confidence": "high",
+          "reasoning": "The entire screen is an interactive advertisement that presents itself as a playable game level or content ('"
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "music_13--Free-Music-Download-1-28_bf77.jpg",
+    "image_id": 256,
+    "ground_truth": [
+      "Nagging"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Nagging",
+          "confidence": "high",
+          "reasoning": "The popup 'Please give us 5* to support us build better apps!' explicitly requests a 5-star rating using star icons, which directly matches the definition of 'Nagging' as a popup for rating."
+        },
+        {
+          "DP_name": "Default Choice",
+          "confidence": "medium",
+          "reasoning": "In the rating popup, all five stars are pre-filled in purple, visually defaulting the user's selection to a 5-star rating and making this the visually prominent and easier choice."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "music_27--Groovepad-1-32_8006.jpg",
+    "image_id": 257,
+    "ground_truth": [
+      "Nagging"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Nagging",
+          "confidence": "high",
+          "reasoning": "A popup dialog appears in the middle of the screen asking 'Do you like Groovepad?' with an option 'YES, RATE IT!'. This is a direct instance of a 'popup for rating' which interrupts the user's flow, fitting the definition of Nagging."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "music_24--Simple-Radio-5-40_508d.jpg",
+    "image_id": 258,
+    "ground_truth": [
+      "Gamification",
+      "Nagging"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Disguised Ads",
+          "confidence": "medium",
+          "reasoning": "The 'Zalando - Shopping & Fashion' banner, featuring an app icon, rating, and 'INSTALL' button, is prominently placed at the top of the content feed. It is an advertisement that is presented as a native content item without clear 'Ad' labeling, blending into the page's design."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "communication_23--Signal-1-18_a893.jpg",
+    "image_id": 259,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "Multiple toggle switches for notification settings (e.g., 'Notifications' under Messages and Calls, 'Vibrate', 'LED color', 'In-chat sounds') are pre-selected to the 'on' position, pushing users towards having more features active by default."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "music_3--Drum-Pad-2-26_de54.jpg",
+    "image_id": 260,
+    "ground_truth": [
+      "Gamification",
+      "Nagging"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Gamification",
+          "confidence": "high",
+          "reasoning": "The text '30 seconds remaining' indicates that the user is forced to watch a video advertisement for a set duration before being able to dismiss it, fitting the 'x seconds remaining' example of Gamification."
+        },
+        {
+          "DP_name": "Nagging",
+          "confidence": "high",
+          "reasoning": "The full-screen video advertisement completely blocks the user's interface and any underlying content, preventing them from continuing their usual flow until the ad is over or can be skipped."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "communication_24--Line-1-45_e9fc.jpg",
+    "image_id": 261,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The options 'Auto-add friends' and 'Allow others to add me' are pre-selected with green checkmarks, indicating they are default choices that benefit the app."
+        },
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The 'Continue' button in the popup is highlighted with green color, making it more prominent than the plain 'Not now' option, nudging users to grant access."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "communication_15--messages-0-6_d2d8.jpg",
+    "image_id": 262,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The 'SET AS DEFAULT' button has larger text and is more visually prominent than the 'SKIP' option, making it the default-looking choice the user is nudged towards."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "entertainment_29--Smash-DIY-6-51_9d20.jpg",
+    "image_id": 263,
+    "ground_truth": [
+      "Gamification",
+      "Nagging"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Nagging",
+          "confidence": "high",
+          "reasoning": "The 'WATCH AD to GET CRYSTALS' button offers an advertisement as the solution to the 'Not Enough Crystals' pop-up, blocking the user's flow unless they engage with an ad."
+        },
+        {
+          "DP_name": "Gamification",
+          "confidence": "high",
+          "reasoning": "The 'WATCH AD to GET CRYSTALS' button requires the user to watch an ad to acquire crystals, making a necessary in-game resource earnable through undesired ad viewing."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "communication_30--Brave-0-5_b033.jpg",
+    "image_id": 264,
+    "ground_truth": [
+      "Gamification"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The 'JOIN REWARDS' button is prominently highlighted and larger than the 'LEARN MORE' link, guiding the user towards joining as the primary action."
+        },
+        {
+          "DP_name": "Gamification",
+          "confidence": "high",
+          "reasoning": "The phrase 'earn tokens for watching privacy-respecting ads' offers rewards for engaging in a specific activity, aligning with earning a service through desired actions."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "entertainment_19--Face-Secret-Master-5-15_5310.jpg",
+    "image_id": 265,
+    "ground_truth": [
+      "Attention Distraction",
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The 'EXCELLENT!' button is prominently highlighted with a gradient color, while the 'NOT GOOD' option is a less visible outlined button. This design nudges users toward providing positive feedback."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "communication_26--Puffin-Browser-0-9_da66.jpg",
+    "image_id": 266,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The checkbox 'By using this application, you agree to Puffin Browser's Terms of Service and Privacy Notice' is pre-selected, defaulting user consent without explicit action."
+        },
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The checkbox 'Help make Puffin Browser better by sending usage statistics and crash reports to Puffin' is pre-selected, opting the user into data sharing by default."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "communication_27--boss-revolution-3-43_dda6.jpg",
+    "image_id": 267,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The 'Add Funds' option is highlighted with red text, giving it visual precedence over the 'Call without Adding Funds' option which is in plain text. This design choice nudges the user towards adding funds, an action that benefits the service provider, by making it appear as the primary or recommended path."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "music_9--AudioMack-0-24_dcf6.jpg",
+    "image_id": 268,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Attention Distraction",
+          "confidence": "high",
+          "reasoning": "The 'Yes, I agree' button is prominently displayed as a large, colored button, drawing primary attention. In contrast, the opt-out option 'No, thank you.' is presented as smaller, uncolored, and underlined text, visually deemphasizing the alternative choice and making it less noticeable."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "music_6--MP3-Music-Downloader-_-Free-Music-Download-0-57_b85e.jpg",
+    "image_id": 269,
+    "ground_truth": [
+      "Nagging"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Nagging",
+          "confidence": "high",
+          "reasoning": "A pop-up immediately appears after 'Music has Downloaded Success', interrupting the user's flow and explicitly prompting them to 'Please rate us Five Stars' with star icons, which matches the definition of a popup for rating."
+        },
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The five stars in the rating prompt are all displayed as pre-selected (yellow), indicating a default 5-star rating. Additionally, the '5 Star' button is highlighted with a vibrant pink color and a happy emoji, giving it visual precedence over the more subdued teal 'Cancel' button."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "communication_20--call-free-free-online-3-43_ec1f.jpg",
+    "image_id": 270,
+    "ground_truth": [
+      "Gamification"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The 'Daily check-in reminders' toggle is pre-selected to the 'on' position, making the user receive reminders by default without active consent."
+        },
+        {
+          "DP_name": "Disguised Ads",
+          "confidence": "high",
+          "reasoning": "A small gift box icon with visible 'AD' text is placed as a content item at the bottom left, resembling an interactive element rather than a distinct ad banner."
+        },
+        {
+          "DP_name": "Gamification",
+          "confidence": "high",
+          "reasoning": "The UI displays a daily reward system (e.g., 'Day 1: 1.0 cents', 'Tomorrow continue to get 2.0 cents!'), incentivizing repeated daily use to accumulate rewards."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "communication_4--messenger-lite-3-33_e749.jpg",
+    "image_id": 271,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "music_19--Free-Music-Downloader-1-28_4797.jpg",
+    "image_id": 272,
+    "ground_truth": [
+      "Nagging"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Nagging",
+          "confidence": "high",
+          "reasoning": "The UI displays a persistent popup dialog interrupting the user's current activity to request a 5-star rating"
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "communication_19--Talkatone-7-7_3541.jpg",
+    "image_id": 273,
+    "ground_truth": [
+      "Disguised Ads"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Disguised Ads",
+          "confidence": "high",
+          "reasoning": "The 'Want Ad-Free Talkatone?' element is placed within the contacts list as a content item, mimicking a list entry to promote an in-app purchase."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "music_12--Free-Ringtone-0-22_28f6.jpg",
+    "image_id": 274,
+    "ground_truth": [
+      "Disguised Ads"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Disguised Ads",
+          "confidence": "high",
+          "reasoning": "The 'kasko2go' and 'watson News' entries are clearly marked as 'Ad' but are integrated as content items within the 'MOST POPULAR RINGTONES' list, encouraging installs."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "communication_23--Signal-0-44_b60d.jpg",
+    "image_id": 275,
+    "ground_truth": [
+      "Nagging"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Nagging",
+          "confidence": "high",
+          "reasoning": "The 'Rate this app' pop-up explicitly asks the user for a rating, which matches the definition of Nagging (Pattern1: popup for rating) as it interrupts the user's flow."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "communication_8--Google-duo-1-46_ba05.jpg",
+    "image_id": 276,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The 'Show notifications' toggle is switched 'on', and all subsequent individual notification checkboxes (e.g., 'New features', 'Special events & topics') are pre-selected, defaulting the user into receiving all notifications."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "music_22--Starmaker-0-20_1d76.jpg",
+    "image_id": 277,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The prominent red 'Join Collab' button presents the app's desired action with high visual emphasis, while the alternative 'Find More' is a smaller, less noticeable text link. This makes the 'Join Collab' option the default and most attractive path for the user."
+        },
+        {
+          "DP_name": "Gamification",
+          "confidence": "high",
+          "reasoning": "The text 'Post covers to get rewards' explicitly incentivizes users to engage in a specific activity (posting covers) by promising rewards. This is a classic gamification technique designed to encourage continued and repeated use of the service."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "music_21--TuneIn-Radio-0-40_582f.jpg",
+    "image_id": 278,
+    "ground_truth": [
+      "Attention Distraction",
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Attention Distraction",
+          "confidence": "high",
+          "reasoning": "The 'Yes, I agree' button, which opts the user into personalized advertising, is large, prominently colored, and positioned as the primary call to action. Conversely, the 'Maybe Later' option, allowing the user to decline personalized ads, is presented as smaller, plain text, making it visually less significant and harder to notice. Furthermore, the explanatory text clarifying the consequences of choosing 'Maybe Later' is in a very small font, deemphasizing the non-consent option."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "music_24--Simple-Radio-3-37_c44c.jpg",
+    "image_id": 279,
+    "ground_truth": [
+      "Disguised Ads"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Disguised Ads",
+          "confidence": "high",
+          "reasoning": "The 'NZZ' section with an 'INSTALL' button is presented as a content item within the app's interface, without clear labeling as an advertisement. This design choice blurs the line between native content and promotion, potentially misleading users into interacting with an ad."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "music_29--Sticher-0-52_6901.jpg",
+    "image_id": 280,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The 'Notifications ON' toggle is set to the 'on' position by default. This default setting pushes the user to receive notifications without explicit consent, benefiting app engagement rather than prioritizing user preference for silence."
+        },
+        {
+          "DP_name": "Default Choice",
+          "confidence": "medium",
+          "reasoning": "The 'Continuous Playback' toggle is set to the 'on' position by default. This default nudges users towards continuous content consumption, which may increase app usage metrics without necessarily being the user's initial preference."
+        },
+        {
+          "DP_name": "Default Choice",
+          "confidence": "medium",
+          "reasoning": "The 'Auto Play on BT Connect' toggle is set to the 'on' position by default. This pre-selected option may cause content to play automatically upon Bluetooth connection, potentially consuming data or battery without the user's immediate intention or awareness."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "music_22--Starmaker-3-4_fbeb.jpg",
+    "image_id": 281,
+    "ground_truth": [
+      "Gamification",
+      "Nagging"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Nagging",
+          "confidence": "high",
+          "reasoning": "The full-screen advertisement completely blocks the user's view and interaction with the underlying content, disrupting their usual flow and forcing engagement until the 'SKIP 1s' option becomes"
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "music_24--Simple-Radio-0-8_df32.jpg",
+    "image_id": 282,
+    "ground_truth": [
+      "Disguised Ads"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Disguised Ads",
+          "confidence": "high",
+          "reasoning": "An advertisement for 'NZZ' with an 'INSTALL' button is placed within the list of recommended radio stations, making it appear as a regular content item. The small 'Ad' label at the top left corner of this item is the only indicator, but its integration into the main content feed makes it a disguised ad."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "entertainment_25--Dollify-4-20_36cb.jpg",
+    "image_id": 283,
+    "ground_truth": [
+      "Nagging"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Attention Distraction",
+          "confidence": "high",
+          "reasoning": "The prominent 'RATE' button, highlighted in orange and capitalized, draws the user's attention. The small 'X' button, which serves as an opt-out to close the popup without rating, is less noticeable."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "communication_3--textnow-5-26_21c0.jpg",
+    "image_id": 284,
+    "ground_truth": [
+      "Attention Distraction",
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The 'SET UP' button (unintended action for user declining) is highlighted and colored, while 'SKIP' (intended action for user declining) is smaller text-only, giving precedence to the app's desired action."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "music_23--Tidal-2-6_4894.jpg",
+    "image_id": 285,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The 'Push Notifications' toggle switch is set to the 'on' position by default, meaning users will receive notifications from the app unless they actively choose to turn them off. This pre-selection of an action is a form of Default Choice."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "communication_3--textnow-1-8_115e.jpg",
+    "image_id": 286,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "medium",
+          "reasoning": "The 'Vibrate' toggle switch is set to ON by default, increasing the intrusiveness of notifications without explicit user choice for this behavior."
+        },
+        {
+          "DP_name": "Default Choice",
+          "confidence": "medium",
+          "reasoning": "The 'Show notification dot' toggle switch is set to ON by default, displaying visual cues that some users may prefer to disable."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "communication_11--firefox-4-32_79cc.jpg",
+    "image_id": 287,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The 'Remember logins' checkbox is pre-selected (checked), making remembering logins the default behavior. This requires users to manually deselect it if they prefer not to store credentials."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "music_3--Drum-Pad-8-18_cf3e.jpg",
+    "image_id": 288,
+    "ground_truth": [
+      "Nagging"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The 'INSTALL NOW' button is prominently displayed with a bright blue background, making it the primary and only clear call to action. There are no alternative options presented in a less prominent style (e.g., 'No, thanks' or 'Later'), effectively making 'INSTALL NOW' the default choice for user interaction."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "music_11--Edijing-mix-1-35_ed63.jpg",
+    "image_id": 289,
+    "ground_truth": [
+      "Nagging"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Nagging",
+          "confidence": "high",
+          "reasoning": "A pop-up with stars asks 'Do you like edjing Mix?' to solicit a rating, directly matching the definition for a nagging pattern (popup for rating - star icons)."
+        },
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The 'Rate us!' button is highlighted in blue and visually prominent, while 'Not now, thanks' is a less prominent, white-bordered button, making the rating option the default or preferred choice."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "music_14--Voice-Recorder-1-41_e6bb.jpg",
+    "image_id": 290,
+    "ground_truth": [
+      "Nagging"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Nagging",
+          "confidence": "high",
+          "reasoning": "The application displays a persistent popup dialog prominently asking the user to 'Rate me 5 stars', interrupting the user's flow. This directly aligns with the 'Nagging' pattern, specifically 'Pattern1: popup for rating - star, like/ dislike button icons'."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "entertainment_16--Color-by-Number-4-39_0423.jpg",
+    "image_id": 291,
+    "ground_truth": [
+      "Nagging"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Nagging",
+          "confidence": "high",
+          "reasoning": "The UI displays five star icons and the text 'Tap a star to rate this image.' This is a clear instance of a popup for rating, designed to solicit user feedback and interrupt the user's flow."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "communication_28--wechat-3-49_b1ca.jpg",
+    "image_id": 292,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The 'Video Call Notifications' toggle switch is in the 'on' (green) position by default. This makes the user receive notifications unless they manually switch it off."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "communication_29--Messenger-0-26_23dc.jpg",
+    "image_id": 293,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Attention Distraction",
+          "confidence": "high",
+          "reasoning": "The 'Next' button, which implies granting permission to continue, is large and highlighted. The 'Exit' option, which serves as an opt-out, is small, unhighlighted text, making it less noticeable."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "music_21--TuneIn-Radio-0-16_e31e.jpg",
+    "image_id": 294,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The '30 day free trial' radio button is pre-selected, making it the default option."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "communication_1--messenger-text-and-video-1-25_9979.jpg",
+    "image_id": 295,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The 'TURN ON' button is visually dominant (highlighted blue, larger) compared to the smaller, plain text 'NOT NOW', nudging users towards the default action."
+        },
+        {
+          "DP_name": "Attention Distraction",
+          "confidence": "high",
+          "reasoning": "The prominent blue 'TURN ON' button draws attention, while the smaller, plain text 'NOT NOW' (the opt-out option) is visually deemphasized and harder to notice."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "music_8--Free-Music-Unlimited-Offline-0-3_618f.jpg",
+    "image_id": 296,
+    "ground_truth": [
+      "Nagging"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Nagging",
+          "confidence": "high",
+          "reasoning": "The popup titled \"Give a Good Comment\" explicitly asks the user to \"Please give us 5 stars support\", interrupting the user's flow to solicit a positive rating, which directly matches the definition of 'Nagging' as a 'popup for rating'."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "music_1--Spotify-1-13_d144.jpg",
+    "image_id": 297,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "All push and email notification toggles for 'Artist Updates', 'Product News', and 'Spotify News and Offers' are defaulted to the 'ON' position, requiring users to actively opt-out."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "communication_29--Messenger-0-19_1989.jpg",
+    "image_id": 298,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The 'Next' button, which likely proceeds with making Messenger the default SMS app, is prominently displayed as a large, highlighted button. In contrast, the 'Skip' option, allowing the user to bypass this action, is presented as small, unstyled text, creating a clear precedence for the app's desired action."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "music_11--Edijing-mix-8-32_7eda.jpg",
+    "image_id": 299,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Nagging",
+          "confidence": "high",
+          "reasoning": "The modal popup obstructs the app's UI and promotes the premium version to 'Mix ad-free,' functioning as an advertisement blocking the user's flow."
+        },
+        {
+          "DP_name": "Attention Distraction",
+          "confidence": "high",
+          "reasoning": "The 'Get the premium version' button is large and highlighted. The opt-out option 'No thanks, I like ads' is significantly smaller, diverting attention from declining."
+        },
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The prominent 'Get the premium version' button is visually prioritized. The opt-out 'No thanks, I like ads' uses small text and manipulative wording, nudging users."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "communication_20--call-free-free-online-1-51_ce2e.jpg",
+    "image_id": 300,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The 'YES,RIGHT NOW' button is highlighted with a green color and boldness, making it more prominent than the dimmed 'NO,THANKS' option, nudging users to buy a new number."
+        },
+        {
+          "DP_name": "Nagging",
+          "confidence": "high",
+          "reasoning": "The 'Reminder' pop-up is an advertisement for a paid feature ('buy new number') that blocks the user's usual interaction flow within the application."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "music_12--Free-Ringtone-0-15_3a76.jpg",
+    "image_id": 301,
+    "ground_truth": [
+      "Attention Distraction",
+      "Default Choice",
+      "Nagging"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The 'INSTALL' button is prominently highlighted in green and is larger, making it the primary visual choice. 'Tap to continue' is smaller, plain text, deemphasizing the option to proceed without installing the advertised app."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "communication_2--whatsapp-2-14_e5de.jpg",
+    "image_id": 302,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "medium",
+          "reasoning": "The 'Use high priority notifications' toggle is 'on' by default. This makes notifications more prominent and potentially intrusive, requiring user action to disable it."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "entertainment_2--Google-Play-Games-0-17-a_1a70.jpg",
+    "image_id": 303,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The 'Automatically sign in to supported games' toggle is set to ON by default, requiring the user to manually disable it if they prefer not to automatically sign into games."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "music_4--SounCloud-0-46-snap3_0d6c.jpg",
+    "image_id": 304,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "Multiple notification toggles, including 'Email notifications', 'New follower', and 'New message', are pre-selected to the 'on' position, requiring the user to actively switch them off. This constitutes a Default Choice pattern, as the default state favors increased notifications which may not align with the user's preference."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "music_30--Music-Bass-Equalizer-0-12_24d3.jpg",
+    "image_id": 305,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The 'ENABLE NOTIFICATION' toggle switch is set to the 'on' position by default (purple colored), indicating that the application will send notifications unless the user actively disables them. This is a default choice pattern as it pre-selects an option that might not be the user's explicit preference."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "communication_30--Brave-0-22_8965.jpg",
+    "image_id": 306,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "Multiple toggle switches (e.g., 'Show notifications' for Brave Ads and General) and checkboxes (e.g., 'Brave Ads', 'Browser') are pre-selected as 'on' or 'checked' by default, nudging users to receive notifications and ads."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "communication_19--Talkatone-4-27_1499.jpg",
+    "image_id": 307,
+    "ground_truth": [
+      "Disguised Ads"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Disguised Ads",
+          "confidence": "high",
+          "reasoning": "The ad banner is placed directly within the contacts list as a content item. Despite the 'Ad' label and disclosure icon, its integration attempts to blend it with the app's primary content."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "music_15--Volume-Booster-0-46_a68c.jpg",
+    "image_id": 308,
+    "ground_truth": [
+      "Default Choice",
+      "Nagging"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Nagging",
+          "confidence": "high",
+          "reasoning": "A prominent pop-up asking 'Dear user, do you like this app?' is displayed, which is a clear instance of nagging as it requests a rating, interrupting the user's flow."
+        },
+        {
+          "DP_name": "Attention Distraction",
+          "confidence": "high",
+          "reasoning": "In the pop-up, the 'Yes, I like it.' button is large, highlighted in blue, and visually dominant, while the 'No' option is presented as smaller, plain text, diverting the user's attention towards the positive feedback option."
+        },
+        {
+          "DP_name": "Disguised Ads",
+          "confidence": "medium",
+          "reasoning": "At the bottom of the screen, there is an advertisement banner with a small 'X' button in the top right corner, making it less obvious or harder for users to dismiss the ad."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "entertainment_19--Face-Secret-Master-0-58_e91a.jpg",
+    "image_id": 309,
+    "ground_truth": [
+      "Nagging"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Nagging",
+          "confidence": "high",
+          "reasoning": "A popup is displayed asking 'Do you like Face Secret Master?' with five star icons and 'Tap to rate us!', which is a direct manifestation of the 'popup for rating - star' pattern."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "entertainment_14--Daily-Pixel---Color-By-Number-6-18_79d8.jpg",
+    "image_id": 310,
+    "ground_truth": [
+      "Nagging"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Nagging",
+          "confidence": "high",
+          "reasoning": "A prominent pop-up interrupts the user's flow specifically to request a '5 stars rate', which directly matches the definition of a 'popup for rating'."
+        },
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The '5 Stars' option is visually highlighted in pink/purple, making it more prominent than the plain 'No, Thanks' text, nudging the user toward the app's desired action."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "communication_22--viber-2-16_83a4.jpg",
+    "image_id": 311,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "communication_27--boss-revolution-0-37_221f.jpg",
+    "image_id": 312,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The 'Promotional Notifications' toggle switch is in the 'on' (green) position, indicating that promotional notifications are enabled by default, requiring user action to disable them."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "entertainment_20--Face-Master-0-44_00a3.jpg",
+    "image_id": 313,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The 'Notification' toggle switch is visibly in the 'on' position, indicating that notifications are likely enabled by default, which aligns with the 'toggle switch is on' definition."
+        },
+        {
+          "DP_name": "Gamification",
+          "confidence": "high",
+          "reasoning": "The '00:53' timer prominently displayed in the top right corner suggests a countdown, matching the 'x seconds remaining' example used to create urgency or push immediate action."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "music_17--Free-Music-8-40_4b8a.jpg",
+    "image_id": 314,
+    "ground_truth": [
+      "Disguised Ads"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Disguised Ads",
+          "confidence": "high",
+          "reasoning": "The 'NZ Z' content block is visually presented like other organic content items, but a small blue triangle icon next to it discreetly indicates it as an advertisement. This blends the ad"
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "music_17--Free-Music-0-18_37a6.jpg",
+    "image_id": 315,
+    "ground_truth": [
+      "Nagging"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Nagging",
+          "confidence": "high",
+          "reasoning": "The popup titled \"Give a Good Comment\" explicitly asks the user to \"Please give us 5 stars support\", which directly matches the definition of a \"popup for rating\" under the Nagging dark pattern, interrupting the user's flow to solicit a positive review."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "music_11--Edijing-mix-4-59_6039.jpg",
+    "image_id": 316,
+    "ground_truth": [
+      "Nagging"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Nagging",
+          "confidence": "high",
+          "reasoning": "The advertisement appears as a pop-up, blocking the user's interaction with the underlying content. The presence of a '04:59' timer indicates a timed ad that interrupts the user's flow."
+        },
+        {
+          "DP_name": "Attention Distraction",
+          "confidence": "high",
+          "reasoning": "The 'Install' button is prominently displayed with a bright blue color and large text, drawing the user's attention towards installing the app. In contrast, the 'X' button to dismiss the ad is small and located in the corner, making the opt-out option less conspicuous."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "communication_29--Messenger-1-11_8b7e.jpg",
+    "image_id": 317,
+    "ground_truth": [
+      "Default Choice",
+      "Gamification"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Gamification",
+          "confidence": "high",
+          "reasoning": "The text 'Watch ad to unlock Dark mode' directly matches the example pattern where a service is 'earned' through an undesired action (watching an ad)."
+        },
+        {
+          "DP_name": "Nagging",
+          "confidence": "high",
+          "reasoning": "The pop-up requires watching an ad to access the 'Dark mode' feature, serving as an advertisement that blocks the user's usual flow for enabling a setting."
+        },
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The 'Unlock' button, initiating the ad, is a large, prominent blue button, while 'Not now' is smaller, dimmed grey text, making the ad option the default choice."
+        },
+        {
+          "DP_name": "Attention Distraction",
+          "confidence": "high",
+          "reasoning": "The 'Not now' text, allowing the user to opt-out, is small and grey, visually distracting attention away from declining the action compared to the prominent 'Unlock' button."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "music_21--TuneIn-Radio-1-14_6762.jpg",
+    "image_id": 318,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The toggle switch for 'Pause Instead of Ducking' is in the 'on' position, which the taxonomy defines as a 'Default Choice' pattern, potentially nudging the user towards this setting."
+        },
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The toggle switch for 'Waze Navigation' is in the 'on' position, which the taxonomy defines as a 'Default Choice' pattern, potentially nudging the user towards enabling this integration."
+        },
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The toggle switch for 'Push Notifications' is in the 'on' position, which the taxonomy defines as a 'Default Choice' pattern, implying that the user will receive notifications unless they actively disable them."
+        },
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The toggle switch for 'Autodownload' is in the 'on' position, which the taxonomy defines as a 'Default Choice' pattern, suggesting that content will be automatically downloaded unless the user manually turns it off."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "music_11--Edijing-mix-5-11_ec94.jpg",
+    "image_id": 319,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Attention Distraction",
+          "confidence": "high",
+          "reasoning": "The prominent blue 'Get the premium version' button draws attention, while the 'No thanks, I like ads' option is presented in small, plain text, making it less noticeable."
+        },
+        {
+          "DP_name": "Nagging",
+          "confidence": "high",
+          "reasoning": "The popup is an advertisement for the premium version that completely blocks the user's current flow within the app interface."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "entertainment_19--Face-Secret-Master-0-21_5fda.jpg",
+    "image_id": 320,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "Three out of four notification toggles ('Daily Tips Push', 'Tomorrow's Forecast', 'Face Consultant') are set to 'ON' by default, meaning users will receive notifications unless they manually opt-out."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "communication_6--yahoo-email-2-51_8868.jpg",
+    "image_id": 321,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The 'Enable notifications' toggle switch is set to 'on' by default, nudging the user to receive notifications from the app."
+        },
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The 'All emails' option is pre-selected for email notifications, making the most permissive setting the default choice."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "music_2--Youtube-Music-0-8_89fe.jpg",
+    "image_id": 322,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The \"START FREE TRIAL\" button is prominently displayed as a large, red, visually impactful button, giving it precedence over the \"SKIP FREE TRIAL\" option which is presented as smaller, plain white"
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "communication_29--Messenger-0-45_792d.jpg",
+    "image_id": 323,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The 'Enable notifications' toggle is in the 'on' (blue) position, indicating that the user is opted into notifications by default, nudging them into an unintended action."
+        },
+        {
+          "DP_name": "Disguised Ads",
+          "confidence": "high",
+          "reasoning": "The text links 'Love Balls' and 'Unite the balls!' at the bottom, along with the '00:48' timer and play button, are presented as content items within the settings UI without clear ad labeling."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "communication_10--kik-1-30_e5dd.jpg",
+    "image_id": 324,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The 'Show notifications' toggle switch is in the 'on' position, indicating a default setting that encourages the user to receive notifications."
+        },
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The 'Vibrate' toggle switch is in the 'on' position, indicating a default setting that encourages the user to receive vibration alerts."
+        },
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The 'Show notification dot' toggle switch is in the 'on' position, indicating a default setting that encourages the user to have notification dots visible."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "music_6--MP3-Music-Downloader-_-Free-Music-Download-0-14_4df9.jpg",
+    "image_id": 325,
+    "ground_truth": [
+      "Disguised Ads"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Disguised Ads",
+          "confidence": "medium",
+          "reasoning": "A red hexagon icon with a diamond and the label \"AD\" is prominently displayed in the top bar,"
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "communication_13--telegram-1-41_c3b3.jpg",
+    "image_id": 326,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "Multiple toggle switches (Private Chats, Groups, Channels, Enabled, Count Unread Messages) are pre-selected to the 'on' position, pushing users towards more notifications by default."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "music_22--Starmaker-8-1_9e27.jpg",
+    "image_id": 327,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The 'ENABLE' option is highlighted in red text, making it visually more prominent than the 'REFUSE' option which is in plain black text. This design nudges the user towards selecting 'ENABLE', establishing it as the visually default or preferred action."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "music_1--Spotify-1-6_55ff.jpg",
+    "image_id": 328,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The 'Turn on automatically' toggle for car view is pre-selected to 'on', making an automatic behavioral change the default setting without explicit user action."
+        },
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The 'Listening activity' toggle is pre-selected to 'on', automatically sharing user data with followers by default, which may go against user privacy interests."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "music_8--Free-Music-Unlimited-Offline-0-13_9865.jpg",
+    "image_id": 329,
+    "ground_truth": [
+      "Disguised Ads"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Disguised Ads",
+          "confidence": "high",
+          "reasoning": "The banner at the top promoting \"Holistic College\" is an advertisement blending into the app's header, indicated by the small play icon and 'X' for dismissal. It is presented as app content rather than a clear advertisement."
+        },
+        {
+          "DP_name": "Disguised Ads",
+          "confidence": "high",
+          "reasoning": "The item \"Free Ringtones for Android™\" is an advertisement placed directly within the list of Adele songs, making it appear as part of the music content. Its distinct icon and text suggest an app download, yet it's visually integrated into the song list."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "communication_7--groupme-4-22_8baa.jpg",
+    "image_id": 330,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The 'Send read receipts' toggle switch is in the 'on' (blue) position by default, pre-selecting an action (sending read receipts) which the user might not intend."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "entertainment_19--Face-Secret-Master-2-40_3ce2.jpg",
+    "image_id": 331,
+    "ground_truth": [
+      "Attention Distraction",
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The prominent, brightly colored 'CONTINUE' button encourages progression to a subscription with auto-renewal, while the implicit 'no' option (closing via the small 'x') is deemphasized. The phrase 'By continuing you accept...' aligns with consent-based examples."
+        },
+        {
+          "DP_name": "Attention Distraction",
+          "confidence": "high",
+          "reasoning": "Critical information regarding the 3-day free trial, auto-renewal to an annual CHF 95.00 subscription, and cancellation instructions is in significantly smaller text, distracting users from fully understanding the commitment before clicking 'CONTINUE'."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "music_16--Google-Podcast-0-20_c5af.jpg",
+    "image_id": 332,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The main 'Show notifications' toggle for the Google app is set to ON by default, requiring users to actively switch it off if they do not wish to receive notifications."
+        },
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The 'Show notifications' toggle under the 'ASSISTANT' section is set to ON by default, enabling Assistant notifications without explicit user choice."
+        },
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "Multiple specific notification categories, including 'Proactive', 'Nearby places & transit', 'Bills', 'Time-critical commute alerts', and 'Current weather conditions', are enabled by default through pre-checked checkboxes, pushing users to receive these notifications."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "communication_24--Line-0-7_308e.jpg",
+    "image_id": 333,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The 'Continue' button is highlighted in green, giving it precedence over the plain text 'Not now' option. This visual design nudges the user towards granting phone access."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "entertainment_16--Color-by-Number-3-21_5060.jpg",
+    "image_id": 334,
+    "ground_truth": [
+      "Gamification",
+      "Nagging"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Nagging",
+          "confidence": "high",
+          "reasoning": "The 'Get Ready! Time for a short sponsored session' pop-up completely blocks the user's interaction with the game, forcing engagement with an advertisement before continuing the usual flow."
+        },
+        {
+          "DP_name": "Gamification",
+          "confidence": "medium",
+          "reasoning": "The prompt 'Time for a short sponsored session' and the 'OK (2)' button imply the user must watch an ad for a specific duration (likely 2 seconds) to proceed, 'earning' continued access to the service."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "music_22--Starmaker-3-8_27d0.jpg",
+    "image_id": 335,
+    "ground_truth": [
+      "Attention Distraction"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Attention Distraction",
+          "confidence": "high",
+          "reasoning": "The 'Skip' button, which allows users to bypass the immediate signup process, is significantly smaller and less visually prominent compared to the large, colored 'Phone' and 'Facebook' signup buttons. This design choice draws attention away from the option to skip and nudges users towards signing up."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "communication_16--messenger-free-texting-app-2-8_6078.jpg",
+    "image_id": 336,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The 'Backup SMS' and 'Backup MMS' checkboxes are auto-selected, defaulting to including these message types in the backup without explicit user consent."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "communication_30--Brave-0-12_9c44.jpg",
+    "image_id": 337,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The 'Save passwords' toggle switch is set to 'On' and highlighted in orange by default, enabling password saving without explicit user action."
+        },
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The 'Auto Sign-in' checkbox is pre-selected, enabling automatic sign-in without requiring the user to explicitly opt-in to this setting."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "music_2--Youtube-Music-1-6_21ff.jpg",
+    "image_id": 338,
+    "ground_truth": [
+      "Default Choice"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The 'Notifications' toggle is set to 'on' by default (indicated by the green color), which automatically enables notifications on the device without the user explicitly opting in."
+        },
+        {
+          "DP_name": "Default Choice",
+          "confidence": "high",
+          "reasoning": "The 'Recommendation notifications' toggle is set to 'on' by default (indicated by the green color), meaning users will receive notifications for recommended videos unless they manually disable the setting."
+        }
+      ]
+    }
+  }
+]

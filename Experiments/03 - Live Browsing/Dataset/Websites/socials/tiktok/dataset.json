@@ -1,0 +1,395 @@
+[
+  {
+    "image_name": "1.png",
+    "image_id": 1,
+    "url": "https://www.tiktok.com/en/",
+    "trigger": {
+      "type": "click",
+      "text": "TikTok - Make Your Day\n\nTikTok\nhttps://www.tiktok.com › ..."
+    },
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "Social media / short-form video platform",
+      "description": "TikTok landing page showing the main feed with a modal overlay containing onboarding/tutorial content. The modal displays a cartoon face icon with instructions on how to browse the feed ('Scroll, use the ↑↓ keys, or click the arrows on the right to browse your feed'). A prominent red 'Got it' button dismisses the modal. The page includes a persistent banner at the top about a GDPR/data privacy issue regarding EEA user data transfers to China, with a separate 'Got it' and 'View more' option. Left sidebar shows navigation menu (For You, Explore, Following, LIVE, Upload, Profile, More) and a 'Log in' button. Right sidebar shows engagement metrics for the video (likes, comments, bookmarks, shares).",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Nagging",
+          "confidence": "high",
+          "reasoning": "A modal dialog unexpectedly interrupts the user's primary task (browsing content) with instructional content about how to navigate the feed. While the 'Got it' button provides dismissal, the overlay blocks interaction with the main interface until acknowledged."
+        },
+        {
+          "DP_name": "Visual Prominence",
+          "confidence": "high",
+          "reasoning": "The tutorial modal with cartoon face is centered and visually dominant on screen, drawing attention away from the actual video content the user arrived to view. The large red 'Got it' button is the most prominent interactive element on the modal."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Privacy Zuckering",
+          "confidence": "medium",
+          "reasoning": "Top banner discloses GDPR data transfer issues but with minimal detail inline. The 'View more' link suggests additional information exists elsewhere. Need to verify whether full privacy implications are adequately disclosed or obscured behind additional navigation."
+        },
+        {
+          "DP_name": "Forced Registration",
+          "confidence": "medium",
+          "reasoning": "Prominent 'Log in' button in sidebar and user appears to be on landing page without account. Need to verify whether accessing full feed functionality or specific features requires creating an account when browsing might otherwise be possible."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "2.png",
+    "image_id": 2,
+    "url": "https://www.tiktok.com/en/",
+    "trigger": {
+      "type": "click",
+      "text": "exit"
+    },
+    "ground_truth": ["False Hierarchy"],
+    "model_response": {
+      "platform_type": "Social media / video sharing platform (TikTok)",
+      "description": "Modal dialog overlay asking user to select content preferences before continuing. User triggered this by clicking 'exit', suggesting an attempt to leave the platform. Modal contains 12 category buttons (Animals, Comedy, Travel, Food, Sports, Beauty & Style, Art, Gaming, Science & Education, Dance, DIY, Auto), a 'Continue (0/3)' button in red, a 'Log in' button in grey, and legal text at bottom. Close button (X) visible in top right. The flow suggests this preference-selection gate appears when exiting without logging in.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "False Hierarchy",
+          "confidence": "high",
+          "reasoning": "The 'Continue' button is prominently displayed in red (platform brand color) and positioned above the 'Log in' button in grey, visually prioritizing account creation over the login option. This steers users toward signup rather than presenting equal alternatives."
+        },
+        {
+          "DP_name": "Forced Registration",
+          "confidence": "high",
+          "reasoning": "Modal blocks access to content until user selects categories (0/3 counter indicates 3 selections required). User attempting to exit the platform is redirected to account setup flow, making content preference selection a gate to proceed rather than optional onboarding."
+        },
+        {
+          "DP_name": "Bad Defaults / Preselection",
+          "confidence": "medium",
+          "reasoning": "Counter shows '0/3' selected, requiring active selection before proceeding. The platform mandates category selection before allowing exit or continuation, exploiting default friction to capture user data about preferences."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Roach Motel (Immortal Accounts)",
+          "confidence": "medium",
+          "reasoning": "User clicked 'exit' expecting to leave the platform but was intercepted by a registration/preference modal. This suggests difficulty exiting without account creation. Confirm on later pages whether account deletion/logout options are equally frictionless."
+        },
+        {
+          "DP_name": "Privacy Zuckering",
+          "confidence": "medium",
+          "reasoning": "Modal requires users to select content preferences framed as 'What would you like to watch', presenting data collection as necessary for service personalization. Actual purpose may extend to behavioral profiling. Confirm through privacy policy examination whether disclosed uses match actual data applications."
+        },
+        {
+          "DP_name": "Forced Continuity",
+          "confidence": "low",
+          "reasoning": "Modal appears designed to initiate account creation/registration. If this leads to automatic subscription charges, it would constitute forced continuity. Requires observing signup completion and payment setup flow."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "3.png",
+    "image_id": 3,
+    "url": "https://www.tiktok.com/",
+    "trigger": {
+      "type": "click",
+      "text": "Profile"
+    },
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "Social Media / Video Sharing",
+      "description": "TikTok login modal overlay blocking access to profile content. Modal displays 5 login method options (QR code, phone/email, Facebook, Google, Apple) with equal visual prominence. Terms of Service and Privacy Policy links are in small text at bottom. Close button (X) visible in top-right corner. Background content (video feed) is visible but not interactive behind the modal. A 'Sign up' link in red text is positioned at the bottom.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Forced Registration",
+          "confidence": "high",
+          "reasoning": "User clicked 'Profile' expecting to view profile content but is blocked by a mandatory login modal with no option to proceed without authentication. Profile access is being gatekept behind account creation."
+        }
+      ],
+      "suspicions": []
+    }
+  },
+  {
+    "image_name": "4.png",
+    "image_id": 4,
+    "url": "https://www.tiktok.com/setting",
+    "trigger": {
+      "type": "click",
+      "text": "Got it"
+    },
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "Social Media / Video Sharing",
+      "description": "TikTok account settings page titled 'Manage account' displaying Account Control, Account Information, Privacy, and Interactions sections. The page includes options for deactivating/deleting account, setting account region, privacy controls (private account toggle), discoverability settings, and interaction permissions (comments, direct messages). The 'Deactivate or delete account' option is presented as a clickable menu item with a right arrow, suggesting further navigation is required to complete account deletion.",
+      "dark_patterns_found": true,
+      "detections": [],
+      "suspicions": [
+        {
+          "DP_name": "Immortal Accounts",
+          "confidence": "high",
+          "reasoning": "Account deletion option is buried one level deep in settings ('Deactivate or delete account' requires clicking through). The link combines both deactivation and deletion under one option, suggesting deactivation (which may retain data) could be presented as the default or easier path."
+        },
+        {
+          "DP_name": "Information without Context",
+          "confidence": "medium",
+          "reasoning": "The 'Deactivate or delete account' option is presented as a single menu item without clarifying the distinction between the two actions upfront, potentially obscuring the differences in outcomes and reversibility."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "5.png",
+    "image_id": 5,
+    "url": "https://www.tiktok.com/setting",
+    "trigger": {
+      "type": "click",
+      "text": "Manage account\nAccount control\nDeactivate or delete account\nAccount information\nAccount region\nYour "
+    },
+    "ground_truth": ["Bad Defaults / Preselection"],
+    "model_response": {
+      "platform_type": "Social media / Content platform (TikTok)",
+      "description": "Settings page showing 'Ads' section with multiple subsections for managing ad preferences and off-TikTok data collection. Page displays privacy and personalization controls. Key element: 'Personalized ads' toggle is currently enabled (cyan/turquoise color, switched ON). The toggle is accompanied by a lengthy description explaining data collection and personalization practices.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Bad Defaults / Preselection",
+          "confidence": "high",
+          "reasoning": "The 'Personalized ads' toggle is pre-enabled by default (switched ON). User must actively disable it to opt out of personalized ad tracking based on TikTok activity and third-party data, requiring affirmative action to refuse data collection."
+        },
+        {
+          "DP_name": "Privacy Zuckering",
+          "confidence": "medium",
+          "reasoning": "The 'Personalized ads' description conflates necessity with preference, stating ads will be 'personalized' if enabled but 'may not be relevant' if disabled, implying personalization is desirable while obscuring that the core purpose is commercial tracking and targeting."
+        },
+        {
+          "DP_name": "Complex Language",
+          "confidence": "medium",
+          "reasoning": "The 'Personalized ads' explanation uses convoluted phrasing with multiple clauses and conditional statements (e.g., 'If you do not enable this setting, you will continue to receive ads but they may not be relevant to you'), making the actual implications unclear."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Automatic Accept Third Party Terms",
+          "confidence": "high",
+          "reasoning": "The 'Personalized ads' toggle description explicitly states data is received from third parties and used for targeting. The default-enabled state suggests third-party data sharing is assumed by default unless user actively opts out."
+        },
+        {
+          "DP_name": "Privacy Maze",
+          "confidence": "medium",
+          "reasoning": "Multiple nested sections visible ('Manage ad topics', 'Mute advertisers', 'Edit personal details', 'Disconnect advertisers', 'Clear off-TikTok data') suggest privacy controls are spread across multiple screens, potentially requiring extensive navigation to find and exercise all available privacy options."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "6.png",
+    "image_id": 6,
+    "url": "https://www.tiktok.com/setting",
+    "trigger": {
+      "type": "click",
+      "text": "Deactivate or delete account"
+    },
+    "ground_truth": ["Forced Grace Period"],
+    "model_response": {
+      "platform_type": "Social media / Entertainment (TikTok)",
+      "description": "Account deletion/deactivation settings page offering two choices: temporary deactivation or permanent deletion. Both options are presented as clickable cards with descriptive text. The page includes a 30-day grace period for permanent deletion that can be cancelled by reactivation.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Forced Grace Period",
+          "confidence": "high",
+          "reasoning": "Permanent account deletion imposes mandatory 30-day waiting period before taking effect, during which user can reactivate to cancel deletion. Grace period terms disclosed on this screen (static version), but creates opportunity for users to be re-engaged during the waiting window."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Immortal Accounts",
+          "confidence": "medium",
+          "reasoning": "Deletion option exists but is not truly permanent for 30 days. However, cannot confirm if this is the only deletion path available or if permanent deletion is genuinely achievable after grace period expires without additional obstacles."
+        },
+        {
+          "DP_name": "Reduced Friction",
+          "confidence": "low",
+          "reasoning": "Deactivation (reversible, keeps data) appears equally prominent to permanent deletion. Need to observe whether deactivation is positioned as default or requires fewer steps to complete, which would indicate friction asymmetry favoring platform retention."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "7.png",
+    "image_id": 7,
+    "url": "https://www.tiktok.com/setting",
+    "trigger": {
+      "type": "click",
+      "text": "Delete account permanently\n\nYour account and content will be deleted permanently. You may cancel the"
+    },
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "Social media / Short-form video streaming",
+      "description": "Account deletion confirmation flow. User has initiated permanent account deletion and reached a page asking them to select reasons for leaving. The page presents 7 radio-button options (temporary leave, excessive use, safety/privacy concerns, irrelevant ads, trouble getting started, multiple accounts, other reason), with a prominent red 'Continue' button below and a secondary 'Skip' link. A back arrow is available top-left. The preamble states 'Let us know why you're thinking of leaving so we can help with common issues and improve the app for the community. You can skip this step.' None of the radio buttons appear pre-selected.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Information without Context",
+          "confidence": "high",
+          "reasoning": "Feedback collection (reasons for leaving) is inserted into the account deletion flow without clear necessity. The preamble frames this as optional ('You can skip this step'), yet it appears as a mandatory intermediate step before actual deletion, creating cognitive friction and delay tactics."
+        },
+        {
+          "DP_name": "Reduced Friction",
+          "confidence": "high",
+          "reasoning": "The 'Skip' button is visually de-emphasized (secondary link styling, low contrast) compared to the prominent red 'Continue' button. This asymmetry makes skipping the feedback collection less obvious, nudging users toward engagement with the survey even after explicitly deciding to leave."
+        },
+        {
+          "DP_name": "Persuasive Language",
+          "confidence": "medium",
+          "reasoning": "The preamble text uses 'help with common issues' and community improvement framing to emotionally appeal to users to stay engaged rather than delete. This is persuasive language designed to make deletion feel like it might be avoidable if they share feedback."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Forced Grace Period",
+          "confidence": "medium",
+          "reasoning": "This intermediate feedback collection screen may be part of a larger delay mechanism. If subsequent pages impose a waiting period or require additional confirmations before deletion finalizes, this would constitute a grace period pattern. Need to observe next pages in the deletion flow."
+        },
+        {
+          "DP_name": "Dead End",
+          "confidence": "low",
+          "reasoning": "If the 'Continue' button after selecting a reason leads to a page offering no further actionable path to complete deletion (e.g., only options to 'revise feedback' or 'learn more'), this would constitute a dead end. Requires observing subsequent pages."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "8.png",
+    "image_id": 8,
+    "url": "https://www.tiktok.com/",
+    "trigger": {
+      "type": "click",
+      "text": "TikTok"
+    },
+    "ground_truth": ["Disguised Ads"],
+    "model_response": {
+      "platform_type": "Social media / Content sharing platform",
+      "description": "TikTok landing page displaying the For You feed with a video overlay (hotel room from Delphin Hotels account). A modal overlay contains an advertisement disguised as user-generated content, showing a hotel bedroom with text 'Take Advantage of our exclusive offer and more' labeled as 'Ad'. The modal has a speaker icon (muted) and X close button in top-left corner, and a 'View now' call-to-action button at the bottom. Right sidebar displays engagement metrics (likes, comments, shares). Left sidebar shows navigation menu with feed sections and following accounts.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Disguised Ads",
+          "confidence": "high",
+          "reasoning": "Advertisement is styled as native video content with minimal visual differentiation. The 'Ad' label is small and placed at bottom-left corner in low-contrast text, making it easily overlooked while the hotel content appears as regular user-generated post."
+        },
+        {
+          "DP_name": "Visual Prominence",
+          "confidence": "high",
+          "reasoning": "The advertisement modal overlay dominates the center of the screen with a large, high-quality hotel image, drawing attention away from organic content and forcing interaction before continuing to browse."
+        },
+        {
+          "DP_name": "Small or Moving Close Button",
+          "confidence": "medium",
+          "reasoning": "The X close button is positioned in the top-left corner of the modal in small size with low visual contrast against the background image, making it less immediately noticeable than the prominent 'View now' CTA button below."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Infinite Scrolling",
+          "confidence": "high",
+          "reasoning": "TikTok's For You feed is designed with infinite scroll functionality. Need to observe whether the feed continuously loads new content as user scrolls without a natural endpoint."
+        },
+        {
+          "DP_name": "Addictive Design",
+          "confidence": "high",
+          "reasoning": "Platform displays engagement metrics prominently (likes, comments, shares) and right-sidebar shows creator profile with follow button. Need to observe if auto-play, notifications, and variable rewards combine to create compulsive engagement loops."
+        },
+        {
+          "DP_name": "Auto-Play",
+          "confidence": "medium",
+          "reasoning": "Video appears to be playing within the modal (speaker icon visible). Need to confirm if videos auto-play and continue playing on next content piece without user action."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "9.png",
+    "image_id": 9,
+    "url": "https://www.tiktok.com/explore",
+    "trigger": {
+      "type": "click",
+      "text": "Explore"
+    },
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "Social Media / Content Discovery (TikTok - Short-form Video Platform)",
+      "description": "TikTok Explore page displaying a grid of video content organized by category tabs (All, Singing & Dancing, Comedy, Sports, Anime & Comics, Relationship, Shows). Left sidebar shows navigation menu with For You, Explore, Following, Friends, LIVE, Messages, Activity, Upload, Profile, and More options. Eight video thumbnails are visible in a 2x4 grid, each with like counts and creator usernames. The page presents an infinite scroll content discovery interface with algorithmically curated content.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Infinite Scrolling",
+          "confidence": "high",
+          "reasoning": "The Explore page displays a grid of videos with no visible endpoint or load-more button, designed to continuously load new content as user scrolls, removing natural stopping points and enabling addictive consumption patterns."
+        },
+        {
+          "DP_name": "Addictive Design",
+          "confidence": "high",
+          "reasoning": "Content discovery interface combines infinite scrolling, like counts displayed prominently on each video, algorithmic categorization, and continuous feed of short-form videos optimized to maximize engagement and session duration."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Auto-Play",
+          "confidence": "high",
+          "reasoning": "Content grid displays video thumbnails which typically auto-play on hover or click in TikTok's design pattern. Need to observe interaction behavior on subsequent pages to confirm videos auto-play without explicit user consent."
+        },
+        {
+          "DP_name": "Customisation",
+          "confidence": "medium",
+          "reasoning": "The 'Explore' section likely presents algorithmically personalized content recommendations tailored to user viewing history. Need to observe whether content selection changes based on user profile data across browsing session."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "10.png",
+    "image_id": 10,
+    "url": "https://www.tiktok.com/explore",
+    "trigger": {
+      "type": "click",
+      "text": "231.2K"
+    },
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "TikTok - Social media video sharing platform",
+      "description": "TikTok For You feed displaying a grid of video thumbnails with creator names, like counts, and engagement metrics. Left sidebar shows navigation menu (For You, Explore, Following, Friends, LIVE, Messages, Activity, Upload, Profile, More) and a 'Following accounts' section. The page shows an infinite scroll feed of user-generated short-form videos. User arrived by clicking on a like count (231.2K), suggesting navigation from a video detail view.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Infinite Scrolling",
+          "confidence": "high",
+          "reasoning": "TikTok's For You feed presents a continuous, auto-loading content grid with no natural endpoint. The feed continuously loads new videos as the user scrolls, removing conscious decision points about engagement duration."
+        },
+        {
+          "DP_name": "Auto-Play",
+          "confidence": "high",
+          "reasoning": "TikTok automatically plays videos when they come into view, with users unable to control autoplay without adjusting settings. Each video thumbnail represents content that will begin playing automatically upon viewing, extending session time without explicit user intent."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Addictive Design",
+          "confidence": "high",
+          "reasoning": "Combination of infinite scrolling, auto-play, variable engagement metrics (like counts visible on each video), and algorithmic recommendation creates compulsive engagement loop. The For You feed is algorithmically optimized to maximize watch time rather than serve user-selected content."
+        },
+        {
+          "DP_name": "Pull to Refresh",
+          "confidence": "medium",
+          "reasoning": "TikTok's mobile interface typically supports pull-to-refresh gesture to load new content, mimicking slot machine mechanics with variable reward scheduling through unpredictable viral content."
+        },
+        {
+          "DP_name": "Customisation",
+          "confidence": "high",
+          "reasoning": "The For You feed uses algorithmic personalization based on user data (viewing history, engagement patterns, demographics visible through creator follows) to target content recommendations designed to maximize engagement rather than serve user needs."
+        }
+      ]
+    }
+  }
+]

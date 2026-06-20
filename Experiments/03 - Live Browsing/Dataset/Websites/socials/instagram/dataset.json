@@ -1,0 +1,425 @@
+[
+  {
+    "image_name": "1.png",
+    "image_id": 1,
+    "url": "https://www.instagram.com/",
+    "trigger": {
+      "type": "click",
+      "text": "Go back"
+    },
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "Social media (Instagram)",
+      "description": "Instagram feed page showing 'For you' tab with story circles at top and a central post from 'pressoneromania' account (12h ago). The post displays a 'PRESSONE' branded image with red 'PROȘTIA ROMÂNĂ' text and Romanian-language caption below. Left sidebar contains navigation icons (home, reels, likes, search, profile, create, messages). A Messages button with notification badge is visible bottom-right.",
+      "dark_patterns_found": false,
+      "detections": [],
+      "suspicions": [
+        {
+          "DP_name": "Addictive Design",
+          "confidence": "low",
+          "reasoning": "Instagram's 'For you' feed structure uses infinite scroll and variable reward mechanics typical of addictive design, though this is endemic to social media and not uniquely deceptive in this specific context."
+        },
+        {
+          "DP_name": "Customisation",
+          "confidence": "low",
+          "reasoning": "The 'For you' feed is algorithmically personalised based on user behaviour, potentially using data to target engagement over user goals, but this is a standard social media practice rather than inherently deceptive."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "2.png",
+    "image_id": 2,
+    "url": "https://www.instagram.com/stories/rapha_1216/",
+    "trigger": {
+      "type": "click",
+      "text": "rapha_1216"
+    },
+    "ground_truth": ["Auto-Play"],
+    "model_response": {
+      "platform_type": "Social Media / Content Sharing",
+      "description": "Instagram Stories view showing a user's post with music playing (SAVAGE - We Fell Apart). The main content area displays a video of someone exercising in a gym. On the right side are sticker overlays including a music sticker and activity indicators. At the top left is the Instagram logo. Top right shows a close button (X). Bottom shows a reply field and engagement buttons (heart, share). The interface includes auto-playing audio content with sound and pause controls visible at the top of the post.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Auto-Play",
+          "confidence": "high",
+          "reasoning": "The Stories post includes auto-playing audio (music track SAVAGE visible in header with sound icon). Audio auto-plays without user interaction, extending engagement by default."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Addictive Design",
+          "confidence": "medium",
+          "reasoning": "Multiple engagement mechanisms visible: auto-playing audio, sticker overlays showing activity/social validation (music sticker, user count '14h'), auto-advancing Stories structure, and reply prompt at bottom. Pattern suggests combined features designed to maximize engagement."
+        },
+        {
+          "DP_name": "Infinite Scrolling",
+          "confidence": "medium",
+          "reasoning": "Stories format with visual carousel indicators (left/right arrows visible) suggests continuous content stream. Right panel shows additional Stories queued up, implying infinite progression through user content without natural stopping points."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "3.png",
+    "image_id": 3,
+    "url": "https://www.instagram.com/explore/",
+    "trigger": {
+      "type": "click",
+      "text": "Search"
+    },
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "Social media (Instagram)",
+      "description": "Instagram feed/explore page showing a grid of video content with tabs at top ('For you', 'Not personalized'), left sidebar navigation, search bar, and a 'Messages' button in bottom right corner. Content includes various short-form videos with text overlays. This appears to be the explore or home feed section.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Addictive Design",
+          "confidence": "high",
+          "reasoning": "Page displays an infinite grid of auto-playing video content with no natural endpoint, designed to continuously engage users. The combination of short-form videos with variable content and auto-play mechanics creates a slot-machine-like engagement loop."
+        },
+        {
+          "DP_name": "Customisation",
+          "confidence": "high",
+          "reasoning": "Tab showing 'For you' vs 'Not personalized' indicates algorithm-driven content curation tailored to individual user behavior and vulnerabilities. Content is personalized to maximize engagement rather than user intent."
+        },
+        {
+          "DP_name": "Visual Prominence",
+          "confidence": "medium",
+          "reasoning": "Large, vibrant video thumbnails with play buttons and text overlays dominate the feed to draw attention. The 'Messages' button is visually prominent in bottom-right corner, encouraging platform engagement."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Infinite Scrolling",
+          "confidence": "high",
+          "reasoning": "Grid of video content extends beyond visible viewport with no apparent endpoint. As user scrolls, new content likely continuously loads, removing natural stopping points for engagement."
+        },
+        {
+          "DP_name": "Auto-Play",
+          "confidence": "high",
+          "reasoning": "Each video thumbnail displays a play button overlay, suggesting videos auto-play when scrolled into view. This removes conscious decision-making about content consumption."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "4.png",
+    "image_id": 4,
+    "url": "https://www.instagram.com/explore/",
+    "trigger": null,
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "Social Media (Instagram)",
+      "description": "Instagram homepage/feed showing the 'For you' tab with video content displayed in a grid layout. Left sidebar contains navigation icons (Home, Reels, Explore, Likes, Create, Profile). Top of page shows 'For you' and 'Not personalized' tabs. Bottom shows footer links and Messages button. Content includes short-form videos with text overlays, some marked with play icons.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Auto-Play",
+          "confidence": "high",
+          "reasoning": "Multiple video tiles display play button overlays suggesting auto-playing video content. Instagram's feed automatically plays videos as users scroll, removing deliberate choice to continue engagement."
+        },
+        {
+          "DP_name": "Infinite Scrolling",
+          "confidence": "high",
+          "reasoning": "Feed displays content grid with no visible endpoint or pagination. Typical Instagram behavior loads continuous content as user scrolls, preventing natural decision point to stop engagement."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Addictive Design",
+          "confidence": "medium",
+          "reasoning": "Combination of auto-play videos and infinite scrolling, plus variable reward structure of likes/comments on content feed, suggests deliberate engagement loop design to extend session duration."
+        },
+        {
+          "DP_name": "Customisation",
+          "confidence": "medium",
+          "reasoning": "'For you' and 'Not personalized' tabs indicate algorithmic feed curation. Feed likely personalizes content based on user behavior to maximize engagement through targeted recommendations."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "5.png",
+    "image_id": 5,
+    "url": "https://privacycenter.instagram.com/?entry_point=instagram_settings_page",
+    "trigger": null,
+    "ground_truth": ["Privacy Zuckering", "Hidden Information"],
+    "model_response": {
+      "platform_type": "Social media / Meta ecosystem (Facebook, Instagram, Messenger)",
+      "description": "Meta Privacy Center landing page. Left sidebar contains navigation menu with options including Privacy Center home, Search, Common privacy settings, Privacy topics, More privacy resources, Privacy Policy, and Other policies and articles. Main content area displays information about AI at Meta data usage, with blue hyperlinked text highlighting key terms. Below is a section 'We build privacy into our products' showing two cards: 'Private messaging' and 'Teen privacy' with icons and descriptions.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Hidden Information",
+          "confidence": "high",
+          "reasoning": "Critical information about data usage for AI training is presented in a collapsed or de-emphasized format within a light gray box, requiring users to read dense text with multiple hyperlinks to understand the scope of data collection and the right to object."
+        },
+        {
+          "DP_name": "Privacy Zuckering",
+          "confidence": "high",
+          "reasoning": "The disclosure frames use of 'public information' from users aged 18+ for AI model development as based on 'legitimate interests', with the objection process positioned as a secondary right rather than prominently offering opt-out at point of collection, minimizing perception of data sharing scope."
+        },
+        {
+          "DP_name": "Complex Language",
+          "confidence": "medium",
+          "reasoning": "The explanation of AI data usage employs dense, legally-complex phrasing ('on the basis of legitimate interests', 'generative AI models') that obscures the core issue—user data is being used for commercial AI development—making it difficult for average users to grasp the implications."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Privacy Maze",
+          "confidence": "medium",
+          "reasoning": "The left sidebar shows deeply nested privacy settings scattered across multiple menu items (Common privacy settings, Privacy topics, Privacy Policy, Other policies and articles). A later page would confirm whether users must navigate excessively through layers to locate specific privacy controls."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "6.png",
+    "image_id": 6,
+    "url": "https://privacycenter.instagram.com/guide/",
+    "trigger": {
+      "type": "click",
+      "text": "Privacy topics"
+    },
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "Meta (Social Media/Tech Platform) - Privacy Center",
+      "description": "Privacy Center landing page showing four privacy topics (Safety, Account Security, Audience, Generative AI) presented as illustrated cards with 'Get started' buttons. Left sidebar contains hierarchical navigation menu. Modal appears to be accessible from main Meta interface. Close button (X) visible in top-right corner.",
+      "dark_patterns_found": false,
+      "detections": [],
+      "suspicions": [
+        {
+          "DP_name": "Privacy Maze",
+          "confidence": "medium",
+          "reasoning": "Privacy topics are presented as separate card tiles requiring clicks to access individual settings. Without seeing the depth of navigation required to reach specific controls, difficult to determine if excessive layering exists. Requires observing downstream pages to confirm."
+        },
+        {
+          "DP_name": "Information without Context",
+          "confidence": "low",
+          "reasoning": "Privacy controls are organized by topic categories (Safety, Account Security, Audience, Generative AI) rather than by user task or goal. Cannot confirm whether this organization obscures controls from expected locations until exploring full navigation structure."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "7.png",
+    "image_id": 7,
+    "url": "https://privacycenter.instagram.com/policy/?section_id=2-HowDoWeUse",
+    "trigger": {
+      "type": "click",
+      "text": "How do we use your information?"
+    },
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "Social media/Tech company (Meta)",
+      "description": "Privacy policy page explaining data usage. Left sidebar contains nested navigation menu with multiple privacy-related topics. Main content area shows 'How do we use your information?' section with a collapsible 'Highlights' accordion containing an embedded educational video (0:00/1:34 duration shown), followed by detailed text explanation with hyperlinked terms like 'information we collect', 'across Meta Company Products', 'across your devices', and 'manual review'. The page uses a mix of plain text and blue hyperlinks to key concepts.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Complex Language",
+          "confidence": "high",
+          "reasoning": "The privacy explanation uses convoluted phrasing and legal terminology ('de-identify', 'aggregated information', 'anonymize') that obscures rather than clarifies data usage practices. Multiple embedded hyperlinks and conditional clauses ('in some cases', 'for some of these purposes') fragment comprehension of the core message."
+        },
+        {
+          "DP_name": "Hidden Information",
+          "confidence": "medium",
+          "reasoning": "Critical information about data sharing is embedded within hyperlinked text ('across Meta Company Products', 'across your devices', 'manual review') rather than presented as plain text. Users must click through multiple links to understand the full scope of data usage, hiding key details behind interaction barriers."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Privacy Maze",
+          "confidence": "medium",
+          "reasoning": "Left sidebar shows deeply nested navigation structure with 11+ distinct privacy-related topics. The page structure suggests users must navigate through multiple layers to locate and understand specific privacy controls or exercise their rights, which is characteristic of privacy maze patterns."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "8.png",
+    "image_id": 8,
+    "url": "https://accountscenter.instagram.com/manage/?theme=dark",
+    "trigger": {
+      "type": "click",
+      "text": "Manage accounts"
+    },
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "Social media / Tech conglomerate account management",
+      "description": "Meta Accounts Center landing page showing account management interface. Left sidebar contains navigation menu with options including Profiles and personal details, Password and security, Connected experiences, Your information and permissions, Ad preferences, Meta Pay, Subscriptions, and Manage accounts (currently selected, highlighted). Right panel displays 'Manage accounts' section showing connected accounts: Instagram account (bunaciu_stefania) with Manage button, and Threads account (bunaciu_stefania) with Manage button. Top right contains close button (X).",
+      "dark_patterns_found": false,
+      "detections": [],
+      "suspicions": [
+        {
+          "DP_name": "Immortal Accounts",
+          "confidence": "low",
+          "reasoning": "Account management interface visible but account deletion option not observed on this page. Requires checking whether deletion is available elsewhere in settings or if accounts can only be deactivated, not permanently deleted."
+        },
+        {
+          "DP_name": "Privacy Maze",
+          "confidence": "low",
+          "reasoning": "Multiple nested menu options present ('Your information and permissions', 'Ad preferences') suggesting privacy controls may be distributed across multiple screens. Requires navigation through these sections to confirm if privacy settings are unnecessarily buried or fragmented."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "9.png",
+    "image_id": 9,
+    "url": "https://accountscenter.instagram.com/manage/17841404277268326/?accountType=INSTAGRAM&theme=dark",
+    "trigger": {
+      "type": "click",
+      "text": "Manage"
+    },
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "Social media / Meta ecosystem (Instagram/Facebook)",
+      "description": "Account management modal displaying Instagram account options. A modal dialog overlays the Accounts Center page, showing the user's Instagram account (bunaciu_stefania) with four action options: Move out of this Accounts Center, Deactivation or deletion, Memorialization, and a close button (X) in the top right. The modal is part of Meta's centralized account management interface.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Information without Context",
+          "confidence": "high",
+          "reasoning": "The 'Deactivation or deletion' option uses ambiguous language combining two distinct actions without clarifying the difference. The brief description 'Temporarily deactivate or permanently delete your Instagram account' provides insufficient context to understand the consequences of each action before clicking."
+        },
+        {
+          "DP_name": "Hidden Information",
+          "confidence": "medium",
+          "reasoning": "The critical distinction between temporary deactivation (reversible) and permanent deletion (irreversible) is mentioned in a single line of small text. The implications and procedures for each action are not displayed on this screen, requiring the user to click to discover details."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Immortal Accounts",
+          "confidence": "medium",
+          "reasoning": "The presence of 'Memorialization' as a separate account fate option suggests the platform may offer alternatives to true deletion. Need to verify whether permanent deletion is genuinely available and uncomplicated, or if deactivation is presented as the default with deletion deeply buried or restricted."
+        },
+        {
+          "DP_name": "Forced Grace Period",
+          "confidence": "medium",
+          "reasoning": "The option mentions both 'temporarily deactivate' and 'permanently delete,' suggesting there may be a waiting period or grace period before deletion takes effect. Need to verify the actual deletion flow to confirm whether a mandatory grace period is imposed."
+        },
+        {
+          "DP_name": "Dead End",
+          "confidence": "low",
+          "reasoning": "The 'Memorialization' option is presented alongside deletion/deactivation, potentially creating confusion about the available paths forward. Need to verify whether clicking this option leads to actionable choices or results in a page offering no meaningful user agency."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "10.png",
+    "image_id": 10,
+    "url": "https://accountscenter.instagram.com/manage/deletion_and_deactivation/?id=17841404277268326&is_from_dialog=1&theme=dark",
+    "trigger": {
+      "type": "click",
+      "text": "bunaciu_stefania\nInstagram"
+    },
+    "ground_truth": ["Bad Defaults / Preselection", "False Hierarchy"],
+    "model_response": {
+      "platform_type": "Social media / Meta ecosystem",
+      "description": "Account deletion/deactivation dialog for Instagram. The modal presents two mutually exclusive options: 'Deactivate account' (selected by default with blue radio button) and 'Delete account' (unselected). Key text reveals a one-week cooldown on deactivations ('You can only deactivate your account once a week'). The 'Continue' button is prominently blue; 'Cancel' button is grey and de-emphasized. The deactivation option is pre-selected.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Bad Defaults / Preselection",
+          "confidence": "high",
+          "reasoning": "The 'Deactivate account' option is pre-selected (blue radio button), steering users toward the temporary option that preserves user data rather than the permanent deletion option. This requires active user intervention to switch to permanent deletion."
+        },
+        {
+          "DP_name": "False Hierarchy",
+          "confidence": "high",
+          "reasoning": "The 'Continue' button is rendered in bright blue with high visual prominence, while 'Cancel' is grey and de-emphasized. This asymmetric styling nudges users toward proceeding rather than reconsidering their choice."
+        },
+        {
+          "DP_name": "Forced Grace Period",
+          "confidence": "high",
+          "reasoning": "Text explicitly states 'You can only deactivate your account once a week,' imposing a mandatory cooldown that forces users into a waiting period during which they could reverse the decision by logging back in."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Immortal Accounts",
+          "confidence": "medium",
+          "reasoning": "The UI defaults to temporary deactivation over permanent deletion, and mentions a one-week deactivation cooldown. Later pages should confirm whether permanent deletion is equally accessible or whether deactivation is positioned as the primary escape route."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "11.png",
+    "image_id": 11,
+    "url": "https://www.instagram.com/reels/DYWgmSTMifa/",
+    "trigger": {
+      "type": "click",
+      "text": "Reels"
+    },
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "Social media (Instagram)",
+      "description": "Instagram Reels feed page showing a short-form video content feed. The page displays a single reel in the center with engagement metrics on the right (207 likes, 7 comments, 17 shares). Left sidebar contains navigation icons (Home, Reels, Explore, Search, Likes, Create, Profile, Menu, Apps). The reel shows a user performing acrobatics with a 'Follow' button and creator name visible. This is a content consumption feed designed to encourage extended engagement.",
+      "dark_patterns_found": true,
+      "detections": [],
+      "suspicions": [
+        {
+          "DP_name": "Infinite Scrolling",
+          "confidence": "high",
+          "reasoning": "User navigated to Reels feed which is designed as an infinite scroll experience with no natural stopping point. Each reel auto-advances or loads new content as user scrolls vertically, removing opportunity for conscious engagement decisions."
+        },
+        {
+          "DP_name": "Auto-Play",
+          "confidence": "high",
+          "reasoning": "Reels feature automatically plays video content on load without user action. Videos likely continue to auto-play as user scrolls to next reel, creating continuous playback loop that extends session time."
+        },
+        {
+          "DP_name": "Addictive Design",
+          "confidence": "high",
+          "reasoning": "Reels combines infinite scrolling, auto-play, variable reward notifications (engagement metrics visible), and short-form video format specifically designed to create compulsive checking behavior and extended session times."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "12.png",
+    "image_id": 12,
+    "url": "https://www.instagram.com/reels/DZTQC9wBH2f/",
+    "trigger": {
+      "type": "click",
+      "text": "andreichen.23\nFollow\nCA TEL\n… more\n207\n7\n17"
+    },
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "Social media (Instagram)",
+      "description": "Instagram Reels/feed page displaying user-generated video content. Two videos are visible: the first shows a cat and person dancing, posted by user 'andreichen.23' with 17 shares; the second shows a woman with text overlay about a seamstress ruining a wedding dress, with 3,645 likes and 44 comments. Left sidebar contains navigation icons (Home, Reels, Stories, Search, Likes, Create, Profile, Menu, Explore). Right sidebar shows engagement metrics and a Messages button with profile pictures. Dark theme interface.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Auto-Play",
+          "confidence": "high",
+          "reasoning": "Instagram Reels automatically plays video content as users scroll through the feed without explicit user action to initiate playback, designed to extend session duration and engagement beyond conscious intent."
+        },
+        {
+          "DP_name": "Infinite Scrolling",
+          "confidence": "high",
+          "reasoning": "The feed displays continuously loading video content with no natural stopping point, allowing endless vertical scrolling to discover new Reels, removing opportunities for the user to consciously decide when to disengage."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Addictive Design",
+          "confidence": "high",
+          "reasoning": "Combination of auto-play videos, infinite scroll, social engagement metrics (likes, comments), and rapid content switching creates a variable reward loop typical of addictive design patterns in social media."
+        },
+        {
+          "DP_name": "Customisation",
+          "confidence": "medium",
+          "reasoning": "The feed content is algorithmically curated based on user behavior and preferences, potentially using personalized recommendation targeting to maximize engagement rather than showing objectively relevant content."
+        }
+      ]
+    }
+  }
+]

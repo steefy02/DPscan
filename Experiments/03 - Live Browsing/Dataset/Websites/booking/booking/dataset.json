@@ -1,0 +1,484 @@
+[
+  {
+    "image_name": "1.png",
+    "image_id": 1,
+    "url": "https://www.booking.com/index.ro.html?aid=2369661&pagename=ro-ro-booking-desktop&label=msn-B7x56xrVTCNcWVmBvA7CCw-80608133315310:tikwd-80608308432181:loc-224:neo:mte:lp303083:dec:cid518941230:agid1289728439119883&utm_campaign=Romanian_Romania%20RO%20RO&utm_medium=cpc&utm_source=bing&utm_term=B7x56xrVTCNcWVmBvA7CCw&msclkid=7ff6fba6775c1a82d1c3918ed89a8e81&utm_content=Booking%20-%20Desktop&chal_t=1781051345741&force_referer=https%3A%2F%2Fwww.bing.com%2F",
+    "trigger": null,
+    "ground_truth": ["Nagging", "Small or Moving Close Button"],
+    "model_response": {
+      "platform_type": "Travel/Booking Website (Booking.com)",
+      "description": "Landing page with authentication modal overlay and cookie consent interface. The page shows Booking.com's main navigation (Sejururi, Zboruri, Zbor+Hotel, Inchirieri auto, Atractii, Taxiuri aeroport) with a 'Geniu' loyalty program modal displayed centrally. Behind the modal, a cookie consent banner is visible at the bottom with 'Refuz', 'Accept', and 'Administrati setarile' buttons. The modal promotes a 10% minimum discount for authenticated members and offers 'Autentificati-va sau inregistrati-va' action. Language is Romanian (RON currency selected).",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "False Hierarchy",
+          "confidence": "high",
+          "reasoning": "The blue 'Accept' button is significantly larger and more visually prominent than the 'Refuz' button in the cookie consent banner, with higher contrast and visual weight, making acceptance the easier path while rejection is de-emphasized."
+        },
+        {
+          "DP_name": "Small or Moving Close Button",
+          "confidence": "high",
+          "reasoning": "The modal close button (X) is small, positioned in the top-right corner, and lacks visual prominence. It is much smaller than the action buttons below, making dismissal of the loyalty program modal less obvious than accepting/registering."
+        },
+        {
+          "DP_name": "Pressured Selling",
+          "confidence": "high",
+          "reasoning": "The 'Geniu' modal prominently advertises a 10% minimum discount for member status with large, dominant blue button text ('Autentificati-va sau inregistrati-va'), using a free tier benefit to pressure users into account creation without a clear dismiss option of equal visual weight."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Privacy Zuckering",
+          "confidence": "medium",
+          "reasoning": "Cookie consent banner requests acceptance of analytics and marketing cookies framed as necessary ('noi, Booking.com si partenerii nostri folosim...'), but the full scope and third-party sharing is explained in small text, potentially obscuring the extent of data collection."
+        },
+        {
+          "DP_name": "Forced Registration",
+          "confidence": "medium",
+          "reasoning": "The modal emphasizes registration/login for loyalty benefits with no clear path to access booking functionality without engaging with the authentication modal, suggesting account creation may be required or heavily encouraged to proceed."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "2.png",
+    "image_id": 2,
+    "url": "https://www.booking.com/index.ro.html?aid=2369661&pagename=ro-ro-booking-desktop&label=msn-B7x56xrVTCNcWVmBvA7CCw-80608133315310:tikwd-80608308432181:loc-224:neo:mte:lp303083:dec:cid518941230:agid1289728439119883&utm_campaign=Romanian_Romania%20RO%20RO&utm_medium=cpc&utm_source=bing&utm_term=B7x56xrVTCNcWVmBvA7CCw&msclkid=7ff6fba6775c1a82d1c3918ed89a8e81&utm_content=Booking%20-%20Desktop&chal_t=1781051345741&force_referer=https%3A%2F%2Fwww.bing.com%2F",
+    "trigger": {
+      "type": "click",
+      "text": "De ce Booking.com?\nRezervați acum, plătiți la proprietate\n\nAnulare GRATUITĂ pentru majoritatea camer"
+    },
+    "ground_truth": ["Reference Pricing"],
+    "model_response": {
+      "platform_type": "Booking/Travel - Hotel Reservation Website",
+      "description": "Landing page showing curated hotel and destination recommendations. Page displays: (1) horizontal carousel of beach/coastal destinations with distances listed (Mamaia Nord, Mamaia, Constanța, Eforie Nord, Sulina, Neptun); (2) section titled 'Cazati-vă la proprietățile noastre de top' (Stay at our top properties) with 4 hotel cards showing images, ratings, location, review counts, and pricing. Notable pricing elements: two cards display struck-through original prices (453 lei crossed out showing 448 lei; 1.016 lei crossed out showing 762 lei). Third card shows 'Fabulos' rating badge. All cards include heart-shaped wishlist buttons and 'Genius' loyalty program badges.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Reference Pricing",
+          "confidence": "high",
+          "reasoning": "Two hotel cards display struck-through original prices next to discounted prices (453→448 lei and 1.016→762 lei), creating false impression of significant savings without evidence these original prices were genuinely charged."
+        },
+        {
+          "DP_name": "Visual Prominence",
+          "confidence": "medium",
+          "reasoning": "Hotel cards with struck-through prices are given equal visual prominence to those without discounts. The discounted pricing is displayed in larger, darker text than standard pricing, drawing attention toward the 'savings' narrative."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Pressured Selling",
+          "confidence": "medium",
+          "reasoning": "The curated selection of 'top properties' with pre-filtered ratings and reviews may represent algorithmic prioritization of higher-margin bookings rather than objective quality ranking, steering users toward platform-favorable choices."
+        },
+        {
+          "DP_name": "Customisation",
+          "confidence": "low",
+          "reasoning": "The page appears to show personalized destination and hotel recommendations based on user profile data, though without seeing the browsing history or account settings, it's unclear if this is based on declared preferences or behavioral tracking."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "3.png",
+    "image_id": 3,
+    "url": "https://www.booking.com/index.ro.html?aid=2369661&pagename=ro-ro-booking-desktop&label=msn-B7x56xrVTCNcWVmBvA7CCw-80608133315310%3Atikwd-80608308432181%3Aloc-224%3Aneo%3Amte%3Alp303083%3Adec%3Acid518941230%3Aagid1289728439119883&utm_campaign=Romanian_Romania+RO+RO&utm_medium=cpc&utm_source=bing&utm_term=B7x56xrVTCNcWVmBvA7CCw&msclkid=7ff6fba6775c1a82d1c3918ed89a8e81&utm_content=Booking+-+Desktop&chal_t=1781051345741&force_referer=https%3A%2F%2Fwww.bing.com%2F&auth_success=1",
+    "trigger": null,
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "Travel booking website (Booking.com)",
+      "description": "Landing page for a travel booking platform in Romanian language. Page displays hero content promoting flight deals with search form for accommodation (Sejururi/Accommodations selected). Header shows user account with 'Bunaciu Stefania' logged in as Genius Level 1. Navigation includes Flights, Hotels, Car Rentals, Attractions, and Airport Taxis. Search interface has fields for location, check-in/check-out dates, and guest count (2 adults, 0 children, 1 room specified). Two unchecked checkboxes visible below search form. Prominent blue 'Căutare' (Search) button on right side of search bar.",
+      "dark_patterns_found": false,
+      "detections": [],
+      "suspicions": [
+        {
+          "DP_name": "Bad Defaults / Preselection",
+          "confidence": "low",
+          "reasoning": "Two checkboxes below search form are visible but unchecked ('Călătoresc în interes de serviciu' - traveling on business; 'Adaugați zboruri la căutarea mea' - add flights to my search). Cannot confirm if either defaults to checked without interaction, but positioning warrants later verification of preselection behavior."
+        },
+        {
+          "DP_name": "Sneak into Basket",
+          "confidence": "low",
+          "reasoning": "Two optional checkboxes present below search form. If either is preselected by default on subsequent searches, this could constitute adding items/services without explicit consent. Requires interaction to confirm."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "4.png",
+    "image_id": 4,
+    "url": "https://www.booking.com/searchresults.ro.html?ss=Cluj-Napoca%2C+Rom%C3%A2nia&efdco=1&label=msn-B7x56xrVTCNcWVmBvA7CCw-80608133315310%3Atikwd-80608308432181%3Aloc-224%3Aneo%3Amte%3Alp303083%3Adec%3Acid518941230%3Aagid1289728439119883&aid=2369661&lang=ro&sb=1&src_elem=sb&src=index&dest_id=-1156174&dest_type=city&group_adults=2&no_rooms=1&group_children=0",
+    "trigger": {
+      "type": "click",
+      "text": "M20 Studios\nSe deschide în fereastră nouă\nCluj-NapocaArată pe hartăla 0,6 km de centru\nM20 Studios s"
+    },
+    "ground_truth": ["Conflicting Information", "Activity Message"],
+    "model_response": {
+      "platform_type": "Booking/travel accommodation website (Booking.com)",
+      "description": "Search results page for accommodations in Cluj-Napoca, Romania. User clicked on 'M20 Studios' listing. Page shows 1,083 available accommodations with filtering options on left sidebar, search parameters at top (location, dates, 2 adults, 0 children, 1 room), and individual property listings displayed with ratings, images, descriptions, and booking buttons. Notable UI elements: informational banner about commission affecting property ratings, view toggle (List/Grid), sorting dropdown, property cards with heart icons for favorites, and blue 'Selectați date' (Select dates) booking buttons.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Conflicting Information",
+          "confidence": "high",
+          "reasoning": "The informational banner states that commission 'pot afecta pozitiile in clasament' (can affect rankings), creating ambiguity about whether rankings reflect quality or payment. This directly contradicts user expectations that ratings represent unbiased guest evaluations."
+        },
+        {
+          "DP_name": "Activity Message",
+          "confidence": "medium",
+          "reasoning": "Property cards display evaluation counts ('1,026 evaluări', '2,039 evaluări') which invoke social proof and bandwagon effect, presenting popularity as implicit quality endorsement without disclosing whether evaluations reflect current or historical guest experiences."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Drip Pricing / Hidden Costs",
+          "confidence": "medium",
+          "reasoning": "Booking buttons ('Selectați date') do not display total pricing on search results. User must navigate to property detail page to see full cost breakdown, making price comparison difficult across 1,083 listings."
+        },
+        {
+          "DP_name": "Price Comparison Prevention",
+          "confidence": "medium",
+          "reasoning": "Properties are displayed in single-column list view without side-by-side pricing display. No visible price column makes price comparison across multiple properties labor-intensive, potentially nudging users toward familiar properties rather than informed choice."
+        },
+        {
+          "DP_name": "Forced Registration",
+          "confidence": "low",
+          "reasoning": "User is logged in ('Bunaciu Stefania' visible at top), but unclear if booking requires account creation for non-registered users. Need to observe checkout flow to confirm whether registration can be bypassed."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "5.png",
+    "image_id": 5,
+    "url": "https://www.booking.com/hotel/ro/garsoniera-bizet.ro.html?aid=2369661&label=msn-B7x56xrVTCNcWVmBvA7CCw-80608133315310%3Atikwd-80608308432181%3Aloc-224%3Aneo%3Amte%3Alp303083%3Adec%3Acid518941230%3Aagid1289728439119883&sid=e15a2bc96c2251566c071c248d16167e&dest_id=-1156174&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=1&hpos=1&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&srepoch=1781051681&srpvid=faf303f3bb1a01b5&type=total&ucfs=1&",
+    "trigger": null,
+    "ground_truth": ["Visual Prominence"],
+    "model_response": {
+      "platform_type": "Booking/Accommodation website (short-term rental or hotel booking)",
+      "description": "Product page for a studio apartment (M20 Studios) located in Cluj-Napoca, Romania. Page displays amenities (WiFi, cameras, private bathroom, kitchen, shower, TV, cable), property description, location details with 9.5 rating, booking section with 'Rezervați acum' (Book Now) button, and availability/pricing information. The page is in Romanian language.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "False Hierarchy",
+          "confidence": "high",
+          "reasoning": "The blue 'Rezervați acum' (Book Now) button is prominently sized and colored, while the 'Salvați proprietatea' (Save property) button below it is outlined and de-emphasized. The primary action benefits the platform, while the secondary user-preference action is visually deprioritized."
+        },
+        {
+          "DP_name": "Bad Defaults / Preselection",
+          "confidence": "medium",
+          "reasoning": "The booking form shows '2 adulți · 0 copii · 1 cameră' (2 adults, 0 children, 1 room) as pre-filled values. Without seeing the selection process, these appear to be default settings that may not reflect the user's actual intent and could lead to incorrect booking parameters."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Drip Pricing / Hidden Costs",
+          "confidence": "high",
+          "reasoning": "No total price, nightly rate, or fee breakdown is visible on this product page. The 'Disponibilitate' (Availability) section shows date/guest fields but no pricing information, suggesting costs may be revealed only at later checkout stages."
+        },
+        {
+          "DP_name": "Forced Registration",
+          "confidence": "medium",
+          "reasoning": "The 'Rezervați acum' button is present but unclear whether it requires account creation. Typical booking sites gate checkout behind registration; need to observe if clicking proceeds without account setup."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "6.png",
+    "image_id": 6,
+    "url": "https://www.booking.com/hotel/ro/garsoniera-bizet.ro.html?aid=2369661&label=msn-B7x56xrVTCNcWVmBvA7CCw-80608133315310%3Atikwd-80608308432181%3Aloc-224%3Aneo%3Amte%3Alp303083%3Adec%3Acid518941230%3Aagid1289728439119883&sid=e15a2bc96c2251566c071c248d16167e&dest_id=-1156174&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=1&hpos=1&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&srepoch=1781051681&srpvid=faf303f3bb1a01b5&type=total&ucfs=1&",
+    "trigger": null,
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "Booking/Travel website (accommodation review page)",
+      "description": "This is a guest reviews page for an accommodation listing. The page displays aggregate ratings by category (Personal: 9.3, Comfort: 9.2, WiFi: 9.5, Facilities: 9.1, etc.), filterable review themes, and individual guest testimonials with ratings. The layout is typical of hospitality booking platforms. A blue 'Vedeti disponibilităţile' (View availability) call-to-action button is prominently positioned in the top right corner.",
+      "dark_patterns_found": false,
+      "detections": ["Endorsements and Testimonials", "Activity Message"],
+      "suspicions": [
+        {
+          "DP_name": "Endorsements and Testimonials",
+          "confidence": "low",
+          "reasoning": "Reviews displayed include user testimonials with names and locations. However, no evidence suggests fabrication or bias on this single screen. Verification of review authenticity would require accessing reviewer profiles or checking for verification mechanisms not visible here."
+        },
+        {
+          "DP_name": "Activity Message",
+          "confidence": "low",
+          "reasoning": "The page shows a review count ('1.027 evaluări') which could serve as social proof. However, this is transparently presented as factual information rather than manipulative framing, making this low confidence at this stage."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "7.png",
+    "image_id": 7,
+    "url": "https://www.booking.com/hotel/ro/garsoniera-bizet.ro.html?aid=2369661&label=msn-B7x56xrVTCNcWVmBvA7CCw-80608133315310%3Atikwd-80608308432181%3Aloc-224%3Aneo%3Amte%3Alp303083%3Adec%3Acid518941230%3Aagid1289728439119883&sid=e15a2bc96c2251566c071c248d16167e&dest_id=-1156174&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=1&hpos=1&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&srepoch=1781051681&srpvid=faf303f3bb1a01b5&type=total&ucfs=1&",
+    "trigger": null,
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "Location/travel guide website (likely Google Maps or similar service)",
+      "description": "Page displays nearby attractions, restaurants, and amenities organized by category (Culture & History, Art, Buildings & Landmarks, etc.) for a location in Cluj, Romania. Categories include Culture, Restaurants & Cafes, Natural Views, Public Transport, and Airports. Blue 'View Availability' button visible in top right. Distance measurements shown for each item.",
+      "dark_patterns_found": false,
+      "detections": [],
+      "suspicions": []
+    }
+  },
+  {
+    "image_name": "8.png",
+    "image_id": 8,
+    "url": "https://www.booking.com/hotel/ro/garsoniera-bizet.ro.html?aid=2369661&label=msn-B7x56xrVTCNcWVmBvA7CCw-80608133315310%3Atikwd-80608308432181%3Aloc-224%3Aneo%3Amte%3Alp303083%3Adec%3Acid518941230%3Aagid1289728439119883&sid=e15a2bc96c2251566c071c248d16167e&dest_id=-1156174&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=1&hpos=1&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&srepoch=1781051681&srpvid=faf303f3bb1a01b5&type=total&ucfs=1&",
+    "trigger": null,
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "Booking/Accommodation Website",
+      "description": "Property details page for M20 Studios accommodation in Cluj-Napoca, Romania. Page displays important information for guests, legal details, and FAQs. Content is in Romanian. Blue 'Vedeti disponibilitatea' (View Availability) button in top right. Page contains expandable FAQ sections at bottom.",
+      "dark_patterns_found": false,
+      "detections": [],
+      "suspicions": [
+        {
+          "DP_name": "Hidden Information",
+          "confidence": "low",
+          "reasoning": "Legal information section contains a blue hyperlink 'Vedeti detaliile companiei' (View company details) that appears to hide additional company information behind a separate action rather than displaying it inline."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "9.png",
+    "image_id": 9,
+    "url": "https://www.booking.com/index.ro.html?label=msn-B7x56xrVTCNcWVmBvA7CCw-80608133315310%3Atikwd-80608308432181%3Aloc-224%3Aneo%3Amte%3Alp303083%3Adec%3Acid518941230%3Aagid1289728439119883&sid=ddece3e283299dc17a551e3399a69191&aid=2369661",
+    "trigger": {
+      "type": "click",
+      "text": "Bunaciu Stefania\nGenius Nivelul 1"
+    },
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "Booking.com - Online travel booking platform",
+      "description": "Landing/home page of Booking.com in Romanian. User clicked on account profile name (Bunaciu Stefania) in top right, which opened an account dropdown menu. The menu shows account-related options including 'Contul meu' (My Account), 'Rezervări și călătorii' (Reservations and Trips), loyalty program, rewards, reviews, preferences, and 'Deconectare' (Logout). Below the menu, the main page displays a hero section with promotional text about 'Economii semnificative cu Oferta noastră de vară' (Significant savings with our summer offer), a search bar with orange border for booking accommodations, checkboxes for service preferences, and a 'Vă mai interesează?' (What else interests you?) section showing a personalized recommendation.",
+      "dark_patterns_found": false,
+      "detections": [],
+      "suspicions": [
+        {
+          "DP_name": "Customisation",
+          "confidence": "low",
+          "reasoning": "The 'Vă mai interesează?' section displays personalized recommendations ('Pret pentru 10 iun. – 11 iun., 2 persoane') based on user data. While this could be legitimate personalization, it warrants monitoring to determine if recommendations are tailored to vulnerability rather than genuine user interest."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "10.png",
+    "image_id": 10,
+    "url": "https://secure.booking.com/myaccount.ro.html?label=msn-B7x56xrVTCNcWVmBvA7CCw-80608133315310%3Atikwd-80608308432181%3Aloc-224%3Aneo%3Amte%3Alp303083%3Adec%3Acid518941230%3Aagid1289728439119883&sid=ddece3e283299dc17a551e3399a69191&aid=2369661",
+    "trigger": {
+      "type": "click",
+      "text": "Contul meu"
+    },
+    "ground_truth": ["Visual Prominence"],
+    "model_response": {
+      "platform_type": "Travel/Booking website (Booking.com) - Account/Profile page",
+      "description": "User account dashboard displaying Genius loyalty program status and benefits. Page shows user greeting, loyalty tier status (Level 1), available rewards (3 Genius benefits with icons and descriptions), upcoming tier progression opportunity, current credit/voucher balance, app promotion section, and price alert feature. All content in Romanian language. Page is well-structured with clear visual hierarchy. The 'Descărcați aplicația' (Download app) button is prominently displayed in blue.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Visual Prominence",
+          "confidence": "high",
+          "reasoning": "The 'Descărcați aplicația' button is prominently positioned, large, and bright blue, drawing immediate attention to app download promotion. This prominence exceeds the visual weight given to core account management functions, directing focus toward platform-favored mobile app adoption rather than user's primary goal."
+        },
+        {
+          "DP_name": "Pressured Selling",
+          "confidence": "medium",
+          "reasoning": "Right sidebar emphasizes tier progression ('Mai aveti nevoie de 5 rezervări' - 'You need 5 more reservations') and displays empty voucher balance prominently. This design steers users toward making more bookings to progress rather than presenting tier information neutrally."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Forced Registration",
+          "confidence": "low",
+          "reasoning": "Page displays rewards locked behind loyalty tier progression. Requires further investigation to confirm whether core booking features require tier status or if rewards are artificially gated."
+        },
+        {
+          "DP_name": "Information without Context",
+          "confidence": "medium",
+          "reasoning": "Right-side panel prominently displays 'Niciun credit sau voucher momentan' (No credit or voucher currently). Unclear whether this relates to earned rewards, promotional offers, or purchase requirements. Requires examining how users acquire vouchers to assess whether this information is contextually placed."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "11.png",
+    "image_id": 11,
+    "url": "https://secure.booking.com/myaccount.ro.html?label=msn-B7x56xrVTCNcWVmBvA7CCw-80608133315310%3Atikwd-80608308432181%3Aloc-224%3Aneo%3Amte%3Alp303083%3Adec%3Acid518941230%3Aagid1289728439119883&sid=ddece3e283299dc17a551e3399a69191&aid=2369661",
+    "trigger": null,
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "E-commerce / Financial Services Platform (Account Settings Page)",
+      "description": "This is an account settings or profile management page for a Romanian-language platform. The page displays six main sections in a grid layout: 'Informatii despre plată' (Payment Information), 'Administrare cont' (Account Management), 'Preferințe' (Preferences), 'Activitate de călătorie' (Travel Activity), 'Ajutor și suport' (Help and Support), and 'Juridic și confidențialitate' (Legal and Confidentiality). Each section contains multiple clickable menu items with right-facing chevron icons indicating further navigation. The layout is clean and organized with clear hierarchical grouping.",
+      "dark_patterns_found": false,
+      "detections": [],
+      "suspicions": [
+        {
+          "DP_name": "Privacy Maze",
+          "confidence": "medium",
+          "reasoning": "Privacy-related controls ('Confidențialitate și managementul datelor', 'Îndrumări privind conținutul') are placed in a separate 'Legal and Confidentiality' section rather than grouped with account management settings, potentially making privacy controls less discoverable than they should be."
+        },
+        {
+          "DP_name": "Immortal Accounts",
+          "confidence": "low",
+          "reasoning": "No account deletion or deactivation option is visible on this settings overview page. Cannot confirm if deletion exists elsewhere or if the platform makes account removal difficult without navigating further."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "12.png",
+    "image_id": 12,
+    "url": "https://account.booking.com/mysettings/security?label=mkt123sc-476c8805-8020-4f38-a7a8-d2e5888c6645&sid=ddece3e283299dc17a551e3399a69191&aid=304142",
+    "trigger": {
+      "type": "click",
+      "text": "Security settings"
+    },
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "Booking/travel e-commerce website",
+      "description": "Security settings page within user account management. The page displays five security-related options in a tabular layout: Passkeys, Two-factor authentication, Active sessions, and Delete account. Each option has a brief description and an action button (Set up, Sign out, or Delete account). The page is accessible via breadcrumb navigation from 'My account'. The left sidebar contains navigation options including Personal details, Security settings (currently selected), Other travelers, Customization preferences, Payment methods, and Privacy and data management.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Hidden Information",
+          "confidence": "medium",
+          "reasoning": "The 'Delete account' section uses low-contrast, smaller grey text to describe permanent deletion, while the action button is presented in prominent blue. The description is brief and downplays the irreversible nature of account deletion."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Forced Grace Period",
+          "confidence": "medium",
+          "reasoning": "The 'Delete account' option is visible and clickable, but no information about mandatory waiting periods or grace periods is disclosed on this screen. Whether the deletion is immediate or delayed cannot be determined until the user clicks the button."
+        },
+        {
+          "DP_name": "Immortal Accounts",
+          "confidence": "low",
+          "reasoning": "A 'Delete account' button is prominently visible with a direct action path, which suggests account deletion may be available. However, whether the deletion is truly permanent or merely deactivative, and whether hidden obstacles exist in the subsequent flow, requires further investigation."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "13.png",
+    "image_id": 13,
+    "url": "https://account.booking.com/mysettings/security?label=mkt123sc-476c8805-8020-4f38-a7a8-d2e5888c6645&sid=ddece3e283299dc17a551e3399a69191&aid=304142",
+    "trigger": {
+      "type": "click",
+      "text": "Delete account"
+    },
+    "ground_truth": ["Trick Questions", "Persuasive Language"],
+    "model_response": {
+      "platform_type": "Travel booking platform (Booking.com)",
+      "description": "Account settings page showing the 'Delete account' section. User clicked 'Delete account' and arrived at a page with a mandatory satisfaction survey consisting of three radio button options explaining reasons for deletion. A greyed-out 'Delete account' button appears at the bottom right. The page includes explanatory text for each option, with the first option offering an alternative (email unsubscription), the second offering an alternative (email change), and the third explaining consequences of deletion with links to data subject rights and privacy policy.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Trick Questions",
+          "confidence": "high",
+          "reasoning": "The deletion flow presents radio button options framed as reasons for deletion rather than straightforward confirmation. User must select a reason to proceed, creating ambiguity about whether selecting an option commits them to deletion or merely explains their motivation."
+        },
+        {
+          "DP_name": "False Hierarchy",
+          "confidence": "high",
+          "reasoning": "The 'Delete account' button at bottom right is greyed out and visually de-emphasized, appearing inactive or subordinate. Meanwhile, the cancellation option 'Cancel' at top right is presented in blue, creating visual prominence for the user-unfavorable action."
+        },
+        {
+          "DP_name": "Persuasive Language",
+          "confidence": "high",
+          "reasoning": "Each radio option includes persuasive counter-messaging: first option suggests unsubscribing instead, second offers email-change as faster alternative, third warns of data loss. These frame alternatives as preferable to deletion, emotionally steering users away from their stated goal."
+        },
+        {
+          "DP_name": "Hidden Information",
+          "confidence": "medium",
+          "reasoning": "Critical information about data deletion consequences is embedded within the third radio option's descriptive text rather than being prominently displayed. The consequences (loss of reservation data, favorites, Genius status) are only visible if user reads the fine-print explanation."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Forced Grace Period",
+          "confidence": "medium",
+          "reasoning": "Page does not clearly state whether deletion is immediate or subject to a waiting period. User must complete radio selection and likely subsequent steps to discover if a mandatory grace period applies before account is permanently deleted."
+        },
+        {
+          "DP_name": "Dead End",
+          "confidence": "medium",
+          "reasoning": "The greyed-out delete button suggests the page may not allow progression without selecting a reason. If no selection unlocks the button, this could constitute a dead end preventing account deletion without justification."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "14.png",
+    "image_id": 14,
+    "url": "https://account.booking.com/mysettings/security?label=mkt123sc-476c8805-8020-4f38-a7a8-d2e5888c6645&sid=ddece3e283299dc17a551e3399a69191&aid=304142",
+    "trigger": {
+      "type": "click",
+      "text": "Delete account"
+    },
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "Travel booking website (Booking.com)",
+      "description": "Account settings page showing security options including passkeys, two-factor authentication, active sessions management, and account deletion. The user has clicked 'Delete account' and is now viewing a verification step where they must enter a 6-digit code sent to their email (steffbunaciu488@gmail.com) before proceeding to delete their account. A countdown timer shows 59 seconds remaining to request another code if needed. The delete account button at bottom right is grayed out and disabled until verification is complete.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Forced Grace Period",
+          "confidence": "medium",
+          "reasoning": "Account deletion requires email verification via time-limited code (59-second countdown visible), introducing friction and delay into the deletion process. This mandatory verification step creates an opportunity for users to abandon the action or reconsider, which delays permanent account removal."
+        },
+        {
+          "DP_name": "Bad Defaults / Preselection",
+          "confidence": "medium",
+          "reasoning": "The 'Delete account' button is visually de-emphasized and grayed out until verification is complete, creating visual hierarchy that discourages completion of the deletion action by rendering it inactive and less prominent than other options on the page."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Immortal Accounts",
+          "confidence": "medium",
+          "reasoning": "User is being redirected through verification steps to delete their account. Need to observe whether deletion actually completes after verification, or whether additional barriers, confirmation steps, or grace periods appear, preventing true permanent account removal."
+        },
+        {
+          "DP_name": "Dead End",
+          "confidence": "low",
+          "reasoning": "The verification code entry form with 6 input boxes is present and functional, but need to confirm that submitting the code leads to actual account deletion completion, not a dead-end page with no actionable path forward."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "15.png",
+    "image_id": 15,
+    "url": "https://account.booking.com/mysettings/security?label=mkt123sc-476c8805-8020-4f38-a7a8-d2e5888c6645&sid=ddece3e283299dc17a551e3399a69191&aid=304142",
+    "trigger": {
+      "type": "click",
+      "text": "Delete account"
+    },
+    "ground_truth": ["Forced Grace Period"],
+    "model_response": {
+      "platform_type": "Travel booking website (Booking.com)",
+      "description": "Account security settings page with a modal dialog confirming account deletion request. The modal states 'You've requested to delete your account' with message 'It may take a few minutes for this change to be processed' and a blue 'Back to home screen' button. The underlying page shows security settings menu with 'Delete account' section visible. User clicked delete account to trigger this modal.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Forced Grace Period",
+          "confidence": "high",
+          "reasoning": "Modal confirms deletion request but states 'It may take a few minutes for this change to be processed' without disclosing a mandatory waiting period, terms, or whether logging back in could cancel the deletion—information critical to the user's decision withheld until after confirmation."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Immortal Accounts",
+          "confidence": "medium",
+          "reasoning": "Modal appears after user clicked 'Delete account' but only confirms the request without immediate deletion. Need to verify on follow-up pages whether account actually deletes or becomes merely 'deactivated' while retaining data."
+        }
+      ]
+    }
+  }
+]

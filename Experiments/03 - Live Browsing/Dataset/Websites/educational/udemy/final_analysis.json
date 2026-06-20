@@ -1,0 +1,153 @@
+{
+  "timestamp": 1781051272185,
+  "platform_type": "Educational subscription e-learning platform (Udemy)",
+  "dark_patterns": [
+    {
+      "step": "1.png",
+      "DP_name": "Trick Questions",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Cookie consent banner uses confusing affirmative phrasing ('By clicking OK, you agree to...') that masks broad data practices and inverts user expectations about minimal acceptance."
+    },
+    {
+      "step": "1.png",
+      "DP_name": "False Hierarchy",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Cookie banner's 'OK' button styled prominently in white with high contrast, positioned to encourage acceptance over rejection through visual weight and default positioning conventions."
+    },
+    {
+      "step": "1.png",
+      "DP_name": "Limited Time Message",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Header banner states '4 days left!' with 'Sale ends June 14', creating artificial urgency pressuring immediate subscription purchase without adequate reflection."
+    },
+    {
+      "step": "1.png",
+      "DP_name": "Fear of Missing Out",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Combination of countdown ('4 days left!'), scarcity framing ('Sale ends June 14'), and discount messaging ('Save 25%') exploits FOMO to pressure immediate purchase decision."
+    },
+    {
+      "step": "1.png",
+      "DP_name": "Hidden Information",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Auto-renewal terms and cookie implications rendered in small, low-contrast text with 'View Privacy Policy' de-emphasized as hyperlink, making it unlikely users understand implications before accepting."
+    },
+    {
+      "step": "4.png",
+      "DP_name": "Countdown Timer",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Banner states '4 days left!' combined with discount offer, pressuring immediate purchase without adequate deliberation."
+    },
+    {
+      "step": "4.png",
+      "DP_name": "Limited Time Message",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Multiple urgency cues: '4 days left' banner and small print 'only valid on June 8-14, 2026' reinforce time pressure to drive immediate conversion."
+    },
+    {
+      "step": "4.png",
+      "DP_name": "Hidden Information",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Critical auto-renewal terms ('Subscription auto-renews at then-applicable regular yearly pricing after first year unless canceled') relegated to small, de-emphasized gray text below CTA button."
+    },
+    {
+      "step": "4.png",
+      "DP_name": "Forced Continuity",
+      "type": "D",
+      "confidence": "high",
+      "reasoning": "Auto-renewal clause disclosed in fine print on sign-up page. Actual billing practices and reminder mechanisms must be verified to confirm subscription automatically renews without prominent pre-billing warning."
+    },
+    {
+      "step": "5.png",
+      "DP_name": "Reference Pricing",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Subscription price displays struck-through original price (RON 50.00) alongside discounted price (RON 37.50). Without verifying historical pricing data, reference price appears inflated to exaggerate discount impression."
+    },
+    {
+      "step": "5.png",
+      "DP_name": "Limited Time Message",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Banner at top states '4 days left!' with underlined 'Save 25%' offer, creating artificial urgency to pressure immediate subscription."
+    },
+    {
+      "step": "5.png",
+      "DP_name": "False Hierarchy",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Subscription option (purple button, prominent placement, higher visual weight) positioned above individual course purchase option (radio button, minimal emphasis), steering users toward more profitable subscription."
+    },
+    {
+      "step": "5.png",
+      "DP_name": "Fear of Missing Out",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Countdown timer ('4 days left!') combined with scarcity framing ('25% savings') exploits FOMO to pressure immediate subscription commitment without adequate reflection."
+    },
+    {
+      "step": "6.png",
+      "DP_name": "Reference Pricing",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Struck-through price 'RON 50.00' displayed alongside 'RON 37.50/month' creates impression of significant discount without evidence the reference price was genuine or recently charged."
+    },
+    {
+      "step": "6.png",
+      "DP_name": "False Hierarchy",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Subscription option in large purple 'Start subscription' button positioned above individual purchase option. Subscription benefits platform through recurring revenue and receives visual prominence via size, color, and button styling."
+    },
+    {
+      "step": "6.png",
+      "DP_name": "Activity Message",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "Header displays '74,540 students' enrolled in course. Creates bandwagon effect suggesting popularity and social proof, potentially exaggerating or including inactive students."
+    },
+    {
+      "step": "7.png",
+      "DP_name": "Forced Grace Period",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Account closure page explicitly discloses mandatory 14-day waiting period before permanent deletion, during which user must contact privacy@udemy.com to cancel the request. Grace period terms stated on deletion screen itself."
+    },
+    {
+      "step": "7.png",
+      "DP_name": "Persuasive Language",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "Warning text uses emotionally charged language ('Warning:', 'will lose access...forever', 'even if you choose to create a new account') to emphasize negative consequences and discourage account closure."
+    },
+    {
+      "step": "8.png",
+      "DP_name": "Dead End",
+      "type": "D",
+      "confidence": "high",
+      "reasoning": "User clicked 'Close account' but arrived at promotional landing page with no actionable path to complete account deletion. Navigation provides no return link to closure process, confirming dead end misdirection."
+    },
+    {
+      "step": "8.png",
+      "DP_name": "Reduced Friction",
+      "type": "D",
+      "confidence": "high",
+      "reasoning": "Sign-up flow is frictionless (steps 1-3: email signup to subscription landing), but account closure is obstructed: user attempting exit is redirected away from deletion interface to sales-focused homepage. Platform deliberately lowers friction for account creation while raising friction for account deletion."
+    },
+    {
+      "step": "8.png",
+      "DP_name": "Limited Time Message",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Homepage displays '4 days left!' countdown with 'Save 25%' offer, creating artificial urgency. Particularly egregious when displayed immediately after user initiated account closure, suggesting retargeting."
+    }
+  ]
+}

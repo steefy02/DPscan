@@ -1,0 +1,153 @@
+{
+  "timestamp": 1781054482545,
+  "platform_type": "Social Media / Professional Networking (LinkedIn)",
+  "dark_patterns": [
+    {
+      "step": "2.png",
+      "DP_name": "Pressured Selling",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Premium upgrade modal uses personalized greeting ('Stefania'), checkmarked benefits, social proof testimonials, and prominent orange button to nudge users toward premium subscription for Sales Navigator tool presented as free trial."
+    },
+    {
+      "step": "2.png",
+      "DP_name": "Positive or Negative Framing",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Modal frames Premium as enabling success ('close more transactions') with positive language and visual checkmarks, while close option receives minimal weight, making upgrade emotionally desirable."
+    },
+    {
+      "step": "2.png",
+      "DP_name": "Parasocial Pressure",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "Testimonial from named users with profile images creates social proof, exploiting user's relationship with network to encourage premium upgrade."
+    },
+    {
+      "step": "2.png",
+      "DP_name": "Forced Continuity",
+      "type": "D",
+      "confidence": "medium",
+      "reasoning": "Modal offers '0 lei' free trial with fine print indicating automatic charging after 1-month trial period. No evidence in flow of clear pre-charge reminders, suggesting users may be charged without adequate warning."
+    },
+    {
+      "step": "3.png",
+      "DP_name": "False Hierarchy",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "On network invitation page, 'Acceptati' button is styled in prominent blue with rounded corners while 'Ignora' button uses plain text, creating visual hierarchy that steers users toward accepting invitations."
+    },
+    {
+      "step": "4.png",
+      "DP_name": "Disguised Ads",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "ISMS.online and GitHub sponsored posts are marked with small 'Promovat' label but styled identically to organic feed content using same card layout, typography, and engagement metrics, making commercial intent difficult to distinguish."
+    },
+    {
+      "step": "4.png",
+      "DP_name": "Visual Prominence",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "Right sidebar job promotion card for Klintensiv uses larger imagery and prominent button, drawing visual attention away from organic profile content through superior size and contrast."
+    },
+    {
+      "step": "4.png",
+      "DP_name": "Activity Message",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "ISMS.online post displays engagement metrics (29 reactions, 4 comments, 7 shares) prominently to create impression of popularity and social validation, exploiting bandwagon effect."
+    },
+    {
+      "step": "1.png",
+      "DP_name": "Visual Prominence",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "'Puzzle-urile de azi' section is prominently positioned on right sidebar with colorful game icons and large typography, drawing attention away from core LinkedIn professional content toward entertainment games."
+    },
+    {
+      "step": "1.png",
+      "DP_name": "Activity Message",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "Trending section displays engagement metrics like '2 contacte au jucat' with timestamps, leveraging social proof to encourage puzzle participation."
+    },
+    {
+      "step": "5.png",
+      "DP_name": "Visual Prominence",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "'Obțineți o verificare' button is prominently displayed in blue at top of settings page, drawing attention away from actual account preference settings that should be primary focus."
+    },
+    {
+      "step": "5.png",
+      "DP_name": "Pressured Selling",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "Free verification banner positioned at top of settings page nudges users toward verification service, framed as beneficial for building trust despite being optional feature."
+    },
+    {
+      "step": "6.png",
+      "DP_name": "Privacy Maze",
+      "type": "D",
+      "confidence": "high",
+      "reasoning": "Privacy-related options scattered across multiple nested menu sections ('Confidențialitatea datelor', 'Parteneri și servicii', 'Gestionare cont') requiring navigation through multiple pages to locate and adjust all privacy controls comprehensively."
+    },
+    {
+      "step": "6.png",
+      "DP_name": "Information without Context",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "'Reinercați Premium gratuit' appears in Subscriptions section without context about deactivation cause or reactivation terms, positioned to encourage re-engagement without transparent explanation."
+    },
+    {
+      "step": "6.png",
+      "DP_name": "Immortal Accounts",
+      "type": "D",
+      "confidence": "medium",
+      "reasoning": "Account deletion option buried under 'Gestionare cont' as nested menu item. Step 7 reveals closure page warns of data loss but does not explicitly state permanent deletion, suggesting data retention occurs."
+    },
+    {
+      "step": "7.png",
+      "DP_name": "Persuasive Language",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "Account closure page softens deletion request with emotional framing 'Stefania, ne pare rău că plecați' (we're sorry to see you go), using emotional language to discourage closure rather than neutral information."
+    },
+    {
+      "step": "8.png",
+      "DP_name": "Bad Defaults / Preselection",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Two privacy settings visible as 'Activat' by default: 'Cercetare de politici și academică' and 'Date pentru îmbunătățirea AI generativă', enabling data sharing without explicit prior user consent."
+    },
+    {
+      "step": "8.png",
+      "DP_name": "Privacy Maze",
+      "type": "D",
+      "confidence": "high",
+      "reasoning": "Privacy controls fragmented across multiple settings pages in left sidebar requiring users to navigate between sections to find and adjust all relevant privacy settings comprehensively."
+    },
+    {
+      "step": "9.png",
+      "DP_name": "Bad Defaults / Preselection",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "AI data collection toggle set to 'Activat' (enabled) by default. Users must actively disable toggle to prevent LinkedIn from collecting data for AI training, requiring opt-out action rather than opt-in."
+    },
+    {
+      "step": "9.png",
+      "DP_name": "Hidden Information",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "Critical information about data usage relegated to smaller font below main toggle, with full terms accessed only through 'Aflați mai multe' link, burying important details about data collection scope."
+    },
+    {
+      "step": "1.png",
+      "DP_name": "Addictive Design",
+      "type": "D",
+      "confidence": "medium",
+      "reasoning": "Right sidebar presents multiple casual games (Patches, Zip, Mini Sudoku, Tango) with social engagement indicators and accessibility, combined with visual prominence throughout session, suggesting design to increase session time and engagement."
+    }
+  ]
+}

@@ -1,0 +1,224 @@
+[
+  {
+    "image_name": "1.png",
+    "image_id": 1,
+    "url": "https://www.samsung.com/ro/?msockid=363a7c3d9e466dc72c3e6ae39f3f6c09",
+    "trigger": null,
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "E-commerce (Samsung Electronics)",
+      "description": "Cookie consent modal dialog overlaying Samsung's product landing page. The modal is in Romanian and presents three buttons: 'Configurare' (Configure - outlined style), 'Acceptati toate' (Accept all - prominent dark blue), and 'Refuza toate cookie-urile' (Reject all cookies - prominent dark blue). The modal contains lengthy cookie policy text with two embedded hyperlinks. The 'Accept all' button is visually prominent with solid dark blue background and white text, while the 'Configure' button uses an outlined style with less visual weight.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "False Hierarchy",
+          "confidence": "high",
+          "reasoning": "The 'Acceptati toate' (Accept all) button uses solid dark blue fill with white text, making it visually dominant. The 'Refuza toate cookie-urile' (Reject all) button also uses dark blue but appears secondary. The 'Configurare' (Configure) button uses only an outline style, significantly de-emphasizing the granular control option and making acceptance the path of least resistance."
+        },
+        {
+          "DP_name": "Bad Defaults / Preselection",
+          "confidence": "medium",
+          "reasoning": "The modal structure and visual hierarchy imply that 'Accept all' is the default intended path. The refusal option exists but requires equal cognitive effort to locate as acceptance, while configuration (which would allow selective consent) is rendered least prominent, steering users toward blanket acceptance."
+        }
+      ],
+      "suspicions": []
+    }
+  },
+  {
+    "image_name": "2.png",
+    "image_id": 2,
+    "url": "https://www.samsung.com/ro/?msockid=363a7c3d9e466dc72c3e6ae39f3f6c09",
+    "trigger": {
+      "type": "click",
+      "text": "Refuza toate cookie-urile"
+    },
+    "ground_truth": ["Reference Pricing", "Customisation"],
+    "model_response": {
+      "platform_type": "E-commerce (Electronics Retailer)",
+      "description": "Samsung electronics homepage showing recommended products with a grid layout. Page displays 5 product tiles (TV, washing machine, smartphone, smartwatch, and partially visible product) with product images, names, pricing in Romanian currency (lei), and energy efficiency ratings. Header contains Samsung logo, search, cart, account, and menu icons. Notable context: User arrived after clicking 'Refuza toate cookie-urile' (Refuse all cookies), suggesting this is the landing page after a cookie consent interaction.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Reference Pricing",
+          "confidence": "high",
+          "reasoning": "Multiple products display struck-through reference prices (PR prefix) below current prices: TV shows 30,999 lei crossed out with 18,999 lei current; washing machine shows 2,799 lei crossed out with 2,299 lei current. This creates false discount impression without verifying whether reference prices were ever genuine."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Customisation",
+          "confidence": "medium",
+          "reasoning": "Products displayed under 'Recomandat pentru tine' (Recommended for you) heading suggests personalised recommendations. Without viewing account history or browsing patterns, cannot confirm if these are genuinely tailored or algorithmically optimised for engagement/conversion rather than user intent."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "3.png",
+    "image_id": 3,
+    "url": "https://www.samsung.com/ro/dishwashers/all-dishwashers/?in-stock",
+    "trigger": {
+      "type": "click",
+      "text": "Da"
+    },
+    "ground_truth": ["Reference Pricing", "Visual Prominence"],
+    "model_response": {
+      "platform_type": "E-commerce (appliances/home goods retailer)",
+      "description": "Product listing page showing 7 filtered results for built-in washing machines. Features product cards with images, specifications, pricing, and an overlay promotional panel for 'Bespoke AI' service on the right side. Navigation menu at top, filter controls visible, and sorting dropdown. Products displayed in grid layout with 'Add to cart' buttons.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Reference Pricing",
+          "confidence": "high",
+          "reasoning": "Products display struck-through 'PR' (original price) alongside lower current prices (e.g., '2,849,00 lei' vs 'PR 3,009,00 lei'). This visual framing creates impression of discounts without establishing whether these reference prices were ever genuinely charged or are legitimate comparisons."
+        },
+        {
+          "DP_name": "Visual Prominence",
+          "confidence": "high",
+          "reasoning": "The 'Bespoke AI' overlay panel on the right occupies significant screen real estate with high-contrast black background and large white text, visually dominating the product listing. This draws attention away from the actual product comparison the user came to perform."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Customisation",
+          "confidence": "medium",
+          "reasoning": "The 'Bespoke AI' panel with user avatar suggests personalized product recommendations based on user data. Need to observe whether recommendations are tailored to user vulnerabilities or engagement rather than genuine relevance to search intent."
+        },
+        {
+          "DP_name": "Reduced Friction",
+          "confidence": "medium",
+          "reasoning": "The prominent 'Bespoke AI' overlay may be designed to reduce friction toward clicking promotional content, while actual filtering and comparison (user goals) require more effort. Need to observe interaction patterns across subsequent pages."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "4.png",
+    "image_id": 4,
+    "url": "https://shop.samsung.com/ro/cart",
+    "trigger": {
+      "type": "click",
+      "text": "Adaugă în coș"
+    },
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "E-commerce (Samsung appliance retailer)",
+      "description": "Shopping cart page displaying two items: a washing machine (3,899.00 lei with a 100 lei discount highlighted in blue) and a dishwasher extended warranty service (249.00 lei). Page header prompts login/registration for Samsung Rewards. User can adjust quantities and delete items. A chat widget with a woman's avatar appears in bottom right corner.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Visual Prominence",
+          "confidence": "high",
+          "reasoning": "The blue discount text '(reducere: 100,00 lei)' is prominently displayed next to the washing machine price, drawing attention to a modest discount and potentially obscuring the actual total cost of the cart."
+        },
+        {
+          "DP_name": "Reference Pricing",
+          "confidence": "medium",
+          "reasoning": "The discount display '3.899,00 lei (reducere: 100,00 lei)' presents a struck visual reference to create impression of savings, though the exact original price is not shown on this screen."
+        },
+        {
+          "DP_name": "Sneak into Basket",
+          "confidence": "medium",
+          "reasoning": "The extended warranty service (249.00 lei) appears as a second item in the cart. Without visibility into prior checkout steps, it is unclear whether this was pre-selected or added without explicit user consent, which is typical of this dark pattern."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Forced Registration",
+          "confidence": "medium",
+          "reasoning": "Banner at top states 'Conectează-te sau înregistrează-te pentru a câștiga puncte Samsung Rewards', suggesting account creation is required to earn rewards, though unclear if it blocks cart completion."
+        },
+        {
+          "DP_name": "Drip Pricing / Hidden Costs",
+          "confidence": "medium",
+          "reasoning": "Current page shows item prices but not shipping, taxes, or final total cost. Additional charges may be revealed only at final checkout, which is typical of drip pricing patterns."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "5.png",
+    "image_id": 5,
+    "url": "https://shop.samsung.com/ro/cart",
+    "trigger": null,
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "E-commerce (Samsung store)",
+      "description": "Checkout/order summary page in Romanian language. Displays order total (4,148 lei), breakdown of costs (subtotal, green tax, VAT), discount code input field, Samsung Rewards information, free shipping offer, and a prominent blue 'Finalizează cumpărăturile' (Complete Purchase) button. Page includes terms/conditions links and a chat widget in bottom right.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Hidden Information",
+          "confidence": "high",
+          "reasoning": "Free shipping offer states 'Ai livrare gratuită pentru toate comenzile de peste 550 de lei' but uses fine print and low contrast text. Critical information about the free shipping threshold and exclusion conditions ('cu excepția comenzilor prin intermediul programului Rabla') is buried in small text rather than prominently displayed."
+        },
+        {
+          "DP_name": "Information without Context",
+          "confidence": "medium",
+          "reasoning": "Samsung Rewards messaging and points earning claim appears disconnected from user context. The checkbox-style option 'Câștigi puncte Samsung Rewards cu această comandă' lacks clarity on whether this is opt-in/opt-out and what data sharing implications exist."
+        },
+        {
+          "DP_name": "Complex Language",
+          "confidence": "medium",
+          "reasoning": "Terms reference at bottom uses nested legal terminology ('Prin finalizarea comenzii tale, ești de acord cu Termenii și Condiții...') with multiple linked conditions difficult to parse. Romanian regulatory language obscures actual user obligations."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Drip Pricing / Hidden Costs",
+          "confidence": "medium",
+          "reasoning": "Breakdown shows separate 'Taxă verde' (green tax) and TVA (VAT) as distinct line items. Need to verify if additional fees appear on final confirmation screen or if all costs are now fully disclosed."
+        },
+        {
+          "DP_name": "Privacy Zuckering",
+          "confidence": "medium",
+          "reasoning": "Samsung Rewards enrollment and data sharing terms are presented as opt-in checkbox but framed as beneficial ('Conecteaza-te pentru a câștiga puncte'). Need to verify whether user data is actually required for core checkout or primarily for marketing purposes."
+        },
+        {
+          "DP_name": "Forced Registration",
+          "confidence": "low",
+          "reasoning": "Samsung Rewards encouragement suggests account connection may be required for purchase completion. Verify on next page whether account login is mandatory or optional."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "6.png",
+    "image_id": 6,
+    "url": "https://shop.samsung.com/ro/guestlogin/checkout",
+    "trigger": {
+      "type": "click",
+      "text": "Finalizează cumpărăturile"
+    },
+    "ground_truth": ["Forced Registration", "False Hierarchy"],
+    "model_response": {
+      "platform_type": "E-commerce",
+      "description": "Samsung e-commerce checkout page showing order summary (2 items, 4,148.00 lei) with continuation options. User is presented with three pathways: (1) prominent blue 'Samsung Express' button for logged-in users to earn Samsung Rewards points, (2) 'Conectează-te acum' link for non-registered users, (3) 'SAU' (OR) divider, and (4) greyed-out 'Continuă ca utilizator neînregistrat' button requiring email input. The registered user pathway is visually privileged; the unregistered pathway is de-emphasized and requires additional steps.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "False Hierarchy",
+          "confidence": "high",
+          "reasoning": "The 'Samsung Express' button is prominently styled in bright blue and positioned above alternatives, while the unregistered user option is greyed-out and disabled until email is entered, artificially elevating registration as the preferred path despite both being equally valid options."
+        },
+        {
+          "DP_name": "Forced Registration",
+          "confidence": "medium",
+          "reasoning": "Platform incentivizes account creation by framing Samsung Rewards points as exclusive benefit for logged-in users ('Conecteaza-te acum pentru a castiga puncte Samsung Rewards'), making registration appear necessary to gain value, despite checkout being completable without registration."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Privacy Zuckering",
+          "confidence": "medium",
+          "reasoning": "Both pathways explicitly mention earning 'Samsung Rewards points' as the primary benefit of connecting/registering. Need to verify on following pages whether account registration requests excessive personal data beyond what is necessary for order completion and rewards enrollment."
+        },
+        {
+          "DP_name": "Drip Pricing / Hidden Costs",
+          "confidence": "low",
+          "reasoning": "Current page shows total (4,148.00 lei) but lacks visible breakdown of shipping, taxes, or service fees. Need to observe if additional charges appear on subsequent checkout steps."
+        }
+      ]
+    }
+  }
+]

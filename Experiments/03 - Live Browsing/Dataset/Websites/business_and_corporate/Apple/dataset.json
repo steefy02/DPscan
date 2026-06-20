@@ -1,0 +1,188 @@
+[
+  {
+    "image_name": "1.png",
+    "image_id": 1,
+    "url": "https://www.apple.com/",
+    "trigger": null,
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "E-commerce / Product Landing Page",
+      "description": "Apple's WDC26 (Worldwide Developers Conference) promotional landing page. At the top is a location selector showing 'România' with a 'Continuă' (Continue) button. The page features a dark hero section with WDC26 branding, text promoting new Siri AI features, and two call-to-action buttons: a prominent blue 'Explore the previews' button and a secondary outlined 'Watch the keynote' button. Below are product mockups showing Mac, iPhone, and iPad devices.",
+      "dark_patterns_found": false,
+      "detections": [],
+      "suspicions": [
+        {
+          "DP_name": "Forced Registration",
+          "confidence": "low",
+          "reasoning": "Location selector overlay with 'Continuă' button appears to gate access to content. However, without observing the next page, it is unclear whether registration will be required or if this is merely a region selection flow."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "2.png",
+    "image_id": 2,
+    "url": "https://www.apple.com/",
+    "trigger": null,
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "E-commerce (Apple Store)",
+      "description": "Apple Store product landing page for iPhone lineup. Header displays location selector (România) with checkmark and close button (X). Navigation bar includes Apple logo and product categories (Store, Mac, iPad, iPhone, Watch, Vision, AirPods, TV & Home, Entertainment, Accessories, Support). Main hero section features 'iPhone' heading with 'Meet the latest iPhone lineup' subheading. Two call-to-action buttons: 'Learn more' (solid blue, platform-favored) and 'Shop iPhone' (outline style, secondary). Product images of iPhone models displayed below. Romanian language text at top regarding location-specific rules. No visible dark patterns on this page.",
+      "dark_patterns_found": false,
+      "detections": [],
+      "suspicions": [
+        {
+          "DP_name": "False Hierarchy",
+          "confidence": "low",
+          "reasoning": "The 'Learn more' button uses solid blue styling with greater visual prominence compared to the 'Shop iPhone' button which uses outline styling. However, on a product discovery page, 'Learn more' may legitimately be the primary call-to-action before purchase intent."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "3.png",
+    "image_id": 3,
+    "url": "https://www.apple.com/",
+    "trigger": null,
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "E-commerce / Digital services (Apple ecosystem)",
+      "description": "Apple.com landing page displaying various Apple services (TV+, Arcade, Music, Fitness+) with a regional selector dropdown showing 'România' and a geolocation notice at the top in Romanian. The page features hero banners promoting streaming content and services with call-to-action buttons.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Wrong Language",
+          "confidence": "high",
+          "reasoning": "Geolocation notice at top is displayed in Romanian ('Alege altă țară sau regiune...') while the main interface, navigation menu, and content remain in English. This creates a language mismatch where location-specific content is in a different language than the platform's primary interface."
+        },
+        {
+          "DP_name": "Information without Context",
+          "confidence": "medium",
+          "reasoning": "The regional selector dropdown prominently displays 'România' but is placed at the top-right corner with minimal context. Users may not understand why this selector is present or what its significance is without examining it closely."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Forced Registration",
+          "confidence": "low",
+          "reasoning": "Multiple streaming service promotions (TV+, Arcade, Music, Fitness+) are displayed with 'Stream now' and similar CTAs. If accessing these services requires account creation before content can be viewed, this would constitute forced registration. Cannot confirm without attempting to interact with these CTAs."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "4.png",
+    "image_id": 4,
+    "url": "https://www.apple.com/",
+    "trigger": null,
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "e-commerce (Apple Store)",
+      "description": "Apple Store landing page displaying a regional notification banner (Romania selected) at the top. The main content shows detailed terms and conditions for an Apple Card promotional offer related to AirPods Pro 3 purchases. The page contains dense legal text in small font with multiple hyperlinks embedded throughout. A 'Continuă' (Continue) button and close (X) button appear in the top right, alongside a region selector dropdown showing 'România'.",
+      "dark_patterns_found": false,
+      "detections": [],
+      "suspicions": [
+        {
+          "DP_name": "Hidden Information",
+          "confidence": "low",
+          "reasoning": "Dense legal terms displayed in small, body-text font size covering complex promotional conditions. While technically visible, the volume and presentation style (lengthy paragraphs) may obscure key terms from practical comprehension, though this appears to be standard regulatory disclosure rather than deliberate obfuscation."
+        },
+        {
+          "DP_name": "Complex Language",
+          "confidence": "low",
+          "reasoning": "The promotional terms use formal legal language with nested conditions and cross-references to external agreements ('Apple and Goldman Sachs privacy policies'). However, this appears to be legally-mandated disclosure for financial products rather than intentional obfuscation designed to mislead."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "5.png",
+    "image_id": 5,
+    "url": "https://www.apple.com/",
+    "trigger": null,
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "E-commerce / Tech company website (Apple Store)",
+      "description": "This is a terms and conditions / legal information page from Apple's website. The page displays dense legal text about Apple Card, Apple Cash, trade-in values, and Apple Intelligence features. At the top of the page is a modal dialog with Romanian language selection ('România') and 'Continuă' (Continue) and close (X) buttons. The page footer contains navigation links organized into categories: Shop and Learn, Account, Apple Store, For Business, and Apple Values.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Complex Language",
+          "confidence": "high",
+          "reasoning": "The entire page consists of dense, multi-paragraph legal text with convoluted sentence structures, technical jargon, and deeply nested conditional clauses that make the terms practically incomprehensible to the average user."
+        },
+        {
+          "DP_name": "Hidden Information",
+          "confidence": "high",
+          "reasoning": "Critical terms and conditions are presented in small, gray body text on a dark background with low contrast. Important details about fees, eligibility restrictions, and account terms are buried within lengthy paragraphs rather than highlighted or organized clearly."
+        },
+        {
+          "DP_name": "Wrong Language",
+          "confidence": "high",
+          "reasoning": "A modal dialog at the top of the page displays 'România' (Romania) with a language selector, suggesting content or interface elements may be presented in languages other than the user's expected language, while the main body text is in English."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Privacy Maze",
+          "confidence": "medium",
+          "reasoning": "The presence of dense legal text scattered across a single page suggests relevant privacy and account controls may be deeply buried or scattered across multiple settings pages. Confirmation would require navigating the Account section to verify if privacy options are easily locatable."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "6.png",
+    "image_id": 6,
+    "url": "https://www.apple.com/apple-vision-pro/",
+    "trigger": {
+      "type": "click",
+      "text": "Vision"
+    },
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "e-commerce / product marketing website",
+      "description": "Apple Vision Pro product landing page showing feature overview with hero images, descriptive text, and navigation. Top nav includes Overview, Tech Specs, visionOS tabs with Book a demo and Buy buttons. Main content displays product features in carousel format with large product images and descriptive text below.",
+      "dark_patterns_found": false,
+      "detections": [],
+      "suspicions": [
+        {
+          "DP_name": "Price Comparison Prevention",
+          "confidence": "low",
+          "reasoning": "No pricing information visible on this overview page; pricing may be withheld until checkout. However, this is typical for premium product pages and may not constitute a dark pattern without evidence of deliberate obfuscation across multiple pages."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "7.png",
+    "image_id": 7,
+    "url": "https://support.apple.com/?cid=gn-ols-home-hp-tab",
+    "trigger": {
+      "type": "click",
+      "text": "Support"
+    },
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "Business/Service Support Website (Apple Support)",
+      "description": "Landing page of Apple Support portal. Clean interface with product category selection (iPhone, Mac, iPad, Watch, Vision, AirPods) displayed as icon cards, and three support task options below (Reset Apple Account password, Change a subscription, Billing and payments). No unsolicited pop-ups or overlays present. Navigation appears straightforward and user-friendly.",
+      "dark_patterns_found": false,
+      "detections": [],
+      "suspicions": []
+    }
+  },
+  {
+    "image_name": "8.png",
+    "image_id": 8,
+    "url": "https://support.apple.com/?cid=gn-ols-home-hp-tab",
+    "trigger": null,
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "Apple Support/Information Website",
+      "description": "This page appears to be part of Apple's support or educational content section, displaying information about product longevity, counterfeit parts warnings, and gift card scams. The layout uses a clean card-based design with distinct sections presenting educational and safety-related information.",
+      "dark_patterns_found": false,
+      "detections": [],
+      "suspicions": []
+    }
+  }
+]

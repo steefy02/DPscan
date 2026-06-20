@@ -1,0 +1,457 @@
+[
+  {
+    "image_name": "1.png",
+    "image_id": 1,
+    "url": "https://www.airbnb.com/",
+    "trigger": null,
+    "ground_truth": ["Activity Message"],
+    "model_response": {
+      "platform_type": "Airbnb - Booking/Accommodation Website",
+      "description": "Landing page displaying search interface and curated property listings. Two sections shown: 'Popular homes in Bucharest' and 'Great deals on hotels'. Key elements include search bar (Where/When/Who), navigation tabs (Homes, Experiences, Services with NEW badges), property cards with heart icons, 'Guest favorite' labels, pricing in RON, ratings, and date ranges. All listings include images, descriptions, and pricing details.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Visual Prominence",
+          "confidence": "high",
+          "reasoning": "The 'Experiences' and 'Services' tabs are marked with NEW badges in prominent blue labels, drawing excessive visual attention to new features compared to the standard 'Homes' tab, encouraging exploration of potentially less-developed product areas."
+        },
+        {
+          "DP_name": "Activity Message",
+          "confidence": "medium",
+          "reasoning": "Multiple listings display 'Guest favorite' labels positioned prominently on property cards. This social validation messaging exploits the bandwagon effect by suggesting other users have endorsed these properties, creating artificial legitimacy pressure."
+        },
+        {
+          "DP_name": "Pressured Selling",
+          "confidence": "medium",
+          "reasoning": "The 'Great deals on hotels' section includes persuasive text 'Plus, get Airbnb credit when you stay at a featured hotel,' using incentive framing to push users toward specific high-margin bookings rather than organic search results."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Price Comparison Prevention",
+          "confidence": "medium",
+          "reasoning": "Prices are displayed in RON (Romanian currency) but only as totals without breakdown. Need to check booking flow to confirm whether per-night rates, fees, and taxes are transparently compared side-by-side or revealed progressively during checkout."
+        },
+        {
+          "DP_name": "Drip Pricing / Hidden Costs",
+          "confidence": "medium",
+          "reasoning": "Only total prices shown on cards without service fee or tax breakdown visible. Need to observe checkout flow to confirm whether additional charges are withheld until final payment step."
+        },
+        {
+          "DP_name": "Reference Pricing",
+          "confidence": "low",
+          "reasoning": "No struck-through original prices visible on this landing page. Cannot assess whether reference pricing is employed without viewing product detail pages or historical pricing data."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "2.png",
+    "image_id": 2,
+    "url": "https://www.airbnb.com/rooms/1665974791842592624?check_in=2026-07-10&check_out=2026-07-12&photo_id=2600225108&source_impression_id=p3_1781053291_P3Q76R3bxwbbgCki&previous_page_section_name=1000",
+    "trigger": {
+      "type": "click",
+      "text": "Close"
+    },
+    "ground_truth": ["Reference Pricing", "High Demand"],
+    "model_response": {
+      "platform_type": "Booking/Travel - Airbnb (short-term rental marketplace)",
+      "description": "Product listing page for a 2-bedroom rental in Bucharest, Romania. Displays property images in a grid layout, basic amenities info (6 guests, 2 bedrooms, 3 beds, 2 baths), guest ratings (5.0 stars, 13 reviews), and pricing information. Contains a 'Rare find' scarcity message and strikethrough pricing showing L1,194 RON crossed out with L1,018 RON total displayed below. Navigation includes Share and Save buttons at top right.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Reference Pricing",
+          "confidence": "high",
+          "reasoning": "Strikethrough price (L1,194 RON) displayed alongside lower current price (L1,018 RON total) creates impression of significant discount. Visual framing with struck-through price is directly visible on screen, detectable without further investigation."
+        },
+        {
+          "DP_name": "High Demand",
+          "confidence": "high",
+          "reasoning": "Heart icon with 'Rare find! This place is usually booked' message prominently displayed in white box. Increases perceived desirability and creates pressure to book without adequate reflection by suggesting limited availability."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Drip Pricing / Hidden Costs",
+          "confidence": "medium",
+          "reasoning": "Only total price shown (L1,018 RON); no breakdown of nightly rate, service fees, cleaning fees, or taxes visible on current screen. Need to observe checkout flow to confirm whether additional charges are revealed only at final payment stage."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "3.png",
+    "image_id": 3,
+    "url": "https://www.airbnb.com/rooms/1665974791842592624?check_in=2026-07-10&check_out=2026-07-12&photo_id=2600225108&source_impression_id=p3_1781053291_P3Q76R3bxwbbgCki&previous_page_section_name=1000",
+    "trigger": null,
+    "ground_truth": ["Activity Message", "Endorsements and Testimonials", "Reference Pricing", "Visual Prominence"],
+    "model_response": {
+      "platform_type": "Airbnb - Booking/Rental Platform",
+      "description": "Product listing page for a vacation rental in Bucharest. The page displays property details, amenities, host information, reviews, pricing, and a booking panel on the right side. Key elements include: 'Guest favorite' badge with 5.0 stars and 13 reviews; 'Rare find! This place is usually booked' message; pricing showing struck-through L1,194 RON and L1,018 RON total; check-in/checkout dates (7/10/2026 to 7/12/2026); guest count selector (1 guest); 'Free cancellation before July 5' text; prominent pink 'Reserve' button; 'You won't be charged yet' reassurance text; and 'Report this listing' link. Several social proof and urgency elements are present.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Activity Message",
+          "confidence": "high",
+          "reasoning": "The message 'Rare find! This place is usually booked' displays fictitious activity/demand of other users to exploit the bandwagon effect and create artificial scarcity pressure, encouraging immediate booking without deliberation."
+        },
+        {
+          "DP_name": "High Demand",
+          "confidence": "high",
+          "reasoning": "The 'Rare find! This place is usually booked' statement creates pressure by implying high demand and scarcity, regardless of accuracy, nudging users to book immediately without adequate reflection."
+        },
+        {
+          "DP_name": "Endorsements and Testimonials",
+          "confidence": "high",
+          "reasoning": "The 'Guest favorite' badge combined with 5.0 stars and '13 Reviews' prominently displayed may represent curated or aggregated reviews that create an illusion of overwhelming positive consensus, potentially biasing user perception."
+        },
+        {
+          "DP_name": "Reference Pricing",
+          "confidence": "high",
+          "reasoning": "Struck-through price of L1,194 RON displayed alongside L1,018 RON to create impression of significant discount, though without historical price context visible on this screen alone."
+        },
+        {
+          "DP_name": "Visual Prominence",
+          "confidence": "high",
+          "reasoning": "The pink 'Reserve' button is prominently sized and colored to dominate the booking panel, drawing attention away from cancellation terms ('Free cancellation before July 5') which are rendered in smaller, neutral text below."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Forced Continuity",
+          "confidence": "medium",
+          "reasoning": "The cancellation policy states 'Free cancellation before July 5', but the booking dates show check-in 7/10/2026 and checkout 7/12/2026. This suggests a post-booking charge structure. Need to verify if charges auto-apply after the cancellation deadline without explicit reminder."
+        },
+        {
+          "DP_name": "Drip Pricing / Hidden Costs",
+          "confidence": "medium",
+          "reasoning": "The booking panel shows 'L 1,018 RON total' and 'You won't be charged yet', suggesting additional costs (service fees, taxes) are revealed later in checkout. Need to observe the checkout flow to confirm."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "4.png",
+    "image_id": 4,
+    "url": "https://www.airbnb.com/rooms/1665974791842592624?check_in=2026-07-10&check_out=2026-07-12&photo_id=2600225108&source_impression_id=p3_1781053291_P3Q76R3bxwbbgCki&previous_page_section_name=1000",
+    "trigger": null,
+    "ground_truth": ["Reference Pricing", "Activity Message", "Endorsements and Testimonials"],
+    "model_response": {
+      "platform_type": "Booking/hospitality platform (Airbnb)",
+      "description": "Product detail page for a vacation rental listing. Top section displays navigation tabs (Photos, Amenities, Reviews, Location), pricing information showing a struck-through reference price (L1,194 RON) and current total (L1,018 RON), a 5-star rating badge with 13 reviews, and a prominent magenta 'Reserve' button. Main content area shows a large 5.0 rating with decorative elements, 'Guest favorite' designation, detailed rating breakdowns for six subcategories (Cleanliness 4.8, Accuracy 4.9, Check-in 4.8, Communication 4.8, Location 4.9, Value 5.0), category filter pills, and the beginning of guest review cards.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Reference Pricing",
+          "confidence": "high",
+          "reasoning": "Struck-through reference price (L1,194 RON) displayed prominently alongside lower current total (L1,018 RON) in header, creating appearance of significant discount without evidence of historical pricing validity."
+        },
+        {
+          "DP_name": "Activity Message",
+          "confidence": "high",
+          "reasoning": "'Guest favorite' designation with supporting text ('based on ratings, reviews, and reliability') exploits social proof and bandwagon effect to influence booking decision through aggregated validation."
+        },
+        {
+          "DP_name": "Endorsements and Testimonials",
+          "confidence": "medium",
+          "reasoning": "5.0 rating displayed with large visual prominence and '13 reviews' citation, presented as objective validation without visible information about review sourcing, filtering, or potential bias in review collection."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Drip Pricing / Hidden Costs",
+          "confidence": "medium",
+          "reasoning": "Page shows total price (L1,018 RON) but does not disclose whether additional fees (service fees, taxes, cleaning fees) are included or will be revealed only at checkout, consistent with drip pricing pattern common to booking platforms."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "5.png",
+    "image_id": 5,
+    "url": "https://www.airbnb.com/rooms/1665974791842592624?check_in=2026-07-10&check_out=2026-07-12&photo_id=2600225108&source_impression_id=p3_1781053291_P3Q76R3bxwbbgCki&previous_page_section_name=1000",
+    "trigger": null,
+    "ground_truth": ["Reference Pricing", "Endorsements and Testimonials"],
+    "model_response": {
+      "platform_type": "Booking/Hospitality (Airbnb)",
+      "description": "Reviews section of an Airbnb listing page showing guest testimonials. Top of page displays pricing (L1,194 RON struck through, L1,018 RON total) with 5.0 rating and 13 reviews. A prominent magenta 'Reserve' button is positioned top right. The main content area shows six guest reviews in a two-column grid layout, each with reviewer name, location/tenure, star rating, date, stay duration, and review text. One review (Alina's) is truncated with a 'Show more' link at bottom.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Reference Pricing",
+          "confidence": "high",
+          "reasoning": "Struck-through price 'L1,194 RON' displayed next to current price 'L1,018 total' to create perception of discount. The reference price presentation suggests a temporary reduction, though no verification of historical pricing is possible from this single view."
+        },
+        {
+          "DP_name": "Activity Message",
+          "confidence": "medium",
+          "reasoning": "Display of user reviews with 5-star ratings and recent stay dates (May 2026, April 2026, 5 days ago) creates social proof and bandwagon effect. Positive testimonials implicitly encourage booking by demonstrating other users' satisfaction."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Price Comparison Prevention",
+          "confidence": "low",
+          "reasoning": "Pricing shown as single currency total without itemization of fees. Cannot confirm if component pricing or fee breakdown is hidden until later checkout stages are observed."
+        },
+        {
+          "DP_name": "Drip Pricing / Hidden Costs",
+          "confidence": "medium",
+          "reasoning": "Only total price displayed without showing service fees, taxes, or cleaning charges separately. Need to observe checkout flow to confirm whether additional charges appear only at final step."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "6.png",
+    "image_id": 6,
+    "url": "https://www.airbnb.com/rooms/1665974791842592624?check_in=2026-07-10&check_out=2026-07-12&photo_id=2600225108&source_impression_id=p3_1781053291_P3Q76R3bxwbbgCki&previous_page_section_name=1000",
+    "trigger": null,
+    "ground_truth": ["Reference Pricing", "Visual Prominence"],
+    "model_response": {
+      "platform_type": "Booking/Accommodation marketplace (Airbnb)",
+      "description": "Product listing page for a rental accommodation in Bucharest. The page displays pricing information at the top (struck-through original price of 1,194 RON vs. current price of 1,018 RON total), host profile information (Andra, a Superhost with 8517 reviews and 4.76 rating), host details, and property description. The host is presented as a business offering. A prominent pink 'Reserve' button is positioned in the top right.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Reference Pricing",
+          "confidence": "high",
+          "reasoning": "Struck-through price (1,194 RON) displayed alongside lower current price (1,018 RON) to create impression of discount. No context provided about whether this price was ever genuinely charged or if this represents actual savings."
+        },
+        {
+          "DP_name": "Visual Prominence",
+          "confidence": "medium",
+          "reasoning": "Pink 'Reserve' button in top-right corner uses high-contrast color and prominent placement to draw attention, while host credentials and property details are positioned less prominently, potentially nudging toward immediate booking without full consideration."
+        },
+        {
+          "DP_name": "Endorsements and Testimonials",
+          "confidence": "medium",
+          "reasoning": "Host badge 'Superhost' with 8517 reviews and 4.76 rating displayed prominently to build trust. No information provided about how these metrics are calculated, whether reviews are vetted, or whether the Superhost badge carries genuine meaning."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Drip Pricing / Hidden Costs",
+          "confidence": "medium",
+          "reasoning": "Only total price displayed; no breakdown of nightly rate, cleaning fees, service fees, or taxes visible. Full cost structure likely revealed only during checkout process."
+        },
+        {
+          "DP_name": "Activity Message",
+          "confidence": "low",
+          "reasoning": "Host's response rate (100%) and response time (within an hour) could be interpreted as social proof of popularity/reliability, potentially exploiting bandwagon effect."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "7.png",
+    "image_id": 7,
+    "url": "https://www.airbnb.com/users/profile",
+    "trigger": {
+      "type": "click",
+      "text": "Profile"
+    },
+    "ground_truth": ["Nagging"],
+    "model_response": {
+      "platform_type": "Booking/Travel (Airbnb - accommodation sharing platform)",
+      "description": "Profile page with an informational modal overlay explaining profile functionality. Modal contains illustrated characters, explanatory text about profile visibility, a prominent black 'Create your profile' CTA button, and a 'Learn more' link. Small X close button in top-left corner of modal. Left sidebar shows navigation options: About me, Past trips, Connections.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "False Hierarchy",
+          "confidence": "high",
+          "reasoning": "The black 'Create your profile' button is styled with significant visual prominence (large, high-contrast, rounded corners, centered position) while the 'Learn more' link below it is minimally styled plain text, creating a false hierarchy that steers users toward the CTA without considering alternatives."
+        },
+        {
+          "DP_name": "Nagging",
+          "confidence": "medium",
+          "reasoning": "An unsolicited modal popup interrupts the user's access to the Profile page, forcing engagement with profile creation messaging before allowing access to profile settings or content the user navigated to access."
+        }
+      ],
+      "suspicions": []
+    }
+  },
+  {
+    "image_name": "8.png",
+    "image_id": 8,
+    "url": "https://www.airbnb.com/account-settings",
+    "trigger": {
+      "type": "click",
+      "text": "Account settings"
+    },
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "Booking/Hospitality Platform (Airbnb)",
+      "description": "Account settings page displaying personal information section with a left sidebar menu containing various account management options (Personal information, Login & security, Privacy, Notifications, Taxes, Payments, Languages & currency, Booking permissions, Travel for work, Professional hosting tools). The main panel shows editable personal information fields including legal name, preferred first name, email address, phone numbers, identity verification status, and residential address. All sections appear straightforward with edit/add buttons positioned on the right.",
+      "dark_patterns_found": false,
+      "detections": [],
+      "suspicions": [
+        {
+          "DP_name": "Privacy Maze",
+          "confidence": "low",
+          "reasoning": "Privacy controls are segregated into a dedicated 'Privacy' menu item separate from personal information and other settings, potentially requiring navigation across multiple pages to locate and understand all privacy-related options and controls."
+        },
+        {
+          "DP_name": "Immortal Accounts",
+          "confidence": "low",
+          "reasoning": "No account deletion or deactivation option is visible in the settings menu shown. Confirmation would require navigating the full account settings flow to determine if deletion is offered elsewhere or deliberately hidden."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "9.png",
+    "image_id": 9,
+    "url": "https://www.airbnb.com/account-settings/login-and-security",
+    "trigger": {
+      "type": "click",
+      "text": "Login & security"
+    },
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "Booking/Accommodation platform (Airbnb)",
+      "description": "Account settings page showing Login & security section. Left sidebar displays navigation menu with options including Personal information, Login & security (currently selected), Privacy, Notifications, Taxes, Payments, Languages & currency, Booking permissions, Travel for work, and Professional hosting tools. Main content area shows Login & security tab with two sub-tabs: Login (active) and Shared access. Login section displays Passkeys (with 'Add' button), Password (status: 'Not created' with 'Create' button), and Social accounts section showing Google (Connected with 'Disconnect' button). Page has Airbnb logo at top-left and 'Done' button at top-right.",
+      "dark_patterns_found": false,
+      "detections": [],
+      "suspicions": [
+        {
+          "DP_name": "Privacy Maze",
+          "confidence": "low",
+          "reasoning": "Privacy controls are accessible through left sidebar menu, but their placement among many other settings categories could make them difficult to discover. Requires navigation to separate Privacy section to exercise privacy controls rather than consolidated access."
+        },
+        {
+          "DP_name": "Information without Context",
+          "confidence": "low",
+          "reasoning": "Password status shows 'Not created' with a 'Create' button, but lacks explanation of whether password is optional or required, or what security implications this has for account access."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "10.png",
+    "image_id": 10,
+    "url": "https://www.airbnb.com/account-settings/login-and-security",
+    "trigger": null,
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "Booking/Travel website (Airbnb)",
+      "description": "Account settings page showing various account management options including personal information, login & security, privacy, notifications, taxes, payments, languages & currency, booking permissions, travel for work, and professional hosting tools. The right panel displays social accounts (Google connected), device history (current Windows 10/Chrome session), and account deactivation option.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Immortal Accounts",
+          "confidence": "high",
+          "reasoning": "Only 'Account deactivation' is offered with warning text 'This action cannot be undone', but no permanent deletion option is visible. Deactivation typically retains user data while hiding the account, not permanently deleting it."
+        },
+        {
+          "DP_name": "Hidden Information",
+          "confidence": "medium",
+          "reasoning": "The deactivation warning 'This action cannot be undone' is presented in small, low-contrast red text. Critical information about what deactivation means (data retention vs. deletion) is not clearly explained on this screen."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Forced Grace Period",
+          "confidence": "medium",
+          "reasoning": "The deactivation option states 'This action cannot be undone', suggesting permanence, but does not specify whether a waiting period exists before deactivation takes effect or if re-logging in cancels the request."
+        },
+        {
+          "DP_name": "Privacy Maze",
+          "confidence": "medium",
+          "reasoning": "Privacy controls are buried under a 'Privacy' menu item in a nested left sidebar. Users seeking data deletion or privacy controls must navigate through multiple settings sections, suggesting a labyrinthine structure."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "11.png",
+    "image_id": 11,
+    "url": "https://www.airbnb.com/account-delete/reasons",
+    "trigger": {
+      "type": "click",
+      "text": "Deactivate"
+    },
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "Booking/Hospitality (Airbnb)",
+      "description": "Account deactivation flow page asking user to select reason for deactivation. Three radio button options presented: 'I no longer use Airbnb', 'I use a different Airbnb account', and 'Other'. A greyed-out 'Continue' button is visible below. An 'Exit' button is positioned in top right corner.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Pressured Selling",
+          "confidence": "medium",
+          "reasoning": "The framing 'Why are you choosing to deactivate?' uses language that presupposes the choice is problematic, subtly nudging the user to reconsider. The page does not offer immediate account deletion but rather deactivation, which typically retains user data and reversibility."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Immortal Accounts",
+          "confidence": "high",
+          "reasoning": "Page presents 'deactivate' rather than 'delete' as the termination option. Deactivation typically preserves account data and enables reactivation, potentially blocking permanent account removal. Must verify whether true deletion option exists elsewhere or if deactivation is the only path offered."
+        },
+        {
+          "DP_name": "Labyrinthine Navigation",
+          "confidence": "medium",
+          "reasoning": "User required to select reason before proceeding with deactivation. This adds an extra step to account closure process. Must verify if there are additional pages or friction added to complete deactivation compared to activation flow."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "12.png",
+    "image_id": 12,
+    "url": "https://www.airbnb.com/account-delete/confirm",
+    "trigger": {
+      "type": "click",
+      "text": "Continue"
+    },
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "Booking/Hospitality platform (Airbnb)",
+      "description": "Account deactivation confirmation page for Airbnb. The page presents the consequences of deactivating an account and offers two action buttons: a prominent dark 'Yes, deactivate' button and a smaller red 'No, go back' link. The page clearly distinguishes between deactivation (temporary, reversible) rather than deletion (permanent). Three consequence statements are displayed with icons explaining profile visibility loss, account/reservation access loss, and retention of reviews on other profiles.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "False Hierarchy",
+          "confidence": "high",
+          "reasoning": "The 'Yes, deactivate' button is rendered as a prominent dark full-width button, while 'No, go back' is a small red text link. This visual prominence guides users toward deactivation despite potential hesitation, exploiting the default effect through button styling hierarchy."
+        },
+        {
+          "DP_name": "Immortal Accounts",
+          "confidence": "medium",
+          "reasoning": "The page offers 'deactivation' rather than permanent deletion, with data retention implications (reviews remain public). This suggests deletion may be difficult or impossible, fitting the pattern of retaining user data through deactivation-only options."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Forced Grace Period",
+          "confidence": "medium",
+          "reasoning": "The deactivation page does not specify whether there is a mandatory waiting period before deactivation takes effect, or whether logging back in would cancel the request. This information absence warrants checking subsequent pages or the account settings flow."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "13.png",
+    "image_id": 13,
+    "url": "https://www.airbnb.com/account-delete/complete",
+    "trigger": {
+      "type": "click",
+      "text": "Yes, deactivate"
+    },
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "Booking/hospitality platform (Airbnb)",
+      "description": "Account deactivation confirmation page. The page displays the consequences of account deactivation through three bullet points with checkmarks, followed by a 'Close' button. The page confirms that deactivation (not deletion) has been completed. The user's data and reviews remain on the platform but are no longer accessible to the user. An 'Exit' button is available in the top right corner.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Immortal Accounts",
+          "confidence": "high",
+          "reasoning": "The page confirms account 'deactivation' rather than deletion. User data, reviews, and profile information persist on the platform indefinitely ('reviews you've left or received are visible on other people's profiles'), preventing true account removal and permanent data erasure."
+        }
+      ],
+      "suspicions": []
+    }
+  }
+]

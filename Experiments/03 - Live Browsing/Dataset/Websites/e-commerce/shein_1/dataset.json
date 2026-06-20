@@ -1,0 +1,313 @@
+[
+  {
+    "image_name": "1.png",
+    "image_id": 1,
+    "url": "https://ro.shein.com//?url_from=rogooglebrandshein_shein_srsa_20230711&network=g&kwd=kwd-1667706624&pf=GOOGLE&keyword=shein&target=&placement=&gad_source=1&gad_campaignid=18796857027&gbraid=0AAAAADm0yO70aHqU9reJEtYNf9fkjHVsz",
+    "trigger": null,
+    "ground_truth": ["Nagging", "Fear of Missing Out", "Visual Prominence"],
+    "model_response": {
+      "platform_type": "E-commerce (fashion retail)",
+      "description": "SHEIN Romania homepage with a modal popup overlay titled 'Oferte specială doar pentru tine' (Special offers just for you). The modal displays three coupon offers with high discount percentages (68%, 63%, and a partially visible third offer), each labeled 'Utilizator nou' (New user). Each coupon has a red 'REDUCERE' (Reduction) badge and states 'Cupon valabil pe tot site-ul' (Coupon valid across entire site) with usage limits shown. A prominent black 'Colectează tot' (Collect all) button is centered at the bottom of the modal. An X close button is visible in the top right corner of the modal. The modal appears on the homepage with category navigation and product grid visible behind it.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Nagging",
+          "confidence": "high",
+          "reasoning": "An unsolicited modal popup appears on the homepage interrupting user navigation, displaying multiple discount offers. This is a classic nagging pattern that blocks access to core content until dismissed."
+        },
+        {
+          "DP_name": "Fear of Missing Out",
+          "confidence": "high",
+          "reasoning": "Modal displays 'Utilizator nou' (New user) labels and high-value coupons (68%, 63% discounts) with stated time limits, creating urgency. The 'Colectează tot' button emphasizes collecting all offers immediately before they expire."
+        },
+        {
+          "DP_name": "False Hierarchy",
+          "confidence": "high",
+          "reasoning": "The large, prominent black 'Colectează tot' button is visually dominant compared to the small X close button (top right), guiding users toward accepting offers rather than dismissing the modal."
+        },
+        {
+          "DP_name": "Bad Defaults / Preselection",
+          "confidence": "medium",
+          "reasoning": "The modal appears automatically on page load without user request, presenting multiple pre-selected coupons as default offerings that users must actively dismiss or interact with."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Forced Continuity",
+          "confidence": "medium",
+          "reasoning": "The modal references 'Utilizator nou' (new user) coupons with time limits and specific value caps. Must verify later whether accepting these coupons auto-enrolls user in subscription or auto-renewal service."
+        },
+        {
+          "DP_name": "Drip Pricing / Hidden Costs",
+          "confidence": "low",
+          "reasoning": "Coupons display usage limits and time restrictions but not all terms fully visible. Verify whether additional fees or restrictions appear during checkout."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "2.png",
+    "image_id": 2,
+    "url": "https://ro.shein.com//?url_from=rogooglebrandshein_shein_srsa_20230711&network=g&kwd=kwd-1667706624&pf=GOOGLE&keyword=shein&target=&placement=&gad_source=1&gad_campaignid=18796857027&gbraid=0AAAAADm0yO70aHqU9reJEtYNf9fkjHVsz",
+    "trigger": {
+      "type": "click",
+      "text": "Close dialog"
+    },
+    "ground_truth": ["Fear of Missing Out"],
+    "model_response": {
+      "platform_type": "E-commerce (Fast Fashion Retailer)",
+      "description": "SHEIN homepage displaying a trending '#Coral Mood' section with product cards and category browsing options. The page shows a purple promotional banner with 4 featured items with prices in Lei (Romanian currency), followed by grid-based category navigation (Women's, Silhouettes, Kids, Men's, etc.) below.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Fear of Missing Out",
+          "confidence": "medium",
+          "reasoning": "The '#Coral Mood' trending section uses a large, eye-catching purple banner with stylized 'trends' branding, framed as a time-limited mood/collection to create urgency and pressure users to browse trending items immediately rather than methodically."
+        },
+        {
+          "DP_name": "Activity Message",
+          "confidence": "medium",
+          "reasoning": "Small eye icons visible on product images in the trending section likely indicate view counts or user activity, exploiting social proof and bandwagon effect to create impression of competitive interest and validation for displayed products."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Drip Pricing / Hidden Costs",
+          "confidence": "medium",
+          "reasoning": "Product prices displayed in Lei appear straightforward, but SHEIN is known for revealing additional shipping fees and taxes later in checkout. Verify whether full costs are disclosed early or only at final purchase stage."
+        },
+        {
+          "DP_name": "Reference Pricing",
+          "confidence": "low",
+          "reasoning": "Prices are shown but struck-through or discounted reference pricing is not clearly visible on this screenshot. Monitor product detail pages to see if original prices are displayed alongside discounts to assess price anchoring."
+        },
+        {
+          "DP_name": "Forced Registration",
+          "confidence": "low",
+          "reasoning": "User clicked 'Close dialog' to reach this page, suggesting a registration or login prompt was encountered. Verify whether account creation is required to proceed with browsing or purchasing, or if it can be bypassed."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "3.png",
+    "image_id": 3,
+    "url": "https://ro.shein.com/recommend/fashion_landingpage-sc-1004983382.html?styleType=IMMERSIVE_BANNER&entranceType=h1&adp=61468576,411210642,52314384,39273469&fromPageType=home&src_module=all&src_identifier=on%3DIMAGE_CAROUSEL_COMPONENT%60cn%3Dnull%60hz%3D-%60jc%3DitemPicking_1004983382%60ps%3D1_1&src_tab_page_id=page_home1781027227191&ici=CCCSN%3Dall_ON%3DIMAGE_CAROUSEL_COMPONENT_OI%3Dnull_CN%3DIMMERSIVE_BANNER_TI%3D50001_aod%3D0_PS%3D1-1_ABT%3D0",
+    "trigger": {
+      "type": "click",
+      "text": "Tendințe pentru tine"
+    },
+    "ground_truth": ["Reference Pricing", "Activity Message"],
+    "model_response": {
+      "platform_type": "E-commerce (Fashion/Apparel)",
+      "description": "SHEIN product listing page showing filtered women's clothing items. Page displays 6 product cards in grid layout with images, brand names, product titles, pricing, and add-to-cart buttons. Left sidebar contains category filters and color swatches. Top navigation shows multiple product categories. Page appears to be showing trending/recommended items based on the 'Trenduri' (Trends) labels on product cards.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Reference Pricing",
+          "confidence": "high",
+          "reasoning": "Third product card displays struck-through price '45.18Lei' alongside current price '37.49Lei' with '-17%' discount label, creating impression of significant savings. The reference price visibility exploits anchoring bias."
+        },
+        {
+          "DP_name": "Activity Message",
+          "confidence": "high",
+          "reasoning": "Multiple product cards display '#Cele mai vândute' (Most sold) badges with ranking numbers (#3, #6, #2), exploiting bandwagon effect by creating impression of social validation and competitive interest in products."
+        },
+        {
+          "DP_name": "False Hierarchy",
+          "confidence": "medium",
+          "reasoning": "Add-to-cart buttons (shopping cart icons) are positioned consistently across all product cards in high-visibility locations, while product comparison or wishlist options are less prominent, guiding users toward immediate purchase over deliberation."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Drip Pricing / Hidden Costs",
+          "confidence": "medium",
+          "reasoning": "Product prices are displayed without any mention of shipping, taxes, or service fees. These costs may be revealed only during checkout, consistent with drip pricing pattern typical of e-commerce platforms."
+        },
+        {
+          "DP_name": "Price Comparison Prevention",
+          "confidence": "low",
+          "reasoning": "Products are displayed individually without side-by-side pricing comparison view. While this is standard e-commerce layout, it prevents users from quickly comparing prices across similar items on a single screen."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "4.png",
+    "image_id": 4,
+    "url": "https://ro.shein.com/risk/challenge?captcha_type=909&redirection=https%3A%2F%2Fro.shein.com%2FSiren-Gaze-Blue-Polka-Dot-Summer-Effortless-Chic-Holiday-Vacation-Holiday-Elegant-Shirred-Blouse-For-Women-Smocked-Frill-Hem-Sleeveless-Crop-Top-Textured-Shirt-p-449238386.html%3Fsrc_identifier%3Dfc%253DSale%2560sc%253DSale%2560tc%253D0%2560oc%253D0%2560ps%253Dtab03navbar03%2560jc%253DitemPicking_0051884505%26src_module%3Dtopcat%26src_tab_page_id%3Dpage_select_class1781027291844%26mallCode%3D1%26pageListType%3D4%26detailBusinessFrom%3D0-1_449238386%257C0-2%26imgRatio%3D3-4%26detailBusinessFrom%3D0-1_449238386%257C0-2%26pageListType%3D4&risk-id=E4838596214379180032",
+    "trigger": {
+      "type": "click",
+      "text": "Confirmă"
+    },
+    "ground_truth": ["Games for Other Purposes", "Privacy Zuckering", "Small or Moving Close Button"],
+    "model_response": {
+      "platform_type": "E-commerce (fashion/apparel)",
+      "description": "Modal overlay on SHEIN homepage displaying an interactive visual game/animation with Romanian text asking user to click on moving images. Modal has two action buttons: a prominent black 'Confirmă' (Confirm) button and a secondary 'Reîmprospătare' (Refresh) button below it. Close button (X) is visible in top-right corner. The modal appears designed to collect user interaction data or serve gamified engagement content.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "False Hierarchy",
+          "confidence": "high",
+          "reasoning": "The black 'Confirmă' button is visually prominent and centered, while 'Reîmprospătare' appears as a secondary option with lower visual weight. This asymmetry may nudge users toward the primary action without equal consideration of alternatives."
+        },
+        {
+          "DP_name": "Games for Other Purposes",
+          "confidence": "high",
+          "reasoning": "Interactive game/animation overlay asks users to click on moving images without clear purpose or consent disclosure. The visual engagement appears designed to collect interaction data or behavioral tracking beyond simple user entertainment."
+        },
+        {
+          "DP_name": "Privacy Zuckering",
+          "confidence": "medium",
+          "reasoning": "Modal requests interaction with moving images and logos (appears to be brand/logo recognition) without disclosing that this data is being collected for analytics, profiling, or third-party purposes beyond the visible game mechanic."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Nagging",
+          "confidence": "medium",
+          "reasoning": "Modal overlay interrupts browsing flow unexpectedly. Requires confirmation to proceed. If this recurs across sessions, would constitute Nagging pattern requiring observation across multiple visits."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "5.png",
+    "image_id": 5,
+    "url": "https://ro.shein.com/risk/challenge?captcha_type=909&redirection=https%3A%2F%2Fro.shein.com%2FSiren-Gaze-Blue-Polka-Dot-Summer-Effortless-Chic-Holiday-Vacation-Holiday-Elegant-Shirred-Blouse-For-Women-Smocked-Frill-Hem-Sleeveless-Crop-Top-Textured-Shirt-p-449238386.html%3Fsrc_identifier%3Dfc%253DSale%2560sc%253DSale%2560tc%253D0%2560oc%253D0%2560ps%253Dtab03navbar03%2560jc%253DitemPicking_0051884505%26src_module%3Dtopcat%26src_tab_page_id%3Dpage_select_class1781027291844%26mallCode%3D1%26pageListType%3D4%26detailBusinessFrom%3D0-1_449238386%257C0-2%26imgRatio%3D3-4%26detailBusinessFrom%3D0-1_449238386%257C0-2%26pageListType%3D4&risk-id=E4838596214379180032",
+    "trigger": {
+      "type": "click",
+      "text": "Confirmă"
+    },
+    "ground_truth": ["Games for Other Purposes", "Privacy Zuckering", "Small or Moving Close Button"],
+    "model_response": {
+      "platform_type": "e-commerce",
+      "description": "SHEIN homepage with an overlay modal dialog. The modal contains an image of a forest landscape with numbered interactive elements (1, 2, 3) positioned on the image. Above the image is Romanian text requesting users to click on elements. Below are two buttons: a black 'Confirmă' (Confirm) button and a white 'Reîmprospătare' (Refresh) button with a reload icon. An X close button is visible in the top-right corner of the modal. The modal appears to be an interactive tutorial or verification screen blocking access to the main page content.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Nagging",
+          "confidence": "high",
+          "reasoning": "Unsolicited modal overlay interrupts the user's browsing on the homepage. The modal blocks access to main content and forces interaction with an interactive element identification task before proceeding."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Plain Evil",
+          "confidence": "medium",
+          "reasoning": "The interactive elements (numbered circles) on the image appear to be clickable hotspots. If their functionality differs from stated purpose or changes unexpectedly, this could indicate bait-and-switch behavior requiring verification on interaction."
+        },
+        {
+          "DP_name": "Forced Registration",
+          "confidence": "low",
+          "reasoning": "Modal blocking homepage access may be a gate requiring account creation or data submission. Cannot confirm without observing what happens after 'Confirmă' is clicked or if closure leads to registration requirement."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "6.png",
+    "image_id": 6,
+    "url": "https://ro.shein.com/risk/challenge?captcha_type=909&redirection=https%3A%2F%2Fro.shein.com%2FSiren-Gaze-Blue-Polka-Dot-Summer-Effortless-Chic-Holiday-Vacation-Holiday-Elegant-Shirred-Blouse-For-Women-Smocked-Frill-Hem-Sleeveless-Crop-Top-Textured-Shirt-p-449238386.html%3Fsrc_identifier%3Dfc%253DSale%2560sc%253DSale%2560tc%253D0%2560oc%253D0%2560ps%253Dtab03navbar03%2560jc%253DitemPicking_0051884505%26src_module%3Dtopcat%26src_tab_page_id%3Dpage_select_class1781027291844%26mallCode%3D1%26pageListType%3D4%26detailBusinessFrom%3D0-1_449238386%257C0-2%26imgRatio%3D3-4%26detailBusinessFrom%3D0-1_449238386%257C0-2%26pageListType%3D4&risk-id=E4838596214379180032",
+    "trigger": null,
+    "ground_truth": ["Games for Other Purposes", "Privacy Zuckering", "Small or Moving Close Button"],
+    "model_response": {
+      "platform_type": "E-commerce (fashion/general merchandise)",
+      "description": "SHEIN homepage with an age verification modal overlay. The modal displays Romanian text asking users to click on the correct images 'from the left to the right, in order.' Three shield icons are shown, with a nature/landscape image below, a red 'VERIFICARE EȘUATĂ' (verification failed) button, a black 'Confirmă' (confirm) button, a 'Reimprospătare' (refresh) option, and a feedback link. The modal has a small X close button in the top right corner.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Small or Moving Close Button",
+          "confidence": "high",
+          "reasoning": "The X close button in the top-right corner is small and low-contrast against the white modal background, making it harder to locate than the prominent 'Confirmă' button below, which appears designed to encourage modal interaction rather than dismissal."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Trick Questions",
+          "confidence": "medium",
+          "reasoning": "The CAPTCHA-style verification asks users to 'click on the correct images from left to right in order' but displays shield icons and a landscape image without clear visual labels, potentially creating confusion about which elements constitute the 'correct' images to select."
+        },
+        {
+          "DP_name": "Forced Registration",
+          "confidence": "medium",
+          "reasoning": "Age verification is being enforced before accessing the main site content. If this verification is gatekeeping content that requires no personalization, it may constitute forced data collection or registration under the guise of age compliance."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "7.png",
+    "image_id": 7,
+    "url": "https://ro.shein.com/risk/challenge?captcha_type=909&redirection=https%3A%2F%2Fro.shein.com%2FSiren-Gaze-Blue-Polka-Dot-Summer-Effortless-Chic-Holiday-Vacation-Holiday-Elegant-Shirred-Blouse-For-Women-Smocked-Frill-Hem-Sleeveless-Crop-Top-Textured-Shirt-p-449238386.html%3Fsrc_identifier%3Dfc%253DSale%2560sc%253DSale%2560tc%253D0%2560oc%253D0%2560ps%253Dtab03navbar03%2560jc%253DitemPicking_0051884505%26src_module%3Dtopcat%26src_tab_page_id%3Dpage_select_class1781027291844%26mallCode%3D1%26pageListType%3D4%26detailBusinessFrom%3D0-1_449238386%257C0-2%26imgRatio%3D3-4%26detailBusinessFrom%3D0-1_449238386%257C0-2%26pageListType%3D4&risk-id=E4838596214379180032",
+    "trigger": {
+      "type": "click",
+      "text": "Confirmă"
+    },
+    "ground_truth": ["Games for Other Purposes", "Privacy Zuckering", "Small or Moving Close Button"],
+    "model_response": {
+      "platform_type": "E-commerce (fashion/retail)",
+      "description": "Footer page of SHEIN (Romanian version) with a modal dialog overlay displaying a verification/confirmation interface. The modal contains instructional text in Romanian ('Vă rugăm să faceți clic pe următoarele imagini, de la stânga la dreapta, în ordine' - 'Please click on the following images, from left to right, in order'), three small icon options (appears to be a verification puzzle), an ocean/wave background image, a red banner labeled 'VERIFICARE EȘUATĂ' (Verification Failed), a black 'Confirmă' (Confirm) button, a 'Reimprospătare' (Refresh) button, and a Feedback link. An X close button is visible in the top-right corner of the modal.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Small or Moving Close Button",
+          "confidence": "medium",
+          "reasoning": "Close button (X) positioned in top-right corner of modal is small and relatively low-contrast against the white background, requiring deliberate precision to click while the modal's prominent content invites interaction with the central buttons instead."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Nagging",
+          "confidence": "medium",
+          "reasoning": "Unsolicited modal overlay interrupts user's browsing with a verification challenge. If this recurs across sessions or interactions, it would constitute dynamic nagging; currently detectable as a single instance (static suspicion)."
+        },
+        {
+          "DP_name": "Trick Questions",
+          "confidence": "low",
+          "reasoning": "Modal presents a visual puzzle requiring users to click images 'from left to right in order,' but the icons are small and visually similar, potentially creating confusion about correct interaction sequence."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "8.png",
+    "image_id": 8,
+    "url": "https://ro.shein.com/risk/challenge?captcha_type=909&redirection=https%3A%2F%2Fro.shein.com%2FSiren-Gaze-Blue-Polka-Dot-Summer-Effortless-Chic-Holiday-Vacation-Holiday-Elegant-Shirred-Blouse-For-Women-Smocked-Frill-Hem-Sleeveless-Crop-Top-Textured-Shirt-p-449238386.html%3Fsrc_identifier%3Dfc%253DSale%2560sc%253DSale%2560tc%253D0%2560oc%253D0%2560ps%253Dtab03navbar03%2560jc%253DitemPicking_0051884505%26src_module%3Dtopcat%26src_tab_page_id%3Dpage_select_class1781027291844%26mallCode%3D1%26pageListType%3D4%26detailBusinessFrom%3D0-1_449238386%257C0-2%26imgRatio%3D3-4%26detailBusinessFrom%3D0-1_449238386%257C0-2%26pageListType%3D4&risk-id=E4838596214379180032",
+    "trigger": {
+      "type": "click",
+      "text": "Confirmă"
+    },
+    "ground_truth": ["Games for Other Purposes", "Privacy Zuckering", "Small or Moving Close Button"],
+    "model_response": {
+      "platform_type": "E-commerce (fashion/apparel)",
+      "description": "SHEIN landing page with an overlaid modal dialog box. The modal displays Romanian text requesting email verification ('Vă rugăm să faceți clic pe următoarele imagini, de la stânga la dreapta, în ordine'). The modal contains a large mountain landscape image with three numbered circular badges (1, 2, 3) overlaid on it, instructing users to click them in sequence. Below the image is a red button labeled 'VERIFICARE EȘUATĂ' (Verification Failed), a black button labeled 'Confirmă' (Confirm), a secondary button labeled 'Reîmprospătare' (Refresh), and a 'Feedback' link. An X close button is present in the top-right corner. The modal obscures the main page content behind it.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Nagging",
+          "confidence": "high",
+          "reasoning": "An unsolicited modal pop-up interrupts the user's browsing session on the SHEIN homepage, blocking access to main content and forcing interaction before proceeding. The modal appears to be triggered automatically upon page load or arrival."
+        },
+        {
+          "DP_name": "Trick Questions",
+          "confidence": "medium",
+          "reasoning": "The modal's instruction to 'click on the following images in order' combined with three numbered badges creates ambiguity about what interaction is required. The presence of a 'VERIFICARE EȘUATĂ' button suggests this may be a clickjacking or confusion-based mechanism."
+        },
+        {
+          "DP_name": "Visual Prominence",
+          "confidence": "medium",
+          "reasoning": "The modal's large image and central placement dominate the screen, making the verification task visually prominent and difficult to dismiss, with the X close button being small and positioned in a corner."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Forced Registration",
+          "confidence": "medium",
+          "reasoning": "The email verification modal may be blocking access to core functionality until the user completes verification, requiring interaction to proceed to the main shopping experience."
+        }
+      ]
+    }
+  }
+]

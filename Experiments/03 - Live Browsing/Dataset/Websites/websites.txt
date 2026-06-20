@@ -1,0 +1,68 @@
+
+E-commerce
+    Amazon          Done
+    eBay            Done
+    Shein           Done
+    Temu            Done
+    Emag            Done
+    Taiwangun       Done
+Total: 6
+
+
+News & Blogs
+    BBC             Done
+    NYtimes         Done
+    Daily Mail      Done
+    Forbes          Done
+    Medium          Done
+    BuzzFeed        Done
+Total: 6
+
+
+Business/ Corporate Homepages
+    IBM             Done
+    Microsoft       Done
+    Samsung         Done
+    Apple           Done
+    Oracle          Done
+Total: 5
+
+
+Socials
+    Tiktok          Done
+    X               Done
+    LinkedIN        Done
+    Instagram       Done
+    Reddit          Done
+    Facebook        Done
+Total: 6
+
+
+Streaming and Entertainment
+    Youtube         Done
+    Netflixs
+    Spotify
+    Twitch
+Total: 4
+
+
+Educational
+    Skillshare      Done
+    Duolingo        Done
+    Coursera        Done
+    Udemy           Done
+Total: 4
+
+Booking
+    Booking         Done
+    Airbnb          Done
+    Tripadvisor     Done
+Total: 3
+
+Miscellaneous
+    Hustlers Uni.   Done
+    Auto24h         Done
+    Japanos         Done
+Total: 3
+
+Total: 37

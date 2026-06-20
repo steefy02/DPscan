@@ -1,0 +1,110 @@
+{
+  "platform_type": "E-commerce Marketplace",
+  "dark_patterns": [
+    {
+      "step": "1.png, 2.png, 3.png",
+      "DP_name": "Activity Message",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Products consistently display review counts (e.g., '168,119', '100K+ sold', '12,478 reviews') and sales volume badges across all product pages to exploit bandwagon effect and create false social validation without disclosing review authenticity or timing."
+    },
+    {
+      "step": "2.png, 3.png",
+      "DP_name": "Reference Pricing",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Multiple products display struck-through 'RRP' (Recommended Retail Price) significantly higher than current prices (e.g., 'RRP 66.46Lei' vs '55.20Lei'), creating false discount perception. No evidence these reference prices were ever genuinely charged or that they represent legitimate comparison prices."
+    },
+    {
+      "step": "1.png, 2.png, 3.png",
+      "DP_name": "High Demand",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Products display high sales volume indicators ('100K+ sold', '15K+ sold', '#1 Best-Selling Item') and category-specific bestseller badges to create artificial urgency and perceived scarcity, pressuring immediate purchase without adequate reflection."
+    },
+    {
+      "step": "1.png, 2.png, 3.png",
+      "DP_name": "Endorsements and Testimonials",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "Star ratings (4.5-5 stars) paired with high review counts ('12,478 reviews', '1,165 reviews') displayed prominently on every product page. 'All reviews are from verified purchases' label adds credibility framing, but review authenticity and bias cannot be verified from interface alone."
+    },
+    {
+      "step": "1.png, 2.png",
+      "DP_name": "Visual Prominence",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "Bright orange 'Join Now' seller recruitment button positioned prominently in header across multiple pages with higher visual weight than product browsing content, prioritizing platform seller acquisition over consumer shopping experience."
+    },
+    {
+      "step": "4.png",
+      "DP_name": "False Hierarchy",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "Prominent orange 'Checkout' button in right sidebar is visually dominant, while critical disclaimer 'Item availability and pricing are not guaranteed until payment is final' is displayed in small grey text below, de-emphasizing important purchase conditions."
+    },
+    {
+      "step": "4.png",
+      "DP_name": "Hidden Information",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "Disclaimers stating 'Item availability and pricing are not guaranteed until payment is final' and 'You will not be charged until you review this order on the next page' are presented in small grey text, making them practically unnoticeable compared to prominent checkout button and trust badges."
+    },
+    {
+      "step": "5.png",
+      "DP_name": "Forced Registration",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Mandatory sign-in modal blocks checkout access and requires email/phone entry before proceeding. No guest checkout option is visible, forcing account creation to complete the purchase."
+    },
+    {
+      "step": "5.png",
+      "DP_name": "Privacy Zuckering",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "Modal frames data collection as necessary for checkout ('Sign in to checkout') while small legal text acknowledges Terms and Privacy Policy without explicit disclosure of data usage scope beyond transaction processing."
+    },
+    {
+      "step": "6.png",
+      "DP_name": "Feedforward Ambiguity",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "User clicked 'All data will be encrypted' expecting encryption settings or information, but was redirected to standard checkout form instead. The link label misrepresents what outcome clicking it produces."
+    },
+    {
+      "step": "6.png",
+      "DP_name": "Information without Context",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Security badges ('PCI DSS', 'APWG') and encryption assurances displayed in sidebar lack explanation of what these certifications mean, presenting technical jargon without context that could confuse users about actual data protection level."
+    },
+    {
+      "step": "7.png",
+      "DP_name": "Drip Pricing / Hidden Costs",
+      "type": "D",
+      "confidence": "high",
+      "reasoning": "Handling fee (25.00Lei) and COD fee (5.00Lei) are revealed only at final checkout stage, not disclosed on product pages or initial cart. These charges increase final price from 55.20Lei to 85.20Lei (54% increase), representing a material cost increase withheld until late in purchase process."
+    },
+    {
+      "step": "7.png",
+      "DP_name": "Bad Defaults / Preselection",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "Handling fee and COD fee are included without user opt-out option on checkout page. Platform-favorable defaults that increase revenue are selected without prior user consent, requiring active steps to understand cost breakdown."
+    },
+    {
+      "step": "7.png",
+      "DP_name": "Hidden Information",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "COD fee tooltip stating 'non-refundable' and applies to 'all COD orders' is only visible via small info icon tooltip, not prominently displayed before user commits to COD payment method selection."
+    },
+    {
+      "step": "1.png, 2.png, 3.png, 4.png, 7.png",
+      "DP_name": "Pressured Selling",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "Star ratings, high review counts, bestseller badges, sales volume indicators, and free shipping promotions are prominently displayed across all pages to create anchoring effect and social proof, pressuring purchase through cumulative psychological pressure rather than product merit."
+    }
+  ]
+}

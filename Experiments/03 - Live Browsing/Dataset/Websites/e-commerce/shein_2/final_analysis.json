@@ -1,0 +1,201 @@
+{
+  "platform_type": "E-commerce (fast fashion retailer)",
+  "dark_patterns": [
+    {
+      "step": "2.png",
+      "DP_name": "Reference Pricing",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Struck-through original prices displayed alongside lower current prices with discount percentages (-21%, -17%, -16%). No evidence provided that reference prices were ever genuinely charged; creates false impression of significant savings."
+    },
+    {
+      "step": "2.png",
+      "DP_name": "Activity Message",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Products display '#1 Cele mai vândute' (ranked #1 best-selling) badges exploiting bandwagon effect by implying social validation and competitive interest, pressuring users to purchase based on claimed popularity."
+    },
+    {
+      "step": "3.png",
+      "DP_name": "High Demand",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "'HOT' labels appear on color variants signaling high demand and creating pressure to purchase immediately. Accuracy of demand claim is unverifiable from interface."
+    },
+    {
+      "step": "3.png",
+      "DP_name": "Endorsements and Testimonials",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "1000+ customer reviews with 5-star rating prominently displayed. Source, recency, and authenticity of reviews cannot be verified; they may be curated to show only positive feedback."
+    },
+    {
+      "step": "4.png",
+      "DP_name": "Activity Message",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Displays '92% dintre clienți au considerat că mărimea este potrivită' (92% of customers found size suitable), exploiting bandwagon effect to create social validation pressure and artificial consensus."
+    },
+    {
+      "step": "5.png",
+      "DP_name": "Drip Pricing / Hidden Costs",
+      "type": "D",
+      "confidence": "high",
+      "reasoning": "Shipping cost withheld from initial cart view; text states 'Taxa de livrare: Calculat la finalizarea comenzii' (Shipping tax calculated at checkout completion), deferring cost disclosure until final step. Confirmed on step 7 where full fee breakdown appears at checkout."
+    },
+    {
+      "step": "5.png",
+      "DP_name": "Activity Message",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "Item shows '2.8k+ vândut(e)' (2.8k+ sold) to create social proof and bandwagon effect, pressuring purchase through perceived popularity."
+    },
+    {
+      "step": "6.png",
+      "DP_name": "Forced Registration",
+      "type": "D",
+      "confidence": "high",
+      "reasoning": "Modal blocks access to checkout completion, requiring phone/email entry before proceeding. Checkout flow was already initiated at step 5, making registration a gate to a task that should not require it at this stage."
+    },
+    {
+      "step": "6.png",
+      "DP_name": "False Hierarchy",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Large black 'CONTINUARE' button dominates the modal, while 'Nu îți poți accesa contul?' (Can't access account?) link is small, blue, and subordinate, steering users toward registration over account recovery."
+    },
+    {
+      "step": "7.png",
+      "DP_name": "Drip Pricing / Hidden Costs",
+      "type": "D",
+      "confidence": "high",
+      "reasoning": "Multiple fees revealed progressively in checkout: product price (16,87Lei), shipping fee (25,73Lei), manipulation fee (26,26Lei), and handling fee. Total jumps from 16,87Lei to 68,86Lei, confirming drip pricing pattern identified in step 5 suspicion."
+    },
+    {
+      "step": "7.png",
+      "DP_name": "Bad Defaults / Preselection",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "Checkbox 'Asociază acest card la contul meu' (Associate this card with my account) is pre-checked by default, requiring user to actively uncheck it to prevent unwanted card association."
+    },
+    {
+      "step": "7.png",
+      "DP_name": "Hidden Information",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "'Taxă de manipulare' (handling/manipulation fee) of 26,26Lei appears in order summary without clear explanation of what it covers. Information icon lacks visible context on single screen."
+    },
+    {
+      "step": "10.png",
+      "DP_name": "Information without Context",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Three verification requirements presented before account deletion (identity document verification, order finalization, deactivate portfolio) with no explanation for why these prerequisites must be completed or their purpose."
+    },
+    {
+      "step": "10.png",
+      "DP_name": "Persuasive Language",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "Preamble uses cautionary language ('Odata sterse, conturile nu pot fi restaurate' - Once deleted, accounts cannot be restored) to discourage deletion, framing it as permanent rather than presenting neutral information."
+    },
+    {
+      "step": "11.png",
+      "DP_name": "Nagging",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "Modal dialog interrupts user's task with mandatory acknowledgment required. No close/dismiss button visible besides OK, forcing interaction with dialog to proceed."
+    },
+    {
+      "step": "11.png",
+      "DP_name": "Hidden Information",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Critical information about account deletion process (requirement to verify via email/phone) is presented only within modal pop-up, not visible on main account deletion page, burying key procedural details."
+    },
+    {
+      "step": "12.png",
+      "DP_name": "Complex Language",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Privacy notice uses excessively complex sentence structure with nested clauses and legal jargon, making it practically incomprehensible to average users."
+    },
+    {
+      "step": "12.png",
+      "DP_name": "Hidden Information",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "Critical privacy controls and user rights are buried within dense paragraphs of fine print rather than presented as clearly actionable items."
+    },
+    {
+      "step": "16.png",
+      "DP_name": "Hidden Information",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Critical information about Google Analytics data processing and third-party data transfers (Google Ireland Ltd., Dublin 4, Ireland) is embedded in fine-print body text, making privacy implications practically inaccessible."
+    },
+    {
+      "step": "16.png",
+      "DP_name": "Complex Language",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Dense, convoluted Romanian legal jargon and complex sentence structures obscure critical information about data collection and third-party sharing, making it practically incomprehensible."
+    },
+    {
+      "step": "17.png",
+      "DP_name": "Complex Language",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Entire document uses dense legal jargon, convoluted sentences with multiple embedded clauses in Romanian, making it difficult for average users to understand what data is collected and how it will be used."
+    },
+    {
+      "step": "19.png",
+      "DP_name": "Intermediate Currency",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Platform uses points-based system ('puncte') as virtual currency. Users must accumulate and manage points rather than direct currency, obscuring real monetary value of transactions and creating psychological distance from actual spending."
+    },
+    {
+      "step": "20.png",
+      "DP_name": "Countdown Timer",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Multiple coupons display countdown timers showing exact expiration dates/times. Creates artificial urgency pressuring immediate purchase rather than allowing thoughtful shopping decisions."
+    },
+    {
+      "step": "20.png",
+      "DP_name": "False Hierarchy",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Black 'Cumpără' buttons are visually prominent and large on each coupon card, while detailed coupon information is in smaller text. Platform emphasizes purchase action over allowing careful review of coupon conditions."
+    },
+    {
+      "step": "20.png",
+      "DP_name": "Limited Time Message",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Red 'NOU' (NEW) labels and expiration timers throughout page create sense that offers are disappearing soon, creating urgency without transparent disclosure of true offer frequency."
+    },
+    {
+      "step": "20.png",
+      "DP_name": "High Demand",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "Discount percentages displayed prominently in large red text without context about how many users have claimed coupons or stock availability, creating perceived scarcity."
+    },
+    {
+      "step": "10.png",
+      "DP_name": "Immortal Accounts",
+      "type": "D",
+      "confidence": "high",
+      "reasoning": "Account deletion requires multiple verification steps (identity document, order finalization, portfolio deactivation) with unclear purpose, functioning as barriers to deletion. Step 11 reveals deletion is not permanent—requires email verification, suggesting account may be deactivated rather than deleted."
+    },
+    {
+      "step": "11.png",
+      "DP_name": "Forced Grace Period",
+      "type": "D",
+      "confidence": "medium",
+      "reasoning": "Account deletion request mentions email/phone verification requirement, suggesting processing period exists. The flow indicates deletion is not immediate but requires verification, though full grace period terms are not explicitly displayed."
+    }
+  ]
+}

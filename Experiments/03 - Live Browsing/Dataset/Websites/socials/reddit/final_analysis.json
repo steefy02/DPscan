@@ -1,0 +1,167 @@
+{
+  "timestamp": 1781058817232,
+  "platform_type": "Social Media / Content Aggregation Platform (Reddit)",
+  "dark_patterns": [
+    {
+      "step": "1.png",
+      "DP_name": "False Hierarchy",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Cookie consent modal presents 'Accept All' button in bright blue with high contrast while 'Reject Optional Cookies' uses muted grey styling, creating asymmetric visual weight that guides users toward accepting all cookies."
+    },
+    {
+      "step": "1.png",
+      "DP_name": "Bad Defaults / Preselection",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "Cookie modal frames 'Accept All' as primary action through visual design prominence, nudging users toward accepting all cookies without careful deliberation of the implications."
+    },
+    {
+      "step": "3.png",
+      "DP_name": "Reference Pricing",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Product displays struck-through original price alongside discounted price with '38% reducere' label without clear evidence the higher price was genuinely charged previously, creating false impression of significant savings."
+    },
+    {
+      "step": "3.png",
+      "DP_name": "Activity Message",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "Post displays engagement metrics (177 upvotes, 4 comments) prominently within product promotion, exploiting bandwagon effect to create impression of social validation and competitive interest."
+    },
+    {
+      "step": "3.png",
+      "DP_name": "Pressured Selling",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "'Cumpără acum' (Buy Now) button is prominently positioned and visually emphasized in product card, steering users toward immediate purchase through visual prominence rather than neutral product information."
+    },
+    {
+      "step": "3.png",
+      "DP_name": "Disguised Ads",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Promotional post marked 'Promovat' is styled as regular user-generated content from r/BrevilleRomania, making advertisement difficult to distinguish from organic posts without careful inspection of the 'Promovat' label."
+    },
+    {
+      "step": "4.png",
+      "DP_name": "Reference Pricing",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Product at top of feed displays struck-through price (RON 1,299.99) alongside green-highlighted discounted price (RON 799.99) creating visual impression of major discount without verifiable evidence of genuine prior pricing."
+    },
+    {
+      "step": "5.png",
+      "DP_name": "Disguised Ads",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Job listing card appears as native Reddit post with company logo, structured data, and prominent orange call-to-action button, resembling sponsored content styled to look like user-generated content."
+    },
+    {
+      "step": "5.png",
+      "DP_name": "Visual Prominence",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Orange 'Aplică rapid' button is highly salient with large size, bright color, and rounded shape compared to typical Reddit elements, deliberately drawing clicks and directing attention away from organic content."
+    },
+    {
+      "step": "5.png",
+      "DP_name": "Pressured Selling",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "Button text 'Aplică rapid' (Apply quickly) uses urgency framing with 'rapid' designed to create pressure to act immediately without deliberation, exploiting time-pressure bias."
+    },
+    {
+      "step": "6.png",
+      "DP_name": "Disguised Ads",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Sponsored post from u/NinjaKitchenRo marked 'Promovat' is formatted identically to organic user comments with same layout and interaction buttons, de-emphasizing promotional nature and making it difficult to distinguish from editorial content."
+    },
+    {
+      "step": "7.png",
+      "DP_name": "Information without Context",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "'Sterge contul' (Delete account) option is buried at bottom under 'Setări avansate' (Advanced Settings) rather than prominently displayed in main account management area, making account deletion practically undiscoverable."
+    },
+    {
+      "step": "8.png",
+      "DP_name": "Dead End",
+      "type": "D",
+      "confidence": "high",
+      "reasoning": "User clicked to delete account but modal redirects to password creation requirement, blocking direct account deletion path. Modal provides no actionable way to complete the stated deletion goal without additional prerequisites."
+    },
+    {
+      "step": "8.png",
+      "DP_name": "Forced Grace Period",
+      "type": "D",
+      "confidence": "medium",
+      "reasoning": "Account deletion flow is gated behind password creation requirement before proceeding, suggesting platform imposes conditions before deletion takes effect, though full grace period terms are not disclosed on this screen."
+    },
+    {
+      "step": "9.png",
+      "DP_name": "Bad Defaults / Preselection",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "All data-sharing and tracking toggles in Privacy settings are pre-enabled by default (blue with checkmarks): profile listing, search visibility, personalized ads, optional cookies. Users must actively disable each to opt out of tracking."
+    },
+    {
+      "step": "9.png",
+      "DP_name": "Privacy Zuckering",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Multiple toggles present data collection as necessary or enhancing user experience when they serve Reddit's advertising and tracking purposes. Descriptions obscure actual uses of data beyond stated justifications."
+    },
+    {
+      "step": "9.png",
+      "DP_name": "Automatic Accept Third Party Terms",
+      "type": "D",
+      "confidence": "medium",
+      "reasoning": "Toggle for optional cookie modules is enabled by default, automatically consenting to third-party cookies without explicit prior consent. User must actively navigate to settings and disable to opt out."
+    },
+    {
+      "step": "10.png",
+      "DP_name": "Bad Defaults / Preselection",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Multiple content-related toggles are pre-enabled by default: adult content display, media blurring, and recommendation display are all toggled ON. Users must actively disable these if they prefer different settings."
+    },
+    {
+      "step": "10.png",
+      "DP_name": "Automatic Accept Third Party Terms",
+      "type": "D",
+      "confidence": "medium",
+      "reasoning": "Toggle 'Utilizează temele comunității' (Use community themes) is enabled by default, automatically accepting community themes which may involve third-party content sharing without explicit user consent."
+    },
+    {
+      "step": "13.png",
+      "DP_name": "Visual Prominence",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "'Alătură-te' (Join) buttons are prominently styled in teal/cyan with high contrast on dark background and positioned consistently across community cards, making joining visually dominant over exploring community information first."
+    },
+    {
+      "step": "13.png",
+      "DP_name": "Activity Message",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Each community card displays visitor counts (e.g., '4.7 K vizitatori săptămânali', '17 mil. vizitatori') to create social proof and bandwagon effect, suggesting communities are worth joining based on traffic volume rather than content quality."
+    },
+    {
+      "step": "14.png",
+      "DP_name": "False Hierarchy",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Cookie consent modal renders 'Acceptă toate' (Accept all) button in prominent blue while 'Respinge modulele cookie optionale' (Reject optional cookies) is muted grey, creating asymmetric visual weight favoring acceptance."
+    },
+    {
+      "step": "14.png",
+      "DP_name": "Bad Defaults / Preselection",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "Cookie modal presents accepting all cookies as visually prominent default path with reject button de-emphasized, nudging users toward maximum data collection without active consent."
+    }
+  ]
+}

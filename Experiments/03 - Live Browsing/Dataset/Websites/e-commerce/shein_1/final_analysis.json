@@ -1,0 +1,103 @@
+{
+  "platform_type": "E-commerce (fashion retail)",
+  "dark_patterns": [
+    {
+      "step": "1.png",
+      "DP_name": "Nagging",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Unsolicited modal popup with coupon offers appears on homepage load, blocking core content access until dismissed. Classic nagging pattern with mandatory interaction or dismissal required."
+    },
+    {
+      "step": "1.png",
+      "DP_name": "Fear of Missing Out",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Modal displays high-value coupons (68%, 63% discounts) labeled 'Utilizator nou' (New user) with time limits and usage restrictions, creating artificial urgency to collect offers immediately before expiration."
+    },
+    {
+      "step": "1.png",
+      "DP_name": "False Hierarchy",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Large, prominent black 'Colectează tot' button is visually dominant compared to small X close button, guiding users toward accepting offers rather than dismissing the modal."
+    },
+    {
+      "step": "1.png",
+      "DP_name": "Bad Defaults / Preselection",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "Modal appears automatically on page load with multiple coupons pre-displayed as default offerings, requiring active dismissal without user request for these promotions."
+    },
+    {
+      "step": "3.png",
+      "DP_name": "Reference Pricing",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Product card displays struck-through reference price (45.18 Lei) alongside discounted current price (37.49 Lei) with '-17%' label, exploiting anchoring bias to create false impression of savings."
+    },
+    {
+      "step": "3.png",
+      "DP_name": "Activity Message",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Multiple product cards display '#Cele mai vândute' (Most sold) badges with specific rankings (#3, #6, #2), exploiting bandwagon effect and social proof to create impression of competitive interest and validation."
+    },
+    {
+      "step": "3.png",
+      "DP_name": "False Hierarchy",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "Add-to-cart buttons are positioned prominently across product cards in high-visibility locations, while comparison and wishlist options are less prominent, nudging users toward immediate purchase over deliberation."
+    },
+    {
+      "step": "4.png",
+      "DP_name": "Games for Other Purposes",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Interactive game/animation modal requests users to click moving images without clear purpose or consent disclosure. The visual engagement appears designed to collect interaction data and behavioral tracking beyond simple entertainment."
+    },
+    {
+      "step": "4.png",
+      "DP_name": "False Hierarchy",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Black 'Confirmă' button is visually prominent and centered while 'Reîmprospătare' appears as secondary option with lower visual weight, nudging users toward confirming the interactive task without equal consideration of alternatives."
+    },
+    {
+      "step": "4.png",
+      "DP_name": "Privacy Zuckering",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "Modal requests interaction with moving images/logos (brand recognition game) without disclosing that this data is collected for analytics, profiling, or third-party purposes beyond the visible game mechanic."
+    },
+    {
+      "step": "5.png & 6.png & 7.png & 8.png",
+      "DP_name": "Nagging",
+      "type": "D",
+      "confidence": "high",
+      "reasoning": "Multiple verification/CAPTCHA modals appear sequentially across steps 5-8, all blocking access to main content with similar interactive puzzle mechanics. The recurring pattern across multiple interactions constitutes dynamic nagging, disrupting user browsing session with repeated unsolicited interruptions."
+    },
+    {
+      "step": "6.png & 7.png & 8.png",
+      "DP_name": "Small or Moving Close Button",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Across multiple verification modals, the X close button is positioned in the top-right corner as a small, low-contrast element against white background, making it harder to locate than the prominent 'Confirmă' button below, designed to encourage modal interaction rather than dismissal."
+    },
+    {
+      "step": "2.png & 3.png",
+      "DP_name": "Drip Pricing / Hidden Costs",
+      "type": "D",
+      "confidence": "moderate",
+      "reasoning": "Product prices are displayed without shipping fees, taxes, or service charges visible on product listing pages. SHEIN's known pattern involves revealing additional costs only during final checkout, consistent with drip pricing that withholds total cost until late in purchase process."
+    },
+    {
+      "step": "5.png, 6.png, 7.png, 8.png",
+      "DP_name": "Trick Questions",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "Verification modals request users to 'click on the correct images from left to right in order' with small, visually similar numbered icons or unclear visual distinctions, creating ambiguity about correct interaction sequence and which elements constitute the 'correct' images."
+    }
+  ]
+}

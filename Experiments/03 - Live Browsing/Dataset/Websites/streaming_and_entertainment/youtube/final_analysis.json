@@ -1,0 +1,90 @@
+{
+  "timestamp": 1781096408131,
+  "platform_type": "YouTube - Video streaming and social media platform",
+  "dark_patterns": [
+    {
+      "step": "1.png",
+      "DP_name": "Infinite Scrolling",
+      "type": "D",
+      "confidence": "high",
+      "reasoning": "Homepage displays continuous grid of video recommendations with no visible endpoint. Confirmed across steps 4.png and 9.png where multiple feed sections (main feed, Shorts, recommendations) show continuous content loading without natural stopping points."
+    },
+    {
+      "step": "1.png",
+      "DP_name": "Auto-Play",
+      "type": "D",
+      "confidence": "high",
+      "reasoning": "Step 2.png confirms auto-play functionality with 'Next' section showing queued content ready to play automatically. Steps 5.png and 8.png demonstrate Shorts automatically play videos on page load and auto-advance to next content without user action."
+    },
+    {
+      "step": "1.png",
+      "DP_name": "Customisation",
+      "type": "D",
+      "confidence": "high",
+      "reasoning": "Step 1.png shows personalized category recommendations (Gordon Ramsay, Law enforcement). Steps 8.png and 9.png confirm Shorts feed is algorithmically tailored to user viewing history. The personalization is optimized for engagement maximization rather than user control."
+    },
+    {
+      "step": "1.png",
+      "DP_name": "Addictive Design",
+      "type": "D",
+      "confidence": "high",
+      "reasoning": "Across multiple steps (1.png, 5.png, 8.png, 9.png), YouTube combines infinite scrolling, auto-play mechanics, and variable reward engagement metrics (view counts, likes, comments). Steps 5.png and 9.png explicitly show how Shorts section creates continuous engagement loop with no natural pause points."
+    },
+    {
+      "step": "2.png",
+      "DP_name": "Disguised Ads",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Step 2.png shows sponsored Comanda Glovo ad embedded in video feed with minimal visual differentiation beyond small 'Sponsored' label. Confirmed across steps 4.png, 6.png, and 7.png where sponsored content (Cursor ad, Superbet, medical services) are styled identically to organic content with only small sponsor labels, blending paid with organic recommendations."
+    },
+    {
+      "step": "3.png",
+      "DP_name": "False Hierarchy",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Step 3.png shows YouTube Premium trial modal with '1 month trial' button rendered large, white, and prominent while 'No thanks' button is small, dark, and de-emphasized. The visual hierarchy clearly steers users toward accepting the trial."
+    },
+    {
+      "step": "3.png",
+      "DP_name": "Forced Continuity",
+      "type": "D",
+      "confidence": "high",
+      "reasoning": "Step 3.png displays '1 month trial' offer with only small, de-emphasized text 'Terms apply. Cancel anytime' visible. Standard free trial practice auto-converts to paid subscription; the hidden terms and minimal disclosure of auto-renewal create conditions typical of forced continuity patterns, though the full flow does not capture subscription confirmation or cancellation stages."
+    },
+    {
+      "step": "3.png",
+      "DP_name": "Hidden Information",
+      "type": "H",
+      "confidence": "high",
+      "reasoning": "Step 3.png shows 'Terms apply. Cancel anytime' text is positioned below the call-to-action button and rendered in small, low-contrast font, making critical cancellation and billing information practically inaccessible. The full terms are hidden behind a link, not disclosed upfront."
+    },
+    {
+      "step": "3.png",
+      "DP_name": "Pressured Selling",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "Step 3.png modal interrupts user experience with premium subscription offer emphasizing 'great price' and 'family members' benefits. The combination of visual hierarchy, urgency framing, and social proof exploits anchoring and scarcity bias to pressure conversion."
+    },
+    {
+      "step": "5.png",
+      "DP_name": "Activity Message",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Step 5.png displays prominent engagement metrics (10K likes, 119 comments, 55K shares) on the right side of Shorts interface. Confirmed across steps 7.png and 9.png where view counts (1.4M views, 384K views, 198K views, 96K views) are prominently displayed on recommendations. These metrics exploit the bandwagon effect to create social validation pressure."
+    },
+    {
+      "step": "10.png",
+      "DP_name": "Bad Defaults / Preselection",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "Step 10.png cookie consent modal extensively describes data uses (personalization, ad targeting, analytics) activated by 'Accept all' button, while 'Reject all' offers no such framing. The modal's detailed disclosure of benefits from accepting while minimizing rejection option creates default pressure toward maximum data sharing."
+    },
+    {
+      "step": "10.png",
+      "DP_name": "Privacy Zuckering",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "Step 10.png frames cookie consent and data collection for 'personalized content' and 'personalized ads' as flowing from user choice, potentially obscuring that Google's behavioral tracking and ad targeting operate independently. The modal conflates voluntary consent with practices the platform conducts regardless."
+    }
+  ]
+}

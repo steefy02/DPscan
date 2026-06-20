@@ -1,0 +1,76 @@
+{
+  "timestamp": 1781040309498,
+  "platform_type": "News/Media - Subscription-based Digital Publication",
+  "dark_patterns": [
+    {
+      "step": "2.png",
+      "DP_name": "False Hierarchy",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "The 'Continue to checkout' button is prominently displayed in large black with high contrast, while 'Continue without subscribing' is relegated to small underlined text below, visually de-emphasizing the user-favored option of not subscribing."
+    },
+    {
+      "step": "2.png",
+      "DP_name": "Visual Prominence",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "The subscription card with pricing dominates the upper portion of the page, while the non-subscription alternative is positioned below and minimally styled, drawing attention away from the free option."
+    },
+    {
+      "step": "3.png",
+      "DP_name": "Bad Defaults / Preselection",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "The €0.50/week subscription tier is pre-selected via filled radio button before user interaction, requiring active deselection to choose the labeled 'BEST VALUE' annual option, nudging users toward the more expensive recurring payment."
+    },
+    {
+      "step": "3.png",
+      "DP_name": "False Hierarchy",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "The €0.50/week plan is pre-selected and presented first despite the €20/year plan being labeled 'BEST VALUE', prioritizing the higher-cost weekly option through preselection and placement order."
+    },
+    {
+      "step": "2.png",
+      "DP_name": "Drip Pricing / Hidden Costs",
+      "type": "D",
+      "confidence": "high",
+      "reasoning": "Pricing disclosure reveals a two-tiered cost structure (€0.50/week intro billed as €2 every four weeks for six months, then €12 thereafter). The substantial price jump from €2 to €12 after six months is obscured by the initial low price anchor, with the full cost implications only revealed in small text."
+    },
+    {
+      "step": "3.png",
+      "DP_name": "Drip Pricing / Hidden Costs",
+      "type": "D",
+      "confidence": "high",
+      "reasoning": "The €0.50/week tier discloses in small text that it is 'Billed as €2 every four weeks for your first six months, then €12 thereafter', obscuring the true cost escalation. The initial low price does not reflect the actual amount charged, with full cost implications hidden until committed."
+    },
+    {
+      "step": "1.png",
+      "DP_name": "Forced Registration",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "A registration gate blocks access to article content with an email field and Continue button before the user can read the full article, requiring account creation or login despite news reading not inherently requiring personalization."
+    },
+    {
+      "step": "1.png",
+      "DP_name": "Privacy Zuckering",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "The registration prompt frames account creation as necessary to access 'limited free articles, news alerts, select newsletters, podcasts and some daily games,' appearing designed to collect email addresses primarily for marketing purposes rather than strictly necessary service delivery."
+    },
+    {
+      "step": "6.png",
+      "DP_name": "Hidden Information",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "The 'Delete your account' option is presented with minimal visual emphasis at the bottom of the page with vague description, requiring navigation to confirm actual deletion terms, conditions, or potential friction in the deletion flow."
+    },
+    {
+      "step": "8.png",
+      "DP_name": "Forced Grace Period",
+      "type": "D",
+      "confidence": "moderate",
+      "reasoning": "After confirming deletion, the page states deletion 'may take a few minutes' but does not explicitly disclose whether there is a mandatory waiting period before permanent deletion or whether logging back in cancels the request, creating uncertainty about the actual finality of the deletion action."
+    }
+  ]
+}

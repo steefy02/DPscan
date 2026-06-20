@@ -1,0 +1,368 @@
+[
+  {
+    "image_name": "1.png",
+    "image_id": 1,
+    "url": "https://www.emag.ro/",
+    "trigger": null,
+    "ground_truth": ["Nagging", "Small or Moving Close Button"],
+    "model_response": {
+      "platform_type": "E-commerce",
+      "description": "Romanian e-commerce site (eMAG) homepage with product categories sidebar, promotional banner, and two overlapping modal popups. Main modal promotes a mobile app with -50 RON discount offer on first order (minimum 150 RON). Second modal (right) shows a -100 RON voucher offer. Both modals are layered over homepage content.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Nagging",
+          "confidence": "high",
+          "reasoning": "Unsolicited modal popup interrupts user's browsing experience, displaying promotional offer for mobile app with prominent discount messaging and urgency framing ('Pentru tine' - 'For you'). Modal is placed centrally and blocks content access."
+        },
+        {
+          "DP_name": "Visual Prominence",
+          "confidence": "high",
+          "reasoning": "The modal popup features a large red discount badge (%-symbol) at top and prominent red text ('-50 lei la prima comanda in app!') that dominates the visual hierarchy, drawing attention away from organic site browsing and toward the app promotion."
+        },
+        {
+          "DP_name": "Fear of Missing Out",
+          "confidence": "high",
+          "reasoning": "Popup combines urgency ('la prima comanda' - 'on first order'), scarcity framing (minimum order requirement of 150 RON), and discount messaging to pressure immediate app download without allowing user to deliberate."
+        },
+        {
+          "DP_name": "Small or Moving Close Button",
+          "confidence": "medium",
+          "reasoning": "The X close button (top-right of modal) is relatively small and low-contrast compared to the prominent promotional content, making dismissal less visually obvious than engagement with the offer."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Forced Continuity",
+          "confidence": "low",
+          "reasoning": "Promotion mentions app-only discount ('prima comanda in app'), suggesting potential auto-renewal or continuous engagement design. Would need to observe whether downloading app defaults to auto-replenishment or subscription."
+        },
+        {
+          "DP_name": "Reduced Friction",
+          "confidence": "medium",
+          "reasoning": "Modal prominently features app download pathway with direct action button ('Pentru tine'), while standard web browsing path remains obscured behind the popup. Requires observation of whether web checkout is made deliberately more cumbersome."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "2.png",
+    "image_id": 2,
+    "url": "https://www.emag.ro/",
+    "trigger": {
+      "type": "click",
+      "text": "Inchide"
+    },
+    "ground_truth": ["Reference Pricing", "Activity Message"],
+    "model_response": {
+      "platform_type": "E-commerce (retail electronics/general goods)",
+      "description": "Landing page showing promotional products for young people ('Promotii pentru tine' = 'Promos for you'). Features a horizontally scrollable carousel of 5 product cards with pricing, ratings, and call-to-action buttons, followed by category tiles below. Page is in Romanian language. User arrived via 'Inchide' (close) action, suggesting prior interaction with a modal or overlay.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Reference Pricing",
+          "confidence": "high",
+          "reasoning": "Product card 2 displays struck-through price '67.02 Lei' next to current price '63.65 Lei' (5% reduction). Card 3 shows 'PRP: 210.47 Lei' struck-through alongside current '149.99 Lei' (29% reduction). These reference prices lack context and may not reflect genuine original pricing."
+        },
+        {
+          "DP_name": "Low Stock Message",
+          "confidence": "medium",
+          "reasoning": "Product cards display red promotional badges ('Super Pret', '-7%', 'Genius Deals', 'Smart Deals') without quantitative stock information, but the visual urgency framing and color intensity create scarcity pressure typical of the pattern."
+        },
+        {
+          "DP_name": "Activity Message",
+          "confidence": "medium",
+          "reasoning": "Product cards display customer review counts in parentheses (e.g., '(182)', '(8)', '(12)') and star ratings, leveraging social proof and bandwagon effect to suggest popularity and validation."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Customisation",
+          "confidence": "medium",
+          "reasoning": "Section heading 'Promotii pentru tine' (Promos for you) and presence of category tiles matching user interests suggest personalized content targeting. Whether this is genuinely based on user data or a standard section requires observing navigation flow and account data usage."
+        },
+        {
+          "DP_name": "Nagging",
+          "confidence": "medium",
+          "reasoning": "Dark banner at bottom ('Vrei si premii! • A inceput Revolutia Preturilor cu su...') appears to be promotional overlay/persistent notification. User arrived via 'Inchide' action, suggesting prior modal. Whether this recurs across sessions requires observing return visits."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "3.png",
+    "image_id": 3,
+    "url": "https://www.emag.ro/stick-memorie-siks-256-gb-2-in-1-cu-usb-3-0-si-type-c-rotativ-360-waterproof-compatibil-cu-dispozitive-cu-port-type-c-compatibilitate-otg-high-speed-gri-negru-stk256c02/pd/DN3KYXYBM/?ref=profiled_categories_campaign_ml_1_3&provider=rec&recid=rec_107_9ce6ae077690721a6ddfd3fcbf4bcd2e6dbe9604bb3b49c4cc0403274b15feb7_1781038218&scenario_ID=107",
+    "trigger": {
+      "type": "click",
+      "text": "Genius Deals\nSuper Pret"
+    },
+    "ground_truth": ["Reference Pricing", "Pressured Selling", "Visual Prominence"],
+    "model_response": {
+      "platform_type": "E-commerce (Romanian electronics retailer)",
+      "description": "Product page for a USB memory stick (SIKS 256GB) on eMAG. The page displays pricing, product specifications, delivery options, payment plans, and promotional offers. Key elements include: a struck-through reference price (210+ Lei) next to the current price (149.99 Lei); a voucher offer (-10% Extra); multiple payment plan options (4-rate and 6-rate with 0% interest); a prominent blue promotional banner at the bottom offering 50 Lei cashback with My Wallet; product images; customer ratings (4.55/5 stars, 182 reviews); capacity selector buttons (8GB through 256GB, with 256GB pre-selected in black); and various badges (Genius, Super Pret, Genius Deals).",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Reference Pricing",
+          "confidence": "high",
+          "reasoning": "Struck-through price of 210+ Lei displayed alongside current price of 149.99 Lei creates impression of significant discount. The struck-through reference price lacks context about when it was charged or whether it represents the product's actual historical price on this platform."
+        },
+        {
+          "DP_name": "Pressured Selling",
+          "confidence": "high",
+          "reasoning": "Multiple pressure mechanisms combined: (1) capacity selector with 256GB pre-selected in prominent black button rather than neutral selection; (2) 'Super Pret' and 'Genius Deals' badges suggesting urgency; (3) voucher offer framed as exclusive to Genius Deals members; (4) payment plans emphasized with green '0% dobanda' (0% interest) badges to make expensive purchase seem affordable."
+        },
+        {
+          "DP_name": "Visual Prominence",
+          "confidence": "high",
+          "reasoning": "The promotional banner at bottom ('Primești 50 lei cu My Wallet') is large, bright blue with white text, positioned prominently to draw attention. The 50 Lei voucher offer appears more visually prominent than the base price, potentially steering users toward payment methods that benefit the platform."
+        },
+        {
+          "DP_name": "Low Stock Message",
+          "confidence": "medium",
+          "reasoning": "The 'Super Pret' badge combined with delivery estimate ('Estimat livrare în: Sibiu') and emphasis on limited-time nature of Genius Deals may create false scarcity, though the message is not explicitly stating stock limitation. The urgency framing encourages immediate purchase."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Sneak into Basket",
+          "confidence": "medium",
+          "reasoning": "The 'Salveaza voucher' button and prominent voucher offer may automatically add voucher benefits or commitments to cart. Need to observe checkout flow to confirm whether selecting or dismissing the voucher adds unexpected charges or commitments."
+        },
+        {
+          "DP_name": "Drip Pricing / Hidden Costs",
+          "confidence": "medium",
+          "reasoning": "Current visible pricing shows 149.99 Lei, but multiple payment options and voucher mechanics are presented. Need to observe checkout process to confirm whether additional fees (shipping, handling, or platform fees) are revealed later in the purchase flow."
+        },
+        {
+          "DP_name": "Bad Defaults / Preselection",
+          "confidence": "medium",
+          "reasoning": "The 256GB capacity option is pre-selected in black button while others are neutral outline buttons, making it the default choice. Confirmation needed by observing checkout to determine if user must actively change selection or if it auto-adds to basket."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "4.png",
+    "image_id": 4,
+    "url": "https://www.emag.ro/cart/products?ref=add-to-cart-module_go-to-cart_button",
+    "trigger": {
+      "type": "click",
+      "text": "Vezi detalii cos"
+    },
+    "ground_truth": ["Reference Pricing"],
+    "model_response": {
+      "platform_type": "E-commerce (Romanian online retailer - eMAG)",
+      "description": "Shopping cart/checkout page showing a single product (USB memory stick) with summary order details on the right. The page displays product price (149.99 Lei), shipping cost (crossed out as free with 'GRATUIT' label), total price, and a prominent blue 'Continua' (Continue) button. Below is a section for frequently purchased items and a voucher/coupon entry option.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Reference Pricing",
+          "confidence": "high",
+          "reasoning": "Shipping cost displayed with struck-through price '12.99 Lei' and 'GRATUIT' label creates false impression of discount. Cost is completely waived due to 'genius' loyalty program, not a temporary offer, making the struck-through reference price misleading."
+        },
+        {
+          "DP_name": "False Hierarchy",
+          "confidence": "high",
+          "reasoning": "The blue 'Continua' button is significantly larger, more prominent in color contrast, and positioned centrally compared to the subtle 'Vezi/adauga vouchere' option below it, guiding users toward checkout while de-emphasizing the voucher/discount code entry option."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Drip Pricing / Hidden Costs",
+          "confidence": "medium",
+          "reasoning": "Current page shows only product cost and shipping; additional charges (taxes, processing fees, payment method fees) may be revealed in subsequent checkout steps, which is common in e-commerce flows."
+        },
+        {
+          "DP_name": "Sneak into Basket",
+          "confidence": "low",
+          "reasoning": "Voucher section with arrow suggests expandable options that may contain pre-selected offers or default add-ons not yet visible, potentially requiring verification on next pages."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "5.png",
+    "image_id": 5,
+    "url": "https://www.emag.ro/cart/checkout",
+    "trigger": null,
+    "ground_truth": ["Reference Pricing", "Drip Pricing / Hidden Costs"],
+    "model_response": {
+      "platform_type": "E-commerce (online retail)",
+      "description": "Checkout/order summary page for an online shopping platform (eMAG, Romanian e-commerce site). Page displays order breakdown with product cost (149.99 Lei), operational fee (1.50 Lei), and delivery cost (originally 12.99 Lei, now marked as free). Payment method selection options visible at top. Primary CTA is a blue 'Trimite comanda' (Submit Order) button. Additional trust signals displayed below order summary.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Reference Pricing",
+          "confidence": "high",
+          "reasoning": "Delivery cost originally displayed as 12.99 Lei with strikethrough, now marked 'Gratuit' (free). Visual framing suggests discount, but timing and context of free delivery (appears to be a standard promotion) make reference price's legitimacy questionable without price history confirmation."
+        },
+        {
+          "DP_name": "Drip Pricing / Hidden Costs",
+          "confidence": "medium",
+          "reasoning": "Operational fee (1.50 Lei) appears only at checkout stage, not disclosed earlier in typical flow. Small but previously undisclosed charge reveals additional costs late in purchase process."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Sneak into Basket",
+          "confidence": "low",
+          "reasoning": "Multiple payment method options visible but unclear whether any come with pre-selected charges or hidden add-ons. Need to examine selection flow to confirm whether hidden items were added to cart."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "6.png",
+    "image_id": 6,
+    "url": "https://www.emag.ro/user/myaccount?ref=ua_user_dashboard",
+    "trigger": {
+      "type": "click",
+      "text": "Contul meu"
+    },
+    "ground_truth": ["Visual Prominence"],
+    "model_response": {
+      "platform_type": "E-commerce marketplace (eMAG - Romanian online retailer)",
+      "description": "User account/profile page showing personal details, account activity metrics, subscription status, and wallet promotion. Page displays user name (Stefania Bunaciu), contact information, account tenure (2 years), wallet balance (118 Lei), activity statistics, and a prominent promotional banner for a 50 lei voucher offer.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Visual Prominence",
+          "confidence": "high",
+          "reasoning": "The blue promotional banner 'Primesti 50 lei cu My Wallet' is prominently positioned at top-right with large text and contrasting colors, drawing attention away from core account management functions. The banner visually dominates the account page despite being an upsell rather than essential account functionality."
+        },
+        {
+          "DP_name": "Nagging",
+          "confidence": "medium",
+          "reasoning": "A prominent, unsolicited promotional pop-up banner appears interrupting the user's account view, offering a wallet voucher. While closeable (X button visible), it interrupts the primary task of viewing account details."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Forced Continuity",
+          "confidence": "low",
+          "reasoning": "The right panel prominently displays '118 Lei Total economii' and subscription messaging ('Cu Genius, economiile tale cresc la fiecare comanda'). This suggests an active subscription. Requires checking cancellation flow to confirm if renewal is automatic without explicit reminders."
+        },
+        {
+          "DP_name": "Roach Motel (Immortal Accounts)",
+          "confidence": "low",
+          "reasoning": "Account settings page visible with multiple menu options (Genius, Cardurile mele, Service, Retururile mele, Garantiile mele) but no obvious account deletion or account closure option visible in the left sidebar. Requires navigation through settings to confirm whether account deletion is difficult or impossible."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "7.png",
+    "image_id": 7,
+    "url": "https://www.emag.ro/help/?ref=hdr_help",
+    "trigger": null,
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "E-commerce help/support portal (eMAG - Romanian online retailer)",
+      "description": "Help landing page with search bar and FAQ categories. The page displays 'Salut! Cu ce te putem ajuta?' (Hello! How can we help?) with a search field containing placeholder text 'sterge cont' (delete account). Below are several help category cards including 'Ce este Genius?', 'Asamblare componente', 'Termene si conditii', 'Cum modific datele contului meu eMAG?', and payment/installment options. The interface is in Romanian. The search field appears to have pre-filled or suggested text about account deletion.",
+      "dark_patterns_found": false,
+      "detections": [],
+      "suspicions": [
+        {
+          "DP_name": "Privacy Maze",
+          "confidence": "low",
+          "reasoning": "Account data modification help ('Cum modific datele contului meu eMAG?') appears as a clickable category card. If account deletion or closure options require navigating through multiple pages or are buried within data modification settings, this could indicate a Privacy Maze pattern. Needs verification on subsequent pages."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "8.png",
+    "image_id": 8,
+    "url": "https://www.emag.ro/help/search/?q=sterge%20cont",
+    "trigger": {
+      "type": "click",
+      "text": "sterge cont"
+    },
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "Help/Support Center (eMAG.ro)",
+      "description": "Search results page for 'sterge cont' (delete account) query on eMAG help portal. The page displays 24 results across 24 categories. Primary content shown is 'Comenzi Genius' category with 1 result, featuring a card titled 'Ce este Genius?' with a 'Vezi mai mult' (See more) link. Navigation shows category pills at top: 'Toate Rezultatele' (24), 'Comenzi Genius' (1), 'Servicii de instalare si montaj' (2), 'Servicii' (5). User searched for account deletion but was not directed to account/account deletion content.",
+      "dark_patterns_found": true,
+      "detections": [],
+      "suspicions": [
+        {
+          "DP_name": "Dead End",
+          "confidence": "high",
+          "reasoning": "User searched for 'sterge cont' (delete account) but results page displays only 'Comenzi Genius' (Genius Orders) content unrelated to account deletion. No navigation path or actionable element visible to complete the account deletion goal."
+        },
+        {
+          "DP_name": "Information without Context",
+          "confidence": "medium",
+          "reasoning": "Help search appears to treat account deletion query as a general search rather than directing to account settings or deletion procedures. Contextually unrelated results suggest account deletion information is either absent or misclassified in the help system."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "9.png",
+    "image_id": 9,
+    "url": "https://www.emag.ro/user/security?ref=nua_security",
+    "trigger": {
+      "type": "click",
+      "text": "SB\nStefania Bunaciu\nclient eMAG de 2 ani\nComenzi\nVouchere\nMy Wallet\nSupport\n6 luni Voyo cu -50%\n\nFil"
+    },
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "e-commerce (eMag - Romanian electronics retailer)",
+      "description": "Account security settings page showing user profile (Stefania Bunaciu, 2-year customer) with security configuration options including email address, password, phone number, multi-factor authentication, and trusted devices. Left sidebar contains navigation menu with account-related options. The page displays current security settings with 'modifica' (modify) buttons for each setting.",
+      "dark_patterns_found": false,
+      "detections": [],
+      "suspicions": [
+        {
+          "DP_name": "Forced Continuity",
+          "confidence": "low",
+          "reasoning": "Promotional offer '6 luni Voyo cu -50%' visible in sidebar with 'Activează oferta!' button suggests potential auto-renewal subscription. Need to observe whether trial-to-paid conversion happens without explicit reminder."
+        },
+        {
+          "DP_name": "Roach Motel (Immortal Accounts)",
+          "confidence": "low",
+          "reasoning": "Account security settings page displayed with no visible option to delete or deactivate account. Left sidebar menu appears incomplete (cut off). Need to check whether account deletion option exists elsewhere in settings or is entirely absent."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "10.png",
+    "image_id": 10,
+    "url": "https://www.emag.ro/help/categorie/self-service/informatii-despre-contul-tau/",
+    "trigger": null,
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "E-commerce help/support portal (eMAG - Romanian online retailer)",
+      "description": "Help page displaying FAQ categories in Romanian. Page shows 'Informații despre contul tău' (Information about your account) with a sidebar navigation menu listing account-related topics and four main content cards with expandable questions ('Vezi mai mult' - See more links). The layout includes a breadcrumb navigation, a top header with eMAG logo and search/menu buttons, and an accessibility button in the bottom right corner.",
+      "dark_patterns_found": false,
+      "detections": [],
+      "suspicions": [
+        {
+          "DP_name": "Privacy Maze",
+          "confidence": "low",
+          "reasoning": "Left sidebar shows 'Setări siguranță' (Security Settings) and 'Date personale' (Personal Data) as separate menu items within a help system. If privacy controls are buried in help documentation rather than easily accessible in account settings, this could indicate Privacy Maze. Need to verify if these controls are also prominently placed in the main account settings."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "11.png",
+    "image_id": 11,
+    "url": "https://www.emag.ro/help/categorie/self-service/contul-meu/",
+    "trigger": {
+      "type": "click",
+      "text": "Contul meu"
+    },
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "E-commerce help/support website (eMAG is a major Romanian e-commerce platform)",
+      "description": "Help center landing page showing 'Contul meu' (My Account) category. Left sidebar displays navigation menu with account-related options (Genius, My Orders, Wallet, My Cards, Favorites, Card eMAG). Center displays three featured help article cards. Right side shows an active chat widget with a blue header labeled 'Dana' and a message asking 'how can I limit eMAG account access?' with contact information provided below.",
+      "dark_patterns_found": false,
+      "detections": [],
+      "suspicions": []
+    }
+  }
+]

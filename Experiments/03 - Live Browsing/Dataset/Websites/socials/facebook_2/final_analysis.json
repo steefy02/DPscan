@@ -1,0 +1,62 @@
+{
+  "timestamp": 1781094389434,
+  "platform_type": "Social Media (Facebook/Meta)",
+  "dark_patterns": [
+    {
+      "step": "1.png",
+      "DP_name": "Activity Message",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Contacts section displays timestamps of user activity ('26m', '1h', '41m', '5m') exploiting bandwagon effect and social presence signals to encourage continued engagement."
+    },
+    {
+      "step": "3.png",
+      "DP_name": "Visual Prominence",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "Content preferences section with contact suggestions is visually emphasized in settings menu, drawing attention away from privacy-critical controls like Privacy checkup and Privacy Center which receive equal but less prominent treatment."
+    },
+    {
+      "step": "4.png",
+      "DP_name": "Privacy Maze",
+      "type": "D",
+      "confidence": "high",
+      "reasoning": "Privacy controls distributed across multiple nested sections (Your account, Tools and resources, Preferences). User must navigate multiple layers to locate specific privacy settings. Main content shows only 'most visited' rather than comprehensive overview, burying many options behind additional navigation steps."
+    },
+    {
+      "step": "5.png",
+      "DP_name": "Information without Context",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "Ad preferences option located within general account settings rather than dedicated privacy section, reducing discoverability. 'Information use for Facebook experiences' card provides minimal context without clear indication of all data types collected."
+    },
+    {
+      "step": "8.png",
+      "DP_name": "False Hierarchy",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Deactivate option is pre-selected by default with filled blue radio button while Delete remains unselected. Deactivate positioned first, presented as default path despite Delete being user's likely intent. Visual prominence of selected state nudges toward platform-favorable temporary deactivation."
+    },
+    {
+      "step": "8.png",
+      "DP_name": "Pressured Selling",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "Deactivate option emphasizes reversibility ('temporary', 'continue using Messenger') while Delete uses fear language ('permanent', 'won't be able to retrieve'). Framing exploits loss aversion to steer users toward keeping their data on Meta's servers."
+    },
+    {
+      "step": "8.png",
+      "DP_name": "Immortal Accounts",
+      "type": "D",
+      "confidence": "moderate",
+      "reasoning": "Deactivate option preserves account and data indefinitely while keeping Messenger accessible. Session flow does not proceed to confirm what happens after clicking Continue for Delete option, but the prominence given to reversible deactivation and the data-retention framing suggest permanent deletion may be obstructed or include hidden retention periods not disclosed on this screen."
+    },
+    {
+      "step": "8.png",
+      "DP_name": "Forced Grace Period",
+      "type": "HD",
+      "confidence": "moderate",
+      "reasoning": "No mandatory waiting period information disclosed on deletion confirmation screen for either deactivation or deletion options. If grace period exists before permanent deletion, this represents dynamic dark pattern where information is withheld until after user commits to action."
+    }
+  ]
+}

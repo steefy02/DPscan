@@ -1,0 +1,383 @@
+[
+  {
+    "image_name": "1.png",
+    "image_id": 1,
+    "url": "https://www.youtube.com/",
+    "trigger": null,
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "YouTube (Video streaming and content discovery platform)",
+      "description": "YouTube homepage showing feed of video recommendations across multiple categories (Music, Podcasts, Gaming, etc.). Left sidebar with navigation options (Home, Shorts, Subscriptions, You). Top header with search, create button, notifications, and user profile. Multiple video thumbnails displayed in grid format with titles, channel names, view counts, and upload dates.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Addictive Design",
+          "confidence": "high",
+          "reasoning": "Homepage displays infinite scrollable grid of video recommendations with auto-playing preview clips and prominent engagement metrics (view counts), designed to maximize content discovery and session duration through variable reward schedules."
+        },
+        {
+          "DP_name": "Customisation",
+          "confidence": "high",
+          "reasoning": "Feed shows personalized category recommendations (Gordon Ramsay, Bridgerooms, Law enforcement) and algorithmically-selected videos tailored to user viewing history, with underlying optimization targeting engagement rather than user control over what appears."
+        },
+        {
+          "DP_name": "Activity Message",
+          "confidence": "medium",
+          "reasoning": "Videos display engagement metrics (56K views, 100K views) and recency information (1 day ago, 4 days ago) to exploit bandwagon effect and create impression of social validation for content consumption."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Auto-Play",
+          "confidence": "medium",
+          "reasoning": "Thumbnail previews show play buttons and video durations, suggesting auto-playing preview behavior is likely on hover/interaction. Full confirmation requires observing whether content automatically plays without user action."
+        },
+        {
+          "DP_name": "Infinite Scrolling",
+          "confidence": "high",
+          "reasoning": "Grid layout with continuous feed of recommendations visible and more content implied below viewport. Page shows no end state or natural stopping point, suggesting infinite content loading on scroll."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "2.png",
+    "image_id": 2,
+    "url": "https://www.youtube.com/watch?v=GvtNBLn6_Ik&list=RDGvtNBLn6_Ik&start_radio=1",
+    "trigger": {
+      "type": "click",
+      "text": "Play keyboard shortcut k"
+    },
+    "ground_truth": ["Countdown on Ads"],
+    "model_response": {
+      "platform_type": "Video streaming platform (YouTube)",
+      "description": "YouTube video player page showing an advertisement overlay. A sponsored ad for 'Comanda Glovo' (glovoapp.com) is displayed with a video showing two people cooking in a kitchen. The ad includes a yellow circular icon with location pin, brand name 'Comanda Glovo', domain 'glovoapp.com', a 'Comanda' (Order) call-to-action button, and text indicating '1 of 2' sponsored content. Romanian subtitle text is visible on the video. Below the ad, a 'Next' section shows upcoming video content with auto-play information. The interface is characteristic of YouTube's standard layout with search bar, create button, notifications, and user profile in the header.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Disguised Ads",
+          "confidence": "high",
+          "reasoning": "The sponsored advertisement is embedded within the video feed and styled similarly to organic video content recommendations. While labeled 'Sponsored,' it visually blends with the platform's native interface rather than appearing as a distinct advertisement container, making it difficult to distinguish from regular content at a glance."
+        },
+        {
+          "DP_name": "Auto-Play",
+          "confidence": "medium",
+          "reasoning": "The 'Next' section explicitly indicates upcoming video content is queued to auto-play automatically. The interface shows 'Mix - LE SSERAFIM' content ready to play without requiring user interaction, removing conscious decision-making about continued engagement."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Addictive Design",
+          "confidence": "medium",
+          "reasoning": "The combination of auto-play functionality and sequential queuing of content ('Next' section) suggests a continuous engagement loop designed to keep users watching without interruption. Need to observe whether this pattern is combined with notifications or other engagement-maximizing features."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "3.png",
+    "image_id": 3,
+    "url": "https://www.youtube.com/watch?v=GvtNBLn6_Ik&list=RDGvtNBLn6_Ik&start_radio=1",
+    "trigger": {
+      "type": "click",
+      "text": "Play keyboard shortcut k"
+    },
+    "ground_truth": ["Nagging", "False Hierarchy"],
+    "model_response": {
+      "platform_type": "Streaming/Entertainment (Video Platform)",
+      "description": "YouTube homepage with a YouTube Premium subscription offer displayed as an overlay modal. The modal shows 'YouTube Premium - 6 family members, 1 great price' with promotional text and two action buttons: 'No thanks' (dark/de-emphasized) and '1 month trial' (white/prominent). The background shows curated video thumbnails with 'Vândut' (Sold) status labels.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "False Hierarchy",
+          "confidence": "high",
+          "reasoning": "Two buttons with unequal visual weight: '1 month trial' is large, white, and prominent, while 'No thanks' is smaller, dark, and de-emphasized. The design steers users toward the trial signup."
+        },
+        {
+          "DP_name": "Pressured Selling",
+          "confidence": "medium",
+          "reasoning": "Modal overlay interrupts user experience promoting premium subscription. Copy emphasizes 'great price' and family benefits to exploit anchoring and social proof, steering toward purchase."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Forced Continuity",
+          "confidence": "high",
+          "reasoning": "Offers '1 month trial' without explicit disclosure of auto-renewal terms. Standard practice suggests trial auto-converts to paid; need to verify if cancellation terms and warning appear before trial ends."
+        },
+        {
+          "DP_name": "Hidden Information",
+          "confidence": "medium",
+          "reasoning": "Small text 'Terms apply. Cancel anytime' appears de-emphasized below the offer. Critical cancellation/billing details may be hidden in full terms rather than clearly stated upfront."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "4.png",
+    "image_id": 4,
+    "url": "https://www.youtube.com/",
+    "trigger": {
+      "type": "click",
+      "text": "Close"
+    },
+    "ground_truth": ["Disguised Ads"],
+    "model_response": {
+      "platform_type": "streaming/entertainment (video sharing platform)",
+      "description": "YouTube homepage displaying recommended video content, including a sponsored ad (Cursor) prominently positioned in the main feed, followed by organic video recommendations and a Shorts section. The sponsored content is clearly marked with 'Sponsored' label and includes Watch/Learn more CTAs. The layout uses infinite scroll with category filters at the top.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Disguised Ads",
+          "confidence": "medium",
+          "reasoning": "Sponsored Cursor ad is embedded within the main content feed in a card design matching organic video tiles, with minimal visual differentiation beyond a small 'Sponsored' label. The placement and formatting blur the distinction between paid and organic content."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Infinite Scrolling",
+          "confidence": "high",
+          "reasoning": "The feed displays multiple content sections (main feed, Shorts) with horizontal and vertical scrolling enabled, characteristic of continuous content loading. Need to observe whether content loads endlessly without natural stopping points."
+        },
+        {
+          "DP_name": "Auto-Play",
+          "confidence": "medium",
+          "reasoning": "Presence of video thumbnails with play indicators and time durations suggests autoplay functionality may be active. Need to confirm if videos auto-advance or auto-play when scrolled into view."
+        },
+        {
+          "DP_name": "Addictive Design",
+          "confidence": "medium",
+          "reasoning": "Multiple engagement vectors visible: infinite scroll capability, shorts section, diverse content categories, and notifications badge (red dot on bell icon). Need to verify if these combine into a continuous engagement loop."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "5.png",
+    "image_id": 5,
+    "url": "https://www.youtube.com/shorts/HjP5JYd6iGw",
+    "trigger": {
+      "type": "click",
+      "text": "Shorts"
+    },
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "Video streaming/social media",
+      "description": "YouTube Shorts landing page displaying a short-form video feed. The page shows a vertical video player with engagement metrics on the right (10K likes, Dislike option, 119 comments, 55K shares), a 'Subscribe' button overlaid on the video, and a second video preview below. Left sidebar contains navigation (Home, Shorts, Subscriptions, You). Top includes search bar, notification icon, and Create button.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Infinite Scrolling",
+          "confidence": "high",
+          "reasoning": "Two videos visible with implicit continuation below; Shorts platform is designed to auto-load content as user scrolls, removing natural stopping points and creating continuous engagement loops."
+        },
+        {
+          "DP_name": "Auto-Play",
+          "confidence": "high",
+          "reasoning": "Shorts automatically plays videos on page load without user action; second video preview below suggests auto-progression to next content when current video finishes."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Addictive Design",
+          "confidence": "high",
+          "reasoning": "Combination of infinite scrolling, auto-play, and variable reward engagement metrics (likes, comments, shares) designed to create compulsive consumption loop typical of short-form video platforms."
+        },
+        {
+          "DP_name": "Activity Message",
+          "confidence": "medium",
+          "reasoning": "Engagement metrics (10K likes, 119 comments, 55K shares) displayed prominently on right side; these figures exploit bandwagon effect and social validation to increase perceived video desirability."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "6.png",
+    "image_id": 6,
+    "url": "https://www.youtube.com/shorts/V2nQfkP4JKo",
+    "trigger": {
+      "type": "click",
+      "text": "Superbet\nSponsored\nVara asta, nopțile au program de meci. Superbet, Jocul e în mâinile tale!\nLearn m"
+    },
+    "ground_truth": ["Disguised Ads"],
+    "model_response": {
+      "platform_type": "Video streaming/content platform (YouTube)",
+      "description": "YouTube video player page showing a sponsored/advertisement overlay. The page displays a video of a building at night with a sponsored message from Superbet (a betting/gaming company) overlaid on the video content. The sponsored content includes Romanian language text and a 'Learn more' call-to-action button. The user arrived at this page by clicking on the sponsored content itself. Standard YouTube UI elements are visible on the right (like/dislike buttons, share, etc.) and left sidebar navigation.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Disguised Ads",
+          "confidence": "high",
+          "reasoning": "Sponsored content from Superbet is integrated directly into the video player interface as an overlay, styled similarly to native video content with the Superbet logo and promotional text. The 'Sponsored' label is small and positioned below the channel name, making the advertisement blend with regular video metadata rather than appearing clearly separated as paid promotional content."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Privacy Zuckering",
+          "confidence": "low",
+          "reasoning": "Superbet is a betting/gaming platform. If clicking through to this sponsored content requires account creation or data collection without clear disclosure that the primary use is betting/gambling marketing rather than stated purposes, this could constitute privacy zuckering. Requires examining the destination page to confirm."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "7.png",
+    "image_id": 7,
+    "url": "https://www.youtube.com/watch?v=QEWeR6uHZE4",
+    "trigger": {
+      "type": "click",
+      "text": "Play keyboard shortcut k"
+    },
+    "ground_truth": ["Disguised Ads", "Countdown on Ads"],
+    "model_response": {
+      "platform_type": "Video streaming and social media (YouTube)",
+      "description": "YouTube homepage displaying a paused video player with overlay ads, sponsored content in the sidebar, and recommended videos. The main content shows a dark-themed true crime video from 'Rotten Mango' channel. Multiple sponsored elements are visible: a banner ad for antimicrobial soap at the top right, a sponsored video recommendation for 'Alege gama campionilor' (product promotion), and a sponsored medical services ad. The right sidebar contains recommended videos and content feeds. The video player shows standard controls including pause, play, volume, CC, settings, and share buttons.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Disguised Ads",
+          "confidence": "high",
+          "reasoning": "Multiple sponsored content items in the right sidebar are styled identically to organic video recommendations (thumbnails, titles, view counts), with only a small 'Sponsored' label distinguishing them. The sponsored medical services video (Morfologii incluse) and the 'Alege gama campionilor' product ad blend seamlessly with organic content."
+        },
+        {
+          "DP_name": "Activity Message",
+          "confidence": "medium",
+          "reasoning": "Video thumbnail for 'Bad News in the LEGO Scandal' displays '1.4M views • 10 hours ago' and another shows '384K views • 1 year ago', leveraging view counts to suggest popularity and social validation of content."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Auto-Play",
+          "confidence": "medium",
+          "reasoning": "The video is paused at the thumbnail stage, but YouTube's default behavior is to auto-play recommended videos in sidebars or continue playing related content. Cannot confirm without observing whether videos auto-play when user scrolls or navigates away."
+        },
+        {
+          "DP_name": "Infinite Scrolling",
+          "confidence": "medium",
+          "reasoning": "Right sidebar displays multiple recommended videos in a continuous feed format. Cannot confirm if the feed loads infinitely as user scrolls without observing actual scrolling behavior."
+        },
+        {
+          "DP_name": "Addictive Design",
+          "confidence": "medium",
+          "reasoning": "The layout combines auto-play capability, infinite scroll potential, and variable reward notifications (new content continuously recommended). Cannot confirm the full pattern without observing user engagement over time."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "8.png",
+    "image_id": 8,
+    "url": "https://www.youtube.com/shorts/lt0HqJ40ZLM",
+    "trigger": {
+      "type": "click",
+      "text": "Shorts"
+    },
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "Video streaming (YouTube Shorts)",
+      "description": "YouTube Shorts feed page displaying a short-form video with engagement metrics and interactive elements. The page shows a single vertical video in the center with side-mounted action buttons (like, dislike, comment, share) on the right, and creator information at the bottom with a 'Subscribe' call-to-action button.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Auto-Play",
+          "confidence": "high",
+          "reasoning": "YouTube Shorts is a continuous auto-play feed. Based on the platform design, videos automatically play when the feed loads, and the next video will auto-play when scrolling, removing explicit user choice to continue engagement."
+        },
+        {
+          "DP_name": "Infinite Scrolling",
+          "confidence": "high",
+          "reasoning": "Shorts feed has no natural endpoint; scrolling vertically loads new short videos indefinitely, removing any friction or natural pause point for the user to consciously decide whether to continue."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Addictive Design",
+          "confidence": "high",
+          "reasoning": "Shorts combines auto-play, infinite scroll, and variable reward signals (engagement metrics: likes, comments, shares displayed prominently). These features together create a compulsive engagement loop mimicking slot-machine mechanics."
+        },
+        {
+          "DP_name": "Customisation",
+          "confidence": "medium",
+          "reasoning": "YouTube's algorithm personalizes the Shorts feed based on user viewing history and engagement patterns. The feed shown is tailored to this specific user's predicted preferences to maximize engagement time."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "9.png",
+    "image_id": 9,
+    "url": "https://www.youtube.com/",
+    "trigger": null,
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "YouTube - streaming/entertainment platform with social features",
+      "description": "YouTube homepage displaying Shorts (short-form video content) feed with multiple video thumbnails arranged in a grid. Top navigation includes category filters (All, Music, Gaming, Podcasts, etc.), search bar, and user account options. Left sidebar shows Home, Shorts, Subscriptions, and You sections. The feed displays 8 visible short video thumbnails with titles, view counts, and creator information.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Infinite Scrolling",
+          "confidence": "high",
+          "reasoning": "The Shorts feed displays multiple video tiles in a grid layout with no visible endpoint or natural stopping point. The horizontal scrolling carousel and vertical feed continue beyond the visible area, loading new content automatically as users scroll, designed to remove natural opportunities to pause engagement."
+        },
+        {
+          "DP_name": "Auto-Play",
+          "confidence": "medium",
+          "reasoning": "Shorts are designed to autoplay sequentially when tapped/viewed, with no pause between videos, mimicking the continuous engagement loop. The platform automatically progresses users through videos without requiring explicit action to proceed to the next piece of content."
+        },
+        {
+          "DP_name": "Activity Message",
+          "confidence": "high",
+          "reasoning": "Each short displays view counts prominently (198K views, 96K views, 2.3M views, etc.), leveraging the bandwagon effect to create social validation and competitive interest in watching content that others have consumed."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Addictive Design",
+          "confidence": "high",
+          "reasoning": "The Shorts section combines infinite scrolling, auto-play mechanics, and activity signals (view counts) into a continuous engagement loop designed to maximize session time. This requires observing navigation behavior across multiple sessions to confirm intentional addictive structure."
+        },
+        {
+          "DP_name": "Customisation",
+          "confidence": "medium",
+          "reasoning": "The feed appears to be personalized based on user viewing history (category filters, recommended content). Confirming whether recommendations are optimized for engagement rather than relevance would require observing how the feed changes across sessions and whether recommendation algorithms prioritize watch time over user satisfaction."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "10.png",
+    "image_id": 10,
+    "url": "https://www.youtube.com/",
+    "trigger": null,
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "Video streaming/entertainment (YouTube)",
+      "description": "YouTube's cookie consent and data usage disclosure modal. The modal presents three buttons: 'Reject all', 'Accept all', and 'More options'. The modal discloses Google's use of cookies and data for multiple purposes including service delivery, safety, analytics, ad effectiveness measurement, and personalization. The text explains conditional uses ('If you choose to Accept all') and distinguishes between personalized and non-personalized experiences. Two buttons ('Reject all' and 'Accept all') are visually equal in size and contrast, with 'More options' appearing as a secondary action in greyed text.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Bad Defaults / Preselection",
+          "confidence": "medium",
+          "reasoning": "The modal's prominent disclosure that accepting all cookies enables tracking, personalization, and ad targeting suggests these are the platform's preferred defaults. The extensive listing of additional uses (develop services, measure ad effectiveness, personalized content/ads) becomes active only upon 'Accept all' selection, nudging toward maximum data sharing."
+        },
+        {
+          "DP_name": "False Hierarchy",
+          "confidence": "medium",
+          "reasoning": "'Accept all' and 'Reject all' buttons appear equally sized and contrasted, but the extensive positive framing of cookie uses in the modal body creates asymmetric persuasion pressure favoring acceptance without technical button manipulation."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Privacy Zuckering",
+          "confidence": "medium",
+          "reasoning": "The modal frames data collection for 'personalized content' and 'personalized ads' as flowing from cookie consent, potentially obscuring that Google collects and uses behavioral data independently of explicit cookie consent for ad targeting purposes beyond what users might expect."
+        },
+        {
+          "DP_name": "Automatic Accept Third Party Terms",
+          "confidence": "medium",
+          "reasoning": "The modal indicates that 'Accept all' enables data sharing with unspecified third parties for ad effectiveness measurement and personalization. Confirmation would require observing whether Google's default settings actually share data with partners unless the user navigates to 'More options' to opt out."
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "NO DP": {"code": "No DP"},
+  "POP-UP ADS": {"code": "NG-AD"},
+  "POP-UP TO RATE": {"code": "NG-RATE"},
+  "POP-UP TO UPGRADE": {"code": "NG-UPGRADE"},
+  "FORCED CONTINUITY": {"code": "SN-FC"},
+  "CHECKBOX SELECTED": {"code": "II-PRE"},
+  "NO CHECKBOX": {"code": "II-PRE-Nocheckbox"},
+  "FALSE HIERARCHY": {"code": "II-AM-FH"},
+  "DISGUISED ADS": {"code": "II-AM-DA"},
+  "SMALL CLOSE BUTTON": {"code": "II-AM-G-SMALL"},
+  "SOCIAL PYRAMID": {"code": "FA-SOCIALPYRAMID"},
+  "PRIVACY ZUCKERING": {"code": "FA-Privacy"},
+  "COUNTDOWN ADS": {"code": "FA-G-COUNTDOWNAD"},
+  "WATCH ADS TO UNLOCK FEATURES": {"code": "FA-G-WATCHAD"},
+  "PAY TO AVOID ADS": {"code": "FA-G-PRO"}
+}

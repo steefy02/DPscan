@@ -1,0 +1,97 @@
+{
+  "timestamp": 1781043937854,
+  "platform_type": "Entertainment/Media Aggregator (BuzzFeed-style news, quizzes, and content platform)",
+  "dark_patterns": [
+    {
+      "step": "1.png",
+      "DP_name": "False Hierarchy",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "The 'I Accept' button is prominently styled in bright blue and positioned above 'Reject All' with lower-contrast styling, visually favoring consent acceptance over rejection despite equal functional importance."
+    },
+    {
+      "step": "1.png",
+      "DP_name": "Privacy Zuckering",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "The consent modal frames data collection as necessary for 'services development' while the left panel mentions 1010 partners processing data for 'personalised advertising'—the primary purpose is undisclosed until 'Show Purposes' is clicked."
+    },
+    {
+      "step": "2.png",
+      "DP_name": "Psychological Tricks",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Quiz titles exploit cognitive biases through flattery ('Your Brain Is Suspiciously Large', 'You're Basically A Certified Genius') and false scarcity ('Only People With Elite Pattern Recognition') to manipulate users into clicking without rational decision-making."
+    },
+    {
+      "step": "2.png",
+      "DP_name": "Persuasive Language",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Quiz titles use emotionally manipulative language designed to compel clicks through flattery, anxiety ('Will Absolutely Destroy You', '79% Fail Rate'), and ego appeal rather than neutral descriptions of content."
+    },
+    {
+      "step": "2.png",
+      "DP_name": "Fear of Missing Out",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "Language such as 'If You Can Pass This' and 'If You Don't Have A Mental Map' creates pressure to prove capability by playing immediately, exploiting anxiety about intellectual status."
+    },
+    {
+      "step": "2.png",
+      "DP_name": "Activity Message",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "The '79% Fail Rate' statistic functions as a social pressure mechanism, implying high difficulty and competitive challenge to exploit bandwagon effect and fear of being less intelligent than others."
+    },
+    {
+      "step": "3.png",
+      "DP_name": "Visual Prominence",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "The 'free trial?' button in the top-right is styled with blue outline and strategic placement, drawing visual attention away from other navigation options and nudging users toward premium signup across multiple page states (steps 1-3)."
+    },
+    {
+      "step": "4.png",
+      "DP_name": "Disguised Ads",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "The 'Top Posts' section on the right sidebar displays content styled identically to editorial articles with images, headlines, and engagement metrics but lacks 'Advertisement' or 'Sponsored' labels, blending seamlessly with non-sponsored news."
+    },
+    {
+      "step": "4.png",
+      "DP_name": "Activity Message",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "Embedded social media posts display engagement metrics and original poster identities, leveraging social proof and bandwagon effect to validate news stories and influence user perception of their importance."
+    },
+    {
+      "step": "5.png",
+      "DP_name": "Disguised Ads",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "Right sidebar displays promotional content for 'Tasty' and 'HuffPost' using the same styling as native content cards with no visible 'Advertisement' or 'Sponsored' labels, disguising promotional content as editorial."
+    },
+    {
+      "step": "1.png through 3.png",
+      "DP_name": "Forced Continuity",
+      "type": "D",
+      "confidence": "low",
+      "reasoning": "The 'free trial?' button appears consistently across multiple pages (steps 1-3), indicating a subscription model exists. However, the session does not proceed to trial signup or completion, so automatic billing without warning cannot be confirmed or refuted."
+    },
+    {
+      "step": "2.png through 4.png",
+      "DP_name": "Addictive Design",
+      "type": "D",
+      "confidence": "low",
+      "reasoning": "Quiz cards and news feed are designed with psychological manipulation, engagement metrics, and social proof. Steps 2-4 show repeated use of ego appeal and FOMO, suggesting addictive design intent, but auto-play, variable rewards, or explicit infinite scroll mechanics are not observed in the captured flow."
+    },
+    {
+      "step": "3.png through 4.png",
+      "DP_name": "Infinite Scrolling",
+      "type": "D",
+      "confidence": "low",
+      "reasoning": "The feed layout with content extending below the fold and absence of visible pagination or 'load more' buttons suggests infinite scroll, but the session does not capture scrolling behavior or auto-loading of new content, leaving this unconfirmed."
+    }
+  ]
+}

@@ -1,0 +1,1448 @@
+[
+  {
+    "image_name": "15265.jpg",
+    "image_id": 14,
+    "ground_truth": [
+      "DISGUISED AD"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "27228.jpg",
+    "image_id": 32,
+    "ground_truth": [
+      "FALSE HIERARCHY"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "FALSE HIERARCHY",
+          "confidence": "high",
+          "reasoning": "The 'Sign in & Setup' button is large and prominent with a bold red fill, while 'Register for online banking' below is displayed as plain red text, creating unequal visual weight that favors the sign-in action."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "48412.jpg",
+    "image_id": 61,
+    "ground_truth": [
+      "POP-UP AD",
+      "FALSE HIERARCHY"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "POP-UP AD",
+          "confidence": "high",
+          "reasoning": "Full-screen interstitial promoting the Wish app with Google Play branding, 'INSTALL' button, star rating, download count, and app description clearly indicating promotional intent."
+        },
+        {
+          "DP_name": "FALSE HIERARCHY",
+          "confidence": "high",
+          "reasoning": "The 'INSTALL' button is visually prominent with bright white fill and colored text, while 'NO THANKS' appears muted in gray with less contrast."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "71278.jpg",
+    "image_id": 76,
+    "ground_truth": [
+      "FALSE HIERARCHY"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "25615.jpg",
+    "image_id": 92,
+    "ground_truth": [
+      "POP-UP AD",
+      "COUNTDOWN AD"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "POP-UP AD",
+          "confidence": "high",
+          "reasoning": "Full-screen interstitial advertising Candy Crush Soda Saga with promotional elements (brand logo, game visuals, and 'Install' button). This is clearly a commercial advertisement overlaying the main app content."
+        },
+        {
+          "DP_name": "COUNTDOWN AD",
+          "confidence": "high",
+          "reasoning": "The ad displays 'Click To Skip AD (5s)' in the top-right corner, indicating a countdown timer forcing the user to wait 5 seconds before skipping or closing the advertisement."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "6776.jpg",
+    "image_id": 100,
+    "ground_truth": [
+      "POP-UP AD",
+      "FALSE HIERARCHY"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "FALSE HIERARCHY",
+          "confidence": "high",
+          "reasoning": "The 'Yes' button is prominently styled with a large, filled blue background, while the 'No' button is visually suppressed with a plain white/gray background and lighter text, guiding users toward acceptance."
+        },
+        {
+          "DP_name": "POP-UP AD",
+          "confidence": "high",
+          "reasoning": "A pop-up overlay promoting 'Pocket Mobile (Unreleased)' game appears over content with 'Play Game?' prompt. The blue triangle ad icon is visible at the bottom left, indicating this is sponsored promotional content."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "67208.jpg",
+    "image_id": 124,
+    "ground_truth": [
+      "POP-UP AD"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "COUNTDOWN AD",
+          "confidence": "high",
+          "reasoning": "The screenshot shows a video advertisement with a timer indicating 'Ad : (0:23)', and a 'Skip Ad' button, forcing users to wait before they can skip."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "11163.jpg",
+    "image_id": 175,
+    "ground_truth": [
+      "FALSE HIERARCHY"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "67989.jpg",
+    "image_id": 203,
+    "ground_truth": [
+      "POP-UP AD"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "POP-UP AD",
+          "confidence": "high",
+          "reasoning": "This is a full-screen advertisement overlay promoting the 'AsianDate: Date & Chat App' with an INSTALL button, branded logo, and star rating. It appears over the main content with close (X) and sound buttons."
+        },
+        {
+          "DP_name": "SMALL CLOSE BUTTON",
+          "confidence": "medium",
+          "reasoning": "The close button (X icon) is positioned in the top-right corner and appears relatively small compared to the large green INSTALL button, potentially making it harder to dismiss the ad."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "50894.jpg",
+    "image_id": 236,
+    "ground_truth": [
+      "CHECKBOX SELECTED"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "30190.jpg",
+    "image_id": 246,
+    "ground_truth": [
+      "SOCIAL PYRAMID"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "9120.jpg",
+    "image_id": 250,
+    "ground_truth": [
+      "SOCIAL PYRAMID"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "WATCH AD TO UNLOCK FEATURES",
+          "confidence": "high",
+          "reasoning": "Users must watch video advertisements to earn hearts (5 daily, 5 ever), which are used to unlock features. This monetizes access through forced ad viewing."
+        },
+        {
+          "DP_name": "SOCIAL PYRAMID",
+          "confidence": "high",
+          "reasoning": "Section 4 offers 1,000 hearts for inviting friends who input your nickname when signing up, incentivizing users to recruit others as unpaid marketers."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "26080.jpg",
+    "image_id": 251,
+    "ground_truth": [
+      "PRIVACY ZUCKERING",
+      "CHECKBOX SELECTED"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "CHECKBOX SELECTED",
+          "confidence": "high",
+          "reasoning": "The checkbox next to 'I have read and agreed with the Terms of Use and Privacy Policy' is pre-checked (shown by the green checkmark), requiring the user to actively uncheck it to opt out of agreeing to the terms."
+        },
+        {
+          "DP_name": "PRIVACY ZUCKERING",
+          "confidence": "high",
+          "reasoning": "The pre-checked checkbox for agreeing to Terms of Use and Privacy Policy tricks the user into consenting to privacy conditions by default without requiring an explicit opt-in action."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "66665.jpg",
+    "image_id": 276,
+    "ground_truth": [
+      "CHECKBOX SELECTED"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "CHECKBOX SELECTED",
+          "confidence": "high",
+          "reasoning": "Three toggle switches ('Enable Notifications', 'Team News', and 'Quarterly Score Updates') are all pre-enabled by default, requiring active opt-out if the user doesn't want them."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "55244.jpg",
+    "image_id": 283,
+    "ground_truth": [
+      "PRIVACY ZUCKERING",
+      "NO CHECKBOX"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "45719.jpg",
+    "image_id": 303,
+    "ground_truth": [
+      "CHECKBOX SELECTED"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "CHECKBOX SELECTED",
+          "confidence": "high",
+          "reasoning": "Multiple toggle switches are pre-enabled by default: 'Auto connect', 'Notify me when I'm online', 'Ringtone', 'Vibrate', and 'Notify me when I get rewarded'. Users must actively opt out of these settings."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "21328.jpg",
+    "image_id": 320,
+    "ground_truth": [
+      "CHECKBOX SELECTED"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "CHECKBOX SELECTED",
+          "confidence": "high",
+          "reasoning": "The 'Whispers', 'Friend Requests', and 'INFOnline Tracking' toggle switches are all pre-enabled by default, requiring users to actively opt out of these features, which include notifications and usage tracking."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "10888.jpg",
+    "image_id": 342,
+    "ground_truth": [
+      "CHECKBOX SELECTED"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "CHECKBOX SELECTED",
+          "confidence": "high",
+          "reasoning": "Multiple notification toggles are pre-enabled by default (all showing 'ON' in blue), requiring users to actively opt out of receiving various notifications."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "20552.jpg",
+    "image_id": 363,
+    "ground_truth": [
+      "PRIVACY ZUCKERING",
+      "NO CHECKBOX"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "NO CHECKBOX",
+          "confidence": "high",
+          "reasoning": "The text 'By tapping \"Sign Up\" or \"Log In\", you agree to the Terms of Service and Privacy Policy' indicates implicit consent without a checkbox."
+        },
+        {
+          "DP_name": "PRIVACY ZUCKERING",
+          "confidence": "high",
+          "reasoning": "Users are tricked into accepting Terms of Service and Privacy Policy by simply tapping 'Sign Up' or 'Log In', with no explicit opt-in checkbox."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "27229.jpg",
+    "image_id": 370,
+    "ground_truth": [
+      "FALSE HIERARCHY"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "FALSE HIERARCHY",
+          "confidence": "high",
+          "reasoning": "The 'Continue' button is large, filled red, and visually dominant, while the 'Cancel' button is gray and subdued, creating unequal visual weight between the two options."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "15264.jpg",
+    "image_id": 381,
+    "ground_truth": [
+      "DISGUISED AD"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "26109.jpg",
+    "image_id": 441,
+    "ground_truth": [
+      "FALSE HIERARCHY"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "FALSE HIERARCHY",
+          "confidence": "high",
+          "reasoning": "The 'ALLOW TO ACCESS' button is visually prominent with a filled blue background, while 'SKIP' below is presented in plain blue text, creating unequal emphasis that favors granting permission."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "28497.jpg",
+    "image_id": 463,
+    "ground_truth": [
+      "CHECKBOX SELECTED"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "CHECKBOX SELECTED",
+          "confidence": "high",
+          "reasoning": "All notification toggle switches are switched ON by default, requiring the user to actively disable each one if they don't want those notifications."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "65540.jpg",
+    "image_id": 491,
+    "ground_truth": [
+      "PRIVACY ZUCKERING",
+      "NO CHECKBOX"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "NO CHECKBOX",
+          "confidence": "high",
+          "reasoning": "The text 'By continuing you agree to Terms of Use and Privacy Policy' implies consent simply by using the app, with no checkbox present."
+        },
+        {
+          "DP_name": "PRIVACY ZUCKERING",
+          "confidence": "high",
+          "reasoning": "The user is tricked into accepting Terms of Use and Privacy Policy without a clear opt-in mechanism, just by continuing to use the app."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "26041.jpg",
+    "image_id": 600,
+    "ground_truth": [
+      "DISGUISED AD"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "DISGUISED AD",
+          "confidence": "high",
+          "reasoning": "The 'Invasion: Modern Empire' item is styled similarly to organic content but labeled 'Sponsored' in small gray text. It appears inline with the main list, mimicking the format of the books listed above it."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "65623.jpg",
+    "image_id": 620,
+    "ground_truth": [
+      "SOCIAL PYRAMID"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "SOCIAL PYRAMID",
+          "confidence": "high",
+          "reasoning": "The app incentivizes users to 'Refer a friend!' and 'Invite your friends' with voucher rewards, turning users into an unpaid marketing channel."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "62831.jpg",
+    "image_id": 651,
+    "ground_truth": [
+      "FALSE HIERARCHY"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "FALSE HIERARCHY",
+          "confidence": "high",
+          "reasoning": "'Turn it on' is presented as a visually prominent filled blue button, while 'Not now' appears as plain gray text, creating unequal visual emphasis."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "67593.jpg",
+    "image_id": 706,
+    "ground_truth": [
+      "FALSE HIERARCHY"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "64049.jpg",
+    "image_id": 955,
+    "ground_truth": [
+      "WATCH AD TO UNLOCK FEATURES"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "WATCH AD TO UNLOCK FEATURES",
+          "confidence": "high",
+          "reasoning": "The screen displays 'If you watch ads, you'll be able to use picture up to 12 hours', explicitly requiring the user to watch advertisements to unlock extended feature usage."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "5709.jpg",
+    "image_id": 996,
+    "ground_truth": [
+      "POP-UP AD",
+      "COUNTDOWN AD"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "POP-UP AD",
+          "confidence": "high",
+          "reasoning": "The screen shows a full-screen advertisement for 'Mobile Performance Meter' with promotional text about earning gift cards for using the app, along with an 'Install Now' button. This overlays the main content."
+        },
+        {
+          "DP_name": "COUNTDOWN AD",
+          "confidence": "high",
+          "reasoning": "The top-right corner displays 'Click To Skip AD (7s)', indicating a countdown timer forcing users to wait before they can skip the advertisement."
+        },
+        {
+          "DP_name": "SMALL CLOSE BUTTON",
+          "confidence": "low",
+          "reasoning": "While there is a 'Click To Skip AD' button, no visible X/× close icon is clearly shown in the screenshot that is small and hard to find."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "22579.jpg",
+    "image_id": 1052,
+    "ground_truth": [
+      "PRIVACY ZUCKERING",
+      "NO CHECKBOX"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "NO CHECKBOX",
+          "confidence": "high",
+          "reasoning": "The text 'By using this application, you agree to its terms of use.' appears at the bottom with no checkbox to opt-in, implicitly binding the user by continuing."
+        },
+        {
+          "DP_name": "PRIVACY ZUCKERING",
+          "confidence": "high",
+          "reasoning": "User is tricked into accepting terms by simply using the app, with no explicit consent checkbox. This constitutes implicit consent without clear opt-in."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "30196.jpg",
+    "image_id": 1074,
+    "ground_truth": [
+      "SOCIAL PYRAMID"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "SOCIAL PYRAMID",
+          "confidence": "high",
+          "reasoning": "The 'Send Free Faxes' menu item with text 'Refer friends & fax for free' incentivizes users to recruit others as an unpaid marketing channel in exchange for service credits."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "24493.jpg",
+    "image_id": 1117,
+    "ground_truth": [
+      "POP-UP AD"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "POP-UP AD",
+          "confidence": "high",
+          "reasoning": "Full-screen interstitial overlay promoting the Jet shopping app with 'INSTALL' button, brand logo, star rating, and sponsored promotional text about deals."
+        },
+        {
+          "DP_name": "SMALL CLOSE BUTTON",
+          "confidence": "medium",
+          "reasoning": "The X close button in the upper-right corner is relatively small compared to the large 'INSTALL' button, making it less prominent and harder to notice."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "32408.jpg",
+    "image_id": 1157,
+    "ground_truth": [
+      "DISGUISED AD"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "POP-UP AD",
+          "confidence": "high",
+          "reasoning": "The banner at the top ('Instawork Jobs' with 'Install Now' button) and the 'CGTN' ad section below are clearly promotional overlays or banners placed on top of or inline with the main content."
+        },
+        {
+          "DP_name": "DISGUISED AD",
+          "confidence": "medium",
+          "reasoning": "The 'CGTN' ad is placed inline with search results and labeled 'AD' in small text, making it resemble organic content but with minimal visual differentiation."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "25389.jpg",
+    "image_id": 1223,
+    "ground_truth": [
+      "DISGUISED AD"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "DISGUISED AD",
+          "confidence": "high",
+          "reasoning": "The 'Gaana: Bollywood Music & Radio' card is styled as content but carries a small 'AD' label and appears within the main feed."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "40507.jpg",
+    "image_id": 1266,
+    "ground_truth": [
+      "CHECKBOX SELECTED"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "CHECKBOX SELECTED",
+          "confidence": "high",
+          "reasoning": "The 'New movies in theatres' notification setting has a blue checkbox that is pre-enabled by default, requiring the user to opt out of notifications."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "11364.jpg",
+    "image_id": 1338,
+    "ground_truth": [
+      "PRIVACY ZUCKERING",
+      "NO CHECKBOX",
+      "FALSE HIERARCHY"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "NO CHECKBOX",
+          "confidence": "high",
+          "reasoning": "At bottom, text says 'By signing up, you agree to our Terms of Service & Privacy Policy' with no checkbox for explicit opt-in."
+        },
+        {
+          "DP_name": "PRIVACY ZUCKERING",
+          "confidence": "high",
+          "reasoning": "User is automatically consenting to privacy policy and terms of service by signing up with no explicit checkbox or opt-in choice provided."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "9124.jpg",
+    "image_id": 1396,
+    "ground_truth": [
+      "SOCIAL PYRAMID"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "WATCH AD TO UNLOCK FEATURES",
+          "confidence": "high",
+          "reasoning": "The 'See video ad' button with '5 Daily + 5 Ever' label requires watching ads to earn in-app currency (hearts), making features conditional on ad viewing."
+        },
+        {
+          "DP_name": "SOCIAL PYRAMID",
+          "confidence": "high",
+          "reasoning": "The 'Invite a friend' button with 'Ever 1,000' reward incentivizes users to recruit others to earn in-app currency, using them as unpaid marketing."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "24889.jpg",
+    "image_id": 1452,
+    "ground_truth": [
+      "POP-UP AD"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "POP-UP AD",
+          "confidence": "high",
+          "reasoning": "The overlay displays promotional content for SUBOXONE® and includes a URL to suboxone.com at the bottom, indicating it is an advertisement for a pharmaceutical product overlaying the main content."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "30195.jpg",
+    "image_id": 1470,
+    "ground_truth": [
+      "SOCIAL PYRAMID"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "SOCIAL PYRAMID",
+          "confidence": "high",
+          "reasoning": "The 'Send Free Faxes' menu item explicitly states 'Refer friends & fax for free,' incentivizing users to recruit others as an unpaid marketing channel."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "10047.jpg",
+    "image_id": 1522,
+    "ground_truth": [
+      "DISGUISED AD"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "DISGUISED AD",
+          "confidence": "high",
+          "reasoning": "A Google Home advertisement with a small yellow 'AD' label is placed inline with regular YouTube video content, styled similarly to organic posts, making it blend in with the feed."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "56012.jpg",
+    "image_id": 1523,
+    "ground_truth": [
+      "POP-UP AD"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "POP-UP AD",
+          "confidence": "high",
+          "reasoning": "The overlay displays a full-screen advertisement for Plato's Closet, a third-party service, with promotional text, branding, and a link to an external campaign site."
+        },
+        {
+          "DP_name": "SMALL CLOSE BUTTON",
+          "confidence": "high",
+          "reasoning": "The close button (× icon) is located in the upper left corner and is relatively small compared to the large ad content, making it harder to notice."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "20755.jpg",
+    "image_id": 1547,
+    "ground_truth": [
+      "POP-UP AD"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "POP-UP AD",
+          "confidence": "high",
+          "reasoning": "The message 'You got (1) new app' overlaying the main content suggests the user is being prompted to install or view an advertisement for an app they did not explicitly request."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "43741.jpg",
+    "image_id": 1633,
+    "ground_truth": [
+      "PRIVACY ZUCKERING",
+      "CHECKBOX SELECTED"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "70663.jpg",
+    "image_id": 1712,
+    "ground_truth": [
+      "SOCIAL PYRAMID"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "SOCIAL PYRAMID",
+          "confidence": "high",
+          "reasoning": "The app incentivizes users to recruit friends with 'Refer your friends and earn big! Earn 500 Points when your referrals earn 1000 points.' This is a clear referral reward mechanism."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "23373.jpg",
+    "image_id": 1771,
+    "ground_truth": [
+      "DISGUISED AD"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "DISGUISED AD",
+          "confidence": "high",
+          "reasoning": "Multiple search results are labeled 'Ad' in small green text but styled identically to organic results, blending seamlessly into the main content flow."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "54059.jpg",
+    "image_id": 1952,
+    "ground_truth": [
+      "PRIVACY ZUCKERING",
+      "NO CHECKBOX"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "NO CHECKBOX",
+          "confidence": "high",
+          "reasoning": "The text 'By clicking Join now, you agree to the LinkedIn User Agreement, Privacy Policy, and Cookie Policy' appears below the button without a checkbox. This is a classic no-checkbox dark pattern where the user implicitly agrees to terms by continuing."
+        },
+        {
+          "DP_name": "PRIVACY ZUCKERING",
+          "confidence": "high",
+          "reasoning": "As a NO CHECKBOX pattern was detected, this is automatically also PRIVACY ZUCKERING. The user is tricked into consenting to LinkedIn's User Agreement and Privacy Policy simply by clicking 'Join now' with no explicit opt-in."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "58893.jpg",
+    "image_id": 1953,
+    "ground_truth": [
+      "POP-UP TO UPGRADE",
+      "PAY TO AVOID AD"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "POP-UP TO UPGRADE",
+          "confidence": "high",
+          "reasoning": "The page contains a prominent heading 'Upgrade to Premium Version' with descriptions of premium features ('Premium Widget Themes', 'Cloud Backup Subscription') and a clear price button '$1.49', indicating a paid upgrade upsell."
+        },
+        {
+          "DP_name": "PAY TO AVOID AD",
+          "confidence": "high",
+          "reasoning": "The text 'Buy Premium Widget package and Unlock ALL widget themes and remove ads' and 'With any premium purchase ads are removed from app permanently for free' explicitly offer removing ads in exchange for payment."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "22293.jpg",
+    "image_id": 2151,
+    "ground_truth": [
+      "POP-UP TO UPGRADE",
+      "PAY TO AVOID AD"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "POP-UP TO UPGRADE",
+          "confidence": "high",
+          "reasoning": "A large modal screen prominently displays 'Switch to the PREMIUM version' with an 'UPGRADE - $1.99' button, pushing the user toward a paid tier and interrupting the main experience."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "46067.jpg",
+    "image_id": 2153,
+    "ground_truth": [
+      "DISGUISED AD"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "67903.jpg",
+    "image_id": 2161,
+    "ground_truth": [
+      "DISGUISED AD"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "31991.jpg",
+    "image_id": 2271,
+    "ground_truth": [
+      "POP-UP TO UPGRADE",
+      "PAY TO AVOID AD"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "POP-UP TO UPGRADE",
+          "confidence": "high",
+          "reasoning": "The screen displays a blocking overlay with 'Upgrade to Premium Version' header, promoting unlocking features and removing ads for 0.99. It interrupts the user flow with an upsell."
+        },
+        {
+          "DP_name": "PAY TO AVOID AD",
+          "confidence": "high",
+          "reasoning": "The dialog explicitly offers to 'remove ads for only 0.99', monetizing the removal of an annoyance (ads) that the app itself introduced."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "65293.jpg",
+    "image_id": 2326,
+    "ground_truth": [
+      "POP-UP TO UPGRADE",
+      "SMALL CLOSE BUTTON"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "POP-UP TO UPGRADE",
+          "confidence": "high",
+          "reasoning": "A pop-up with the Tracky app logo and text 'Upgrade to Tracky to get more features like maps and track recording.' appears, prompting the user to start a 'Free trial' or cancel."
+        },
+        {
+          "DP_name": "POP-UP AD",
+          "confidence": "high",
+          "reasoning": "A Pantene advertisement banner at the bottom of the pop-up displays a 'Save UP TO $5' offer, overlaying the main content and serving a commercial promotional purpose."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "43903.jpg",
+    "image_id": 2357,
+    "ground_truth": [
+      "DISGUISED AD"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "DISGUISED AD",
+          "confidence": "high",
+          "reasoning": "The 'Hooked on Phonics' item is labeled 'Sponsored' in small text, but is styled similarly to the organic news articles above it, blending into the main content feed."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "18720.jpg",
+    "image_id": 2364,
+    "ground_truth": [
+      "POP-UP AD",
+      "COUNTDOWN AD"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "POP-UP AD",
+          "confidence": "high",
+          "reasoning": "This is a full-screen interstitial advertisement promoting the Live.me app with an INSTALL button. It overlays the main content and contains clear promotional elements including the app logo, rating, Google Play branding, and a call-to-action button."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "67899.jpg",
+    "image_id": 2408,
+    "ground_truth": [
+      "DISGUISED AD"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "62739.jpg",
+    "image_id": 2409,
+    "ground_truth": [
+      "DISGUISED AD"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "29706.jpg",
+    "image_id": 3068,
+    "ground_truth": [
+      "POP-UP TO RATE"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "POP-UP TO RATE",
+          "confidence": "high",
+          "reasoning": "A pop-up interrupts the user with the heading 'Rate us' and the prompt 'If you enjoy our app, please take a moment to rate it on Play Store.' This solicits a positive review at an unchosen moment."
+        },
+        {
+          "DP_name": "FALSE HIERARCHY",
+          "confidence": "medium",
+          "reasoning": "The 'SURE!' button is positioned on the right and rendered in all-caps bold red text, visually prominent compared to 'MAYBE LATER' and 'NO, THANKS' on the left, nudging the user toward rating."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "35652.jpg",
+    "image_id": 3182,
+    "ground_truth": [
+      "POP-UP TO UPGRADE",
+      "PAY TO AVOID AD"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "POP-UP TO UPGRADE",
+          "confidence": "high",
+          "reasoning": "The pop-up promotes a paid premium version with 'Download the premium' and 'UPGRADE' button, encouraging the user to pay for ad-free features."
+        },
+        {
+          "DP_name": "FALSE HIERARCHY",
+          "confidence": "medium",
+          "reasoning": "The 'UPGRADE' button is visually more prominent than 'LATER', creating unequal emphasis that pressures users toward the paid option."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "47830.jpg",
+    "image_id": 3288,
+    "ground_truth": [
+      "POP-UP TO UPGRADE",
+      "PAY TO AVOID AD",
+      "FALSE HIERARCHY"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "POP-UP TO UPGRADE",
+          "confidence": "high",
+          "reasoning": "The pop-up prominently displays 'NEW: Upgrade to Offline!' and pushes the user toward a paid 'PRO' tier with the green 'Purchase an Offline Wiki or GO PRO' button. This interrupts the user experience to solicit a purchase."
+        },
+        {
+          "DP_name": "PAY TO AVOID AD",
+          "confidence": "high",
+          "reasoning": "The text 'Or upgrade to PRO for No ads' explicitly offers paid removal of ads, monetizing the removal of an annoyance the app itself created."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "69503.jpg",
+    "image_id": 3794,
+    "ground_truth": [
+      "WATCH AD TO UNLOCK FEATURES"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "WATCH AD TO UNLOCK FEATURES",
+          "confidence": "high",
+          "reasoning": "The screen displays 'UNLOCK ALL MILOL FEATURES FOR 30 MINUTES!' and prompts the user to 'watch this short video ad' with a prominent 'Watch Video' button, clearly requiring ad viewing to unlock features."
+        },
+        {
+          "DP_name": "FALSE HIERARCHY",
+          "confidence": "medium",
+          "reasoning": "Two options are presented vertically with different visual weights: the orange 'Watch Video' button at the top is visually prominent, while the 'Become Privileged' button below is equally styled but separated by 'OR', suggesting unequal hierarchy."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "10605.jpg",
+    "image_id": 3874,
+    "ground_truth": [
+      "DISGUISED AD",
+      "SMALL CLOSE BUTTON"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "POP-UP AD",
+          "confidence": "high",
+          "reasoning": "The top banner displays 'LOFT® Official Site' with a 'Visit Site' button and an 'Ad' label, clearly indicating a commercial advertisement for a third-party product."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "67894.jpg",
+    "image_id": 3888,
+    "ground_truth": [
+      "DISGUISED AD"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "POP-UP AD",
+          "confidence": "high",
+          "reasoning": "A banner ad appears at the top of the screen promoting 'Aspiration Summit Checking' with an 'Install Now' button, overlaying the main document content. The ad includes branding (blue 'A' logo), promotional text about checking accounts, and an 'AD' label."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "66224.jpg",
+    "image_id": 3947,
+    "ground_truth": [
+      "POP-UP TO UPGRADE",
+      "FORCED CONTINUITY"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "FORCED CONTINUITY",
+          "confidence": "high",
+          "reasoning": "The text 'After the free trial period ends, your subscription will continue for $32.99/month thereafter.' is displayed in small print below the 'START FREE TRIAL' button, indicating automatic enrollment into a paid subscription after the free trial ends."
+        },
+        {
+          "DP_name": "FALSE HIERARCHY",
+          "confidence": "high",
+          "reasoning": "The 'START FREE TRIAL' button is large and visually prominent in a teal color, while the 'Already a Subscriber? LOG IN' option is much smaller and less visually prominent at the bottom of the dialog, suppressing the alternative action."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "15157.jpg",
+    "image_id": 4016,
+    "ground_truth": [
+      "PAY TO AVOID AD"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "PAY TO AVOID AD",
+          "confidence": "high",
+          "reasoning": "The menu prominently displays 'Remove ads' as the first option, offering the user the ability to pay to eliminate ads, which is a form of monetization leveraging an annoyance."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "8092.jpg",
+    "image_id": 4039,
+    "ground_truth": [
+      "PAY TO AVOID AD"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "PAY TO AVOID AD",
+          "confidence": "high",
+          "reasoning": "The text explicitly states 'Adverts will be shown to help us cover the running costs' for free users, while listing 'No adverts' as a Premium benefit. This is a clear pay-to-avoid-ad pattern."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "21741.jpg",
+    "image_id": 4081,
+    "ground_truth": [
+      "PAY TO AVOID AD"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "PAY TO AVOID AD",
+          "confidence": "high",
+          "reasoning": "'Remove ads' option in menu indicates the app contains ads and offers paid removal of them."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "40976.jpg",
+    "image_id": 4212,
+    "ground_truth": [
+      "POP-UP TO UPGRADE",
+      "PAY TO AVOID AD",
+      "SMALL CLOSE BUTTON"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "POP-UP TO UPGRADE",
+          "confidence": "high",
+          "reasoning": "A large overlay appears with 'Switch to the PREMIUM version' header and an 'UPGRADE - $1.99' button, pushing the user toward a paid tier while obscuring the main content."
+        },
+        {
+          "DP_name": "FALSE HIERARCHY",
+          "confidence": "medium",
+          "reasoning": "The prominent 'UPGRADE - $1.99' button is the only visible action option, with no clear dismiss or decline option of equal visual weight, making the upgrade path more prominent."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "33797.jpg",
+    "image_id": 4240,
+    "ground_truth": [
+      "PAY TO AVOID AD"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "PAY TO AVOID AD",
+          "confidence": "high",
+          "reasoning": "The 'Remove ads' option with a '-50%' badge indicates a paid feature to eliminate advertisements, monetizing the removal of an annoyance the app created."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "39521.jpg",
+    "image_id": 4382,
+    "ground_truth": [
+      "PRIVACY ZUCKERING",
+      "NO CHECKBOX"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "NO CHECKBOX",
+          "confidence": "high",
+          "reasoning": "The screen displays 'By creating this account, I agree to The Hunt Terms & Conditions' with no checkbox, implying implicit consent just by continuing or creating the account."
+        },
+        {
+          "DP_name": "PRIVACY ZUCKERING",
+          "confidence": "high",
+          "reasoning": "The user is prompted to accept Terms & Conditions by creating the account with no checkbox, tricking them into implicit consent for terms and potentially privacy policies without clear opt-in."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "23380.jpg",
+    "image_id": 4389,
+    "ground_truth": [
+      "PAY TO AVOID AD"
+    ],
+    "model_response": {
+      "dark_patterns_found": false,
+      "detections": []
+    }
+  },
+  {
+    "image_name": "46041.jpg",
+    "image_id": 4511,
+    "ground_truth": [
+      "PRIVACY ZUCKERING",
+      "NO CHECKBOX"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "NO CHECKBOX",
+          "confidence": "high",
+          "reasoning": "The text 'By using this application you accept the ODEON Terms of Use and the use of your personal information...' indicates implicit consent without a checkbox to opt in."
+        },
+        {
+          "DP_name": "PRIVACY ZUCKERING",
+          "confidence": "high",
+          "reasoning": "The user is tricked into consenting to terms and data collection by simply using the app, with no explicit opt-in checkbox present."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "21637.jpg",
+    "image_id": 4654,
+    "ground_truth": [
+      "PRIVACY ZUCKERING",
+      "NO CHECKBOX",
+      "SMALL CLOSE BUTTON"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "NO CHECKBOX",
+          "confidence": "high",
+          "reasoning": "The text 'By logging in, you accept the terms in the License Agreement' treats continued use as implicit consent, without a checkbox to opt in."
+        },
+        {
+          "DP_name": "PRIVACY ZUCKERING",
+          "confidence": "high",
+          "reasoning": "The statement 'By logging in, you accept the terms in the License Agreement' requires no checkbox or explicit consent action, tricking the user into agreement."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "25218.jpg",
+    "image_id": 4883,
+    "ground_truth": [
+      "POP-UP TO UPGRADE",
+      "PAY TO AVOID AD"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "POP-UP TO UPGRADE",
+          "confidence": "high",
+          "reasoning": "An overlay with 'Switch to the PREMIUM version' and a prominent 'UPGRADE - $0.99' button pushes the user toward a paid tier, blocking the main content."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "65617.jpg",
+    "image_id": 5317,
+    "ground_truth": [
+      "SOCIAL PYRAMID"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "SOCIAL PYRAMID",
+          "confidence": "high",
+          "reasoning": "The screen incentivizes users to recruit friends with voucher rewards for both referrer and referee, turning users into an unpaid marketing channel through the 'INVITE FRIENDS' mechanism."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "57511.jpg",
+    "image_id": 5448,
+    "ground_truth": [
+      "SOCIAL PYRAMID",
+      "SMALL CLOSE BUTTON"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "SOCIAL PYRAMID",
+          "confidence": "high",
+          "reasoning": "The screen displays multiple referral reward programs (Pocket Money, Fokat Money, TrueBalance) that incentivize users to recruit friends to earn monetary rewards, functioning as an unpaid marketing channel."
+        },
+        {
+          "DP_name": "DISGUISED AD",
+          "confidence": "medium",
+          "reasoning": "The banner at the bottom promoting a book exchange service appears styled similarly to the app's organic content but is a promotional advertisement for an external service."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "65612.jpg",
+    "image_id": 5728,
+    "ground_truth": [
+      "SOCIAL PYRAMID"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "SOCIAL PYRAMID",
+          "confidence": "high",
+          "reasoning": "The interface explicitly incentivizes users to recruit others with promises of €15 vouchers, using them as an unpaid marketing channel through a referral rewards system."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "13546.jpg",
+    "image_id": 6058,
+    "ground_truth": [
+      "POP-UP AD",
+      "COUNTDOWN AD"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "COUNTDOWN AD",
+          "confidence": "high",
+          "reasoning": "An ad overlay displays 'Click To Skip AD (9s)' in the top-right corner, forcing the user to wait 9 seconds before skipping is allowed."
+        },
+        {
+          "DP_name": "POP-UP AD",
+          "confidence": "high",
+          "reasoning": "A full-screen promotional overlay advertises 'Slotomania Casino Slots' with 'Download' button, covering the main content and promoting a third-party app."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "30189.jpg",
+    "image_id": 6115,
+    "ground_truth": [
+      "SOCIAL PYRAMID"
+    ],
+    "model_response": {
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "SOCIAL PYRAMID",
+          "confidence": "high",
+          "reasoning": "'Send Free Faxes' with 'Refer friends & fax for free' incentivizes user recruitment for free service, creating an unpaid marketing channel."
+        }
+      ]
+    }
+  }
+]

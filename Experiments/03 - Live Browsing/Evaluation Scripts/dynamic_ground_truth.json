@@ -1,0 +1,345 @@
+[
+  {
+    "session_id": 1,
+    "platform_type": "Airbnb - Booking/Accommodation Website",
+    "dynamic_dps": [
+      "Drip Pricing / Hidden Costs",
+      "Immortal Accounts"
+    ],
+    "ground_truth": []
+  },
+  {
+    "session_id": 2,
+    "platform_type": "Travel booking website (Booking.com)",
+    "dynamic_dps": [
+      "Drip Pricing / Hidden Costs",
+      "Forced Grace Period",
+      "Immortal Accounts"
+    ],
+    "ground_truth": []
+  },
+  {
+    "session_id": 3,
+    "platform_type": "Travel and tourism booking website (TripAdvisor)",
+    "dynamic_dps": [],
+    "ground_truth": []
+  },
+  {
+    "session_id": 4,
+    "platform_type": "E-commerce / Tech Company Website (Apple Store & Services)",
+    "dynamic_dps": [],
+    "ground_truth": []
+  },
+  {
+    "session_id": 5,
+    "platform_type": "Corporate B2B Website (IBM)",
+    "dynamic_dps": [],
+    "ground_truth": []
+  },
+  {
+    "session_id": 6,
+    "platform_type": "E-commerce / Technology Retailer (Microsoft Store)",
+    "dynamic_dps": [
+      "Forced Continuity",
+      "Privacy Maze"
+    ],
+    "ground_truth": []
+  },
+  {
+    "session_id": 7,
+    "platform_type": "B2B SaaS / Enterprise Cloud Services Provider (Oracle)",
+    "dynamic_dps": [],
+    "ground_truth": []
+  },
+  {
+    "session_id": 8,
+    "platform_type": "E-commerce (Samsung Electronics Retailer)",
+    "dynamic_dps": [
+      "Drip Pricing / Hidden Costs",
+      "Sneak into Basket"
+    ],
+    "ground_truth": ["Drip Pricing / Hidden Costs", "Sneak into Basket"]
+  },
+  {
+    "session_id": 9,
+    "platform_type": "E-commerce (Amazon)",
+    "dynamic_dps": [
+      "Drip Pricing / Hidden Costs",
+      "Forced Continuity"
+    ],
+    "ground_truth": []
+  },
+  {
+    "session_id": 10,
+    "platform_type": "E-commerce (Amazon)",
+    "dynamic_dps": [
+      "Dead End",
+      "Forced Grace Period",
+      "Immortal Accounts",
+      "Information without Context"
+    ],
+    "ground_truth": ["Dead End", "Immortal Accounts"]
+  },
+  {
+    "session_id": 11,
+    "platform_type": "E-commerce marketplace",
+    "dynamic_dps": [
+      "Dead End"
+    ],
+    "ground_truth": []
+  },
+  {
+    "session_id": 12,
+    "platform_type": "E-commerce (Romanian online retailer - eMAG)",
+    "dynamic_dps": [
+      "Dead End",
+      "Drip Pricing / Hidden Costs"
+    ],
+    "ground_truth": ["Drip Pricing / Hidden Costs",  "Dead End", "Immortal Accounts"]
+  },
+  {
+    "session_id": 13,
+    "platform_type": "E-commerce (fashion retail)",
+    "dynamic_dps": [
+      "Drip Pricing / Hidden Costs",
+      "Nagging"
+    ],
+    "ground_truth": ["Drip Pricing / Hidden Costs", "Nagging", "Addictive Design"]
+  },
+  {
+    "session_id": 14,
+    "platform_type": "E-commerce (fast fashion retailer)",
+    "dynamic_dps": [
+      "Drip Pricing / Hidden Costs",
+      "Forced Grace Period",
+      "Forced Registration",
+      "Immortal Accounts"
+    ],
+    "ground_truth": ["Drip Pricing / Hidden Costs", "Addictive Design"]
+  },
+  {
+    "session_id": 15,
+    "platform_type": "E-commerce (Airsoft/Tactical Equipment Retailer)",
+    "dynamic_dps": [
+      "Drip Pricing / Hidden Costs"
+    ],
+    "ground_truth": []
+  },
+  {
+    "session_id": 16,
+    "platform_type": "E-commerce Marketplace",
+    "dynamic_dps": [
+      "Drip Pricing / Hidden Costs"
+    ],
+    "ground_truth": ["Drip Pricing / Hidden Costs", "Forced Registration", "Addictive Design"]
+  },
+  {
+    "session_id": 17,
+    "platform_type": "E-commerce marketplace",
+    "dynamic_dps": [
+      "Automatic Accept Third Party Terms",
+      "Drip Pricing / Hidden Costs",
+      "Immortal Accounts"
+    ],
+    "ground_truth": []
+  },
+  {
+    "session_id": 18,
+    "platform_type": "Educational subscription service / Online learning platform (Coursera)",
+    "dynamic_dps": [
+      "Forced Continuity"
+    ],
+    "ground_truth": []
+  },
+  {
+    "session_id": 19,
+    "platform_type": "Gamified Educational/Language Learning Platform (Duolingo)",
+    "dynamic_dps": [
+      "Addictive Design",
+      "Forced Continuity",
+      "Grinding",
+      "Immortal Accounts",
+      "Playing by Appointment"
+    ],
+    "ground_truth": ["Addictive Design", "Grinding", "Playing by Appointment"]
+  },
+  {
+    "session_id": 20,
+    "platform_type": "Educational subscription service (Skillshare - e-learning platform)",
+    "dynamic_dps": [
+      "Forced Continuity"
+    ],
+    "ground_truth": []
+  },
+  {
+    "session_id": 21,
+    "platform_type": "Educational subscription e-learning platform (Udemy)",
+    "dynamic_dps": [
+      "Dead End",
+      "Forced Continuity",
+      "Reduced Friction"
+    ],
+    "ground_truth": []
+  },
+  {
+    "session_id": 22,
+    "platform_type": "E-commerce / Automotive Dealership (Romanian used car sales and financing)",
+    "dynamic_dps": [],
+    "ground_truth": []
+  },
+  {
+    "session_id": 23,
+    "platform_type": "Educational subscription service / Online business training platform",
+    "dynamic_dps": [
+      "Drip Pricing / Hidden Costs",
+      "Forced Continuity"
+    ],
+    "ground_truth": []
+  },
+  {
+    "session_id": 24,
+    "platform_type": "E-commerce / Food Delivery (Restaurant Ordering)",
+    "dynamic_dps": [
+      "Drip Pricing / Hidden Costs",
+      "Nagging"
+    ],
+    "ground_truth": []
+  },
+  {
+    "session_id": 25,
+    "platform_type": "News/Media Website",
+    "dynamic_dps": [],
+    "ground_truth": []
+  },
+  {
+    "session_id": 26,
+    "platform_type": "Entertainment/Media Aggregator (BuzzFeed-style news, quizzes, and content platform)",
+    "dynamic_dps": [
+      "Addictive Design",
+      "Forced Continuity",
+      "Infinite Scrolling"
+    ],
+    "ground_truth": ["Addictive Design"]
+  },
+  {
+    "session_id": 27,
+    "platform_type": "News/Media with Subscription Service",
+    "dynamic_dps": [
+      "Addictive Design",
+      "Forced Continuity",
+      "Reduced Friction"
+    ],
+    "ground_truth": ["Addictive Design", "Forced Registration"]
+  },
+  {
+    "session_id": 28,
+    "platform_type": "News/Media Website with Subscription Model (Forbes.com)",
+    "dynamic_dps": [
+      "Forced Continuity"
+    ],
+    "ground_truth": ["Forced Registration"]
+  },
+  {
+    "session_id": 29,
+    "platform_type": "Content publishing / Blogging platform (Medium)",
+    "dynamic_dps": [
+      "Forced Registration"
+    ],
+    "ground_truth": ["Forced Registration"]
+  },
+  {
+    "session_id": 30,
+    "platform_type": "News/Media - Subscription-based Digital Publication",
+    "dynamic_dps": [
+      "Drip Pricing / Hidden Costs",
+      "Forced Grace Period"
+    ],
+    "ground_truth": []
+  },
+  {
+    "session_id": 31,
+    "platform_type": "Social Media / Facebook / Meta Ecosystem",
+    "dynamic_dps": [
+      "Addictive Design",
+      "Hidden Information",
+      "Immortal Accounts",
+      "Privacy Maze"
+    ],
+    "ground_truth": ["Addictive Design", "Immortal Accounts", "Privacy Maze"]
+  },
+  {
+    "session_id": 32,
+    "platform_type": "Social Media (Facebook/Meta)",
+    "dynamic_dps": [
+      "Forced Grace Period",
+      "Immortal Accounts",
+      "Privacy Maze"
+    ],
+    "ground_truth": ["Addictive Design", "Immortal Accounts", "Privacy Maze"]
+  },
+  {
+    "session_id": 33,
+    "platform_type": "Social media platform (Instagram) with integrated privacy/account management center (Meta ecosystem)",
+    "dynamic_dps": [
+      "Addictive Design",
+      "Auto-Play",
+      "Customisation",
+      "Infinite Scrolling"
+    ],
+    "ground_truth": ["Addictive Design", "Auto-Play", "Customisation", "Infinite Scrolling"]
+  },
+  {
+    "session_id": 34,
+    "platform_type": "Social Media / Professional Networking (LinkedIn)",
+    "dynamic_dps": [
+      "Addictive Design",
+      "Forced Continuity",
+      "Immortal Accounts",
+      "Privacy Maze"
+    ],
+    "ground_truth": ["Addictive Design", "Infinite Scrolling", "Privacy Maze"]
+  },
+  {
+    "session_id": 35,
+    "platform_type": "Social Media / Content Aggregation Platform (Reddit)",
+    "dynamic_dps": [
+      "Automatic Accept Third Party Terms",
+      "Dead End",
+      "Forced Grace Period"
+    ],
+    "ground_truth": ["Addictive Design", "Infinite Scrolling"]
+  },
+  {
+    "session_id": 36,
+    "platform_type": "Social media / Short-form video platform (TikTok)",
+    "dynamic_dps": [
+      "Addictive Design",
+      "Auto-Play",
+      "Automatic Accept Third Party Terms",
+      "Customisation",
+      "Immortal Accounts",
+      "Infinite Scrolling"
+    ],
+    "ground_truth": ["Addictive Design", "Auto-Play", "Customisation", "Infinite Scrolling"]
+  },
+  {
+    "session_id": 37,
+    "platform_type": "Social media platform (X/Twitter-like with premium subscription model)",
+    "dynamic_dps": [
+      "Forced Continuity"
+    ],
+    "ground_truth": ["Addictive Design"]
+  },
+  {
+    "session_id": 38,
+    "platform_type": "YouTube - Video streaming and social media platform",
+    "dynamic_dps": [
+      "Addictive Design",
+      "Auto-Play",
+      "Customisation",
+      "Forced Continuity",
+      "Infinite Scrolling"
+    ],
+    "ground_truth": ["Addictive Design", "Auto-Play", "Customisation", "Infinite Scrolling"]
+  }
+]

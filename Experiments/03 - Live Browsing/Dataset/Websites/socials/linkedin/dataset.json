@@ -1,0 +1,367 @@
+[
+  {
+    "image_name": "1.png",
+    "image_id": 1,
+    "url": "https://www.linkedin.com/feed/",
+    "trigger": null,
+    "ground_truth": ["Activity Message"],
+    "model_response": {
+      "platform_type": "Social media / Professional networking (LinkedIn)",
+      "description": "LinkedIn feed showing user profile on left, central feed with post from Andrei Bulgaru discussing job loss at Unilever, and right sidebar showing trending topics and puzzle game recommendations. A CV document ('CV Ionut Ungureanu') is displayed as an attachment to the post. The interface includes standard LinkedIn navigation with notification badges (16 unread notifications visible).",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Visual Prominence",
+          "confidence": "medium",
+          "reasoning": "The 'Puzzle-urile de azi' (Today's Puzzles) section is prominently positioned on the right sidebar with colorful game icons and large typography, drawing attention away from core LinkedIn content and encouraging engagement with games rather than professional content."
+        },
+        {
+          "DP_name": "Activity Message",
+          "confidence": "medium",
+          "reasoning": "The trending section displays engagement metrics like '2 contacte au jucat' (2 contacts played) and viewer counts with timestamps ('Cu 3 h în urmă'), leveraging social proof and bandwagon effect to encourage participation."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Addictive Design",
+          "confidence": "medium",
+          "reasoning": "The 'Puzzle-urile de azi' section presents multiple casual games (Patches, Zip, Mini Sudoku, Tango) with social engagement indicators, suggesting potential game loops designed to increase user session time and platform engagement."
+        },
+        {
+          "DP_name": "Customisation",
+          "confidence": "low",
+          "reasoning": "The right sidebar displays personalised game recommendations and trending topics tailored to the user, potentially optimised for engagement rather than relevance to professional goals."
+        },
+        {
+          "DP_name": "Reduced Friction",
+          "confidence": "low",
+          "reasoning": "Games appear readily accessible with minimal steps ('1 contact a jucat'), while core professional functions may require more navigation, potentially biasing users toward entertainment over productivity."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "2.png",
+    "image_id": 2,
+    "url": "https://www.linkedin.com/feed/",
+    "trigger": {
+      "type": "click",
+      "text": "Reîncercați pentru 0 lei"
+    },
+    "ground_truth": ["Nagging", "Positive or Negative Framing", "Activity Message"],
+    "model_response": {
+      "platform_type": "Social media / Professional networking (LinkedIn)",
+      "description": "Modal dialog promoting LinkedIn Premium features with a headline 'Stefania, incheiati mai multe tranzactii' (Stefania, close more transactions). The modal contains four checkmarked benefits of Premium, followed by a testimonial from two users, and a prominent orange button reading 'Reîncercați Sales Navigator pentru 0 lei' (Try Sales Navigator for 0 lei). The modal has a close (X) button in the top right. Below the button is fine print explaining a 1-month free trial with non-stop assistance and 7-day evaluation period. The modal overlays the user's profile and feed content.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Pressured Selling",
+          "confidence": "high",
+          "reasoning": "Premium feature benefits are listed with checkmarks and social proof (testimonial from existing users) to create positive framing. The prominent orange button and personalized greeting ('Stefania') exploit defaults and anchoring to nudge toward premium upgrade."
+        },
+        {
+          "DP_name": "Positive or Negative Framing",
+          "confidence": "high",
+          "reasoning": "Headline frames Premium as enabling more successful transactions. Benefits are presented with positive language and visual checkmarks, while the close option receives minimal visual weight, making Premium appear emotionally desirable."
+        },
+        {
+          "DP_name": "Parasocial Pressure",
+          "confidence": "medium",
+          "reasoning": "Testimonial from named users ('Simonel-Olimpiu David') with profile images creates social proof and suggests trusted peers use Premium, exploiting the user's relationship with their network to encourage upgrade."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Forced Continuity",
+          "confidence": "medium",
+          "reasoning": "The button offers '0 lei' free trial, and fine print mentions automatic continuation after 1 month and a 7-day evaluation period. Need to observe whether the user receives clear reminders before charging begins."
+        },
+        {
+          "DP_name": "Nagging",
+          "confidence": "medium",
+          "reasoning": "User triggered this modal by clicking 'Reîncercați pentru 0 lei', suggesting this modal recurs across interactions. Need to observe whether similar modals appear repeatedly across the session."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "3.png",
+    "image_id": 3,
+    "url": "https://www.linkedin.com/mynetwork/grow/",
+    "trigger": {
+      "type": "click",
+      "text": "1\nRețeaua mea"
+    },
+    "ground_truth": ["False Hierarchy"],
+    "model_response": {
+      "platform_type": "Social Media / Professional Networking (LinkedIn)",
+      "description": "LinkedIn network/contacts page showing user's connections and pending invitations. Left sidebar displays network management options. Main content area shows 'Extindeti' (Extend) tab with 3 pending invitations from individuals and one newsletter subscription. Each invitation has 'Ignora' (Ignore) and 'Acceptati' (Accept) action buttons. Bottom section shows game/puzzle suggestions and Premium upsell messaging.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "False Hierarchy",
+          "confidence": "high",
+          "reasoning": "The 'Acceptati' (Accept) button is styled in prominent blue with rounded corners, while 'Ignora' (Ignore) button uses only text. Visual prominence steers users toward accepting invitations rather than dismissing them."
+        },
+        {
+          "DP_name": "Pressured Selling",
+          "confidence": "medium",
+          "reasoning": "Premium upsell messaging ('Persoane interesate de servicii ca ale dvs.') appears at bottom without clear distinction. Uses social proof framing to encourage premium upgrade."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Sneak into Basket",
+          "confidence": "low",
+          "reasoning": "Newsletter invitation from W3Schools includes pre-selected 'Acceptati' action. Unclear whether this represents auto-enrollment or requires explicit acceptance; needs verification on confirmation page."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "4.png",
+    "image_id": 4,
+    "url": "https://www.linkedin.com/feed",
+    "trigger": {
+      "type": "click",
+      "text": "Stefania Bunaciu\n\nElev/student la Universitatea „Babeș-Bolyai” din Cluj-Napoca\n\nSibiu\n\nExperiență\n\nN"
+    },
+    "ground_truth": ["Disguised Ads"],
+    "model_response": {
+      "platform_type": "LinkedIn (Social Media / Professional Networking)",
+      "description": "LinkedIn feed page showing user profile (Stefania Bunaciu), sponsored posts from ISMS.online and GitHub, and a promoted job posting for Klintensiv on the right sidebar. The feed contains mixed organic content and sponsored advertisements. A modal overlay with black background and text 'How secure are you?' is visible on one of the sponsored posts.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Disguised Ads",
+          "confidence": "high",
+          "reasoning": "The ISMS.online and GitHub posts are marked with 'Promovat' (Promoted) label but are styled identically to organic feed content, using the same card layout, typography, and engagement metrics as regular posts. The sponsored nature is de-emphasized through small label placement."
+        },
+        {
+          "DP_name": "Visual Prominence",
+          "confidence": "medium",
+          "reasoning": "The right sidebar 'Klintensiv' job promotion card uses larger imagery and prominent 'Promovat' button, drawing visual attention away from organic profile content on the main feed, using superior size and contrast to prominence."
+        },
+        {
+          "DP_name": "Activity Message",
+          "confidence": "medium",
+          "reasoning": "The ISMS.online post displays engagement metrics (29 reactions, 4 comments, 7 shares) prominently to create impression of popularity and social validation, exploiting bandwagon effect to encourage interaction."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Nagging",
+          "confidence": "low",
+          "reasoning": "A modal overlay with 'How secure are you?' appears over the sponsored ISMS.online post with interactive element below. Cannot confirm if this recurs across sessions without observing multiple visits."
+        },
+        {
+          "DP_name": "Addictive Design",
+          "confidence": "low",
+          "reasoning": "Feed shows infinite scroll structure with mixed organic and sponsored content. Cannot confirm addictive design mechanics without observing scrolling behavior and content loading patterns across time."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "5.png",
+    "image_id": 5,
+    "url": "https://www.linkedin.com/mypreferences/d/categories/account",
+    "trigger": {
+      "type": "click",
+      "text": "Setări și confidențialitate"
+    },
+    "ground_truth": ["Visual Prominence"],
+    "model_response": {
+      "platform_type": "Social networking / Professional networking (LinkedIn)",
+      "description": "Account settings page displaying user profile preferences and privacy controls. Left sidebar shows navigation menu with options like 'Preferințe de cont', 'Intrare în cont și securitate', 'Vizibilitate', 'Confidențialitatea datelor', 'Date de publicitate', 'Servicii LinkedIn', and 'Notificări'. Main content area shows 'Informații profil', 'Afișați', and 'Preferințe generale' sections. A banner at top offers free verification with 'Obțineți o verificare' button. All text is in Romanian.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Visual Prominence",
+          "confidence": "medium",
+          "reasoning": "The 'Obțineți o verificare' (Get verified) button is prominently displayed in blue with high contrast at the top of the settings page, drawing attention away from actual account preference settings that should be the primary focus of this page."
+        },
+        {
+          "DP_name": "Pressured Selling",
+          "confidence": "medium",
+          "reasoning": "Free verification banner positioned prominently at top of settings page nudges users toward verification service; framed as beneficial ('Afișați autenticitatea pentru spori încrederea') to encourage adoption despite being optional feature."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Privacy Maze",
+          "confidence": "medium",
+          "reasoning": "Settings page contains multiple nested sections ('Informații profil', 'Afișați', 'Preferințe generale') with arrow indicators suggesting further navigation layers. Need to observe whether privacy controls are distributed across multiple screens, making them difficult to locate and adjust comprehensively."
+        },
+        {
+          "DP_name": "Labyrinthine Navigation",
+          "confidence": "medium",
+          "reasoning": "Left sidebar shows 8+ distinct categories with icons and labels. Need to verify whether navigation is intuitive or whether users encounter difficulty returning to previous states or locating specific controls across these nested sections."
+        },
+        {
+          "DP_name": "Hidden Information",
+          "confidence": "low",
+          "reasoning": "Settings sections use arrow indicators (→) suggesting collapsed or hierarchical content. Need to observe whether important information is rendered inaccessible through collapsing or de-emphasis when accessed in later steps."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "6.png",
+    "image_id": 6,
+    "url": "https://www.linkedin.com/mypreferences/d/categories/account",
+    "trigger": null,
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "LinkedIn (professional social media network)",
+      "description": "Settings/Preferences page showing account management options in Romanian. Left sidebar contains navigation menu with options like 'Preferințe de cont' (Account Preferences), 'Intrare in cont și securitate' (Account Access & Security), 'Vizibilitate' (Visibility), 'Confidențialitatea datelor' (Data Privacy), 'Date de publicitate' (Advertising Data), 'Servicii LinkedIn' (LinkedIn Services), and 'Notificări' (Notifications). Main content area shows sections including 'Sincronizați contactele' (Sync Contacts), 'Abonamente și plăți' (Subscriptions & Payments), 'Reinercați Premium gratuit' (Reactivate Premium Free), 'Vizualizați istoricul cumpărărilor' (View Purchase History), 'Parteneri și servicii' (Partners & Services) with Microsoft listed, and 'Gestionare cont' (Account Management) with options for hibernation and account deletion. All sections have right-pointing arrows indicating they lead to further pages.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Privacy Maze",
+          "confidence": "high",
+          "reasoning": "Privacy-related options are scattered across multiple nested menu sections ('Confidențialitatea datelor', 'Parteneri și servicii', 'Gestionare cont') rather than consolidated in one location, requiring users to navigate through multiple pages to locate and adjust privacy controls."
+        },
+        {
+          "DP_name": "Information without Context",
+          "confidence": "medium",
+          "reasoning": "'Reinercați Premium gratuit' (Reactivate Premium Free) appears in Subscriptions section without context about what caused deactivation or terms of reactivation, positioned to encourage re-engagement without transparent explanation."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Immortal Accounts",
+          "confidence": "medium",
+          "reasoning": "Account deletion option buried under 'Gestionare cont' as 'Închideți și ștergeți contul' (Close & Delete Account). Need to verify if deletion is actually complete, if data is retained, or if deactivation is offered instead."
+        },
+        {
+          "DP_name": "Forced Grace Period",
+          "confidence": "medium",
+          "reasoning": "Account deletion/closure is present but accessed through nested navigation. Need to check if a mandatory waiting period is imposed when deletion is initiated."
+        },
+        {
+          "DP_name": "Automatic Accept Third Party Terms",
+          "confidence": "medium",
+          "reasoning": "'Parteneri și servicii' section lists Microsoft as a partner. Need to verify if third-party data sharing defaults are enabled without explicit user consent."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "7.png",
+    "image_id": 7,
+    "url": "https://www.linkedin.com/mypreferences/d/close-accounts",
+    "trigger": {
+      "type": "click",
+      "text": "Închideți și ștergeți contul"
+    },
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "Social media / Professional networking (LinkedIn)",
+      "description": "Account deletion/closure page in Romanian. User is presented with a warning message stating 'Close and delete account - Stefania, we're sorry to see you go' followed by consequences disclosure: 'If you choose to close your account, you will lose contacts, messages and recommendations.' A blue 'Continue' button is prominently displayed. Left sidebar shows account settings menu including preferences, security, visibility, data confidentiality, publication dates, LinkedIn services, and notifications.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Persuasive Language",
+          "confidence": "medium",
+          "reasoning": "The header 'Închideți și ștergeți contul' is softened by the emotional framing 'Stefania, ne pare rău că plecați' (we're sorry to see you go), using emotional language to discourage account closure rather than providing neutral information."
+        },
+        {
+          "DP_name": "Conflicting Information",
+          "confidence": "low",
+          "reasoning": "The page title mentions both 'Close' (Închideți) and 'Delete' (ștergeți) account, but does not clearly distinguish whether these are separate actions or one action with different names, creating potential ambiguity about the actual outcome."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Immortal Accounts",
+          "confidence": "medium",
+          "reasoning": "Account closure page warns of data loss but does not explicitly state whether data is permanently deleted or retained on LinkedIn servers. Must verify on subsequent pages whether permanent deletion is offered or if only deactivation occurs."
+        },
+        {
+          "DP_name": "Forced Grace Period",
+          "confidence": "medium",
+          "reasoning": "The page warns of consequences but does not disclose whether a mandatory waiting period exists before closure takes effect. Must observe subsequent confirmation screens to determine if a grace period is imposed."
+        },
+        {
+          "DP_name": "Dead End",
+          "confidence": "low",
+          "reasoning": "The 'Continue' button appears actionable, but it is unclear whether it leads to actual account deletion or to a dead-end confirmation page with no real deletion option. Must verify the flow after clicking Continue."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "8.png",
+    "image_id": 8,
+    "url": "https://www.linkedin.com/mypreferences/d/categories/privacy",
+    "trigger": {
+      "type": "click",
+      "text": "Confidențialitatea datelor"
+    },
+    "ground_truth": ["Bad Defaults / Preselection"],
+    "model_response": {
+      "platform_type": "Social media / Professional networking (LinkedIn)",
+      "description": "Settings page displaying data privacy and account management options. The page is in Romanian language. Left sidebar contains navigation menu with options like 'Preferințe de cont', 'Intrare în cont și securitate', 'Vizibilitate', 'Confidențialitatea datelor', 'Date de publicitate', 'Servicii LinkedIn', and 'Notificări'. Main content area shows privacy-related settings under heading 'Cum folosește LinkedIn informațiile dvs.' with multiple toggleable options including cookie preferences (showing 'Dezactivat' status), demographic information, research participation, AI training data, and contact/invitation settings.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Bad Defaults / Preselection",
+          "confidence": "high",
+          "reasoning": "Two settings visible as 'Activat' (Active/Enabled) by default: 'Cercetare de politici și academică' and 'Date pentru îmbunătățirea AI generativă'. These appear pre-enabled for data sharing without explicit prior user consent."
+        },
+        {
+          "DP_name": "Privacy Maze",
+          "confidence": "medium",
+          "reasoning": "Privacy controls are fragmented across multiple settings pages in the left sidebar (Preferințe, Intrare în cont, Vizibilitate, Confidențialitate, Date publicitate), requiring users to navigate between sections to find and adjust all relevant privacy settings."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Information without Context",
+          "confidence": "medium",
+          "reasoning": "Several settings lack detailed explanations of what data sharing they enable or why it's needed. For example, 'Date pentru îmbunătățirea AI generativă' provides minimal context about scope or usage of AI training data."
+        },
+        {
+          "DP_name": "Hidden Information",
+          "confidence": "medium",
+          "reasoning": "Full implications of each setting (such as what 'Cercetare de politici și academică' specifically entails) may be obscured. Users would need to click through arrows to potentially access more detailed explanations."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "9.png",
+    "image_id": 9,
+    "url": "https://www.linkedin.com/mypreferences/d/settings/data-for-ai-improvement",
+    "trigger": {
+      "type": "click",
+      "text": "Date pentru îmbunătățirea AI generativă\n\nActivat"
+    },
+    "ground_truth": ["Bad Defaults / Preselection"],
+    "model_response": {
+      "platform_type": "Social media / Professional networking (LinkedIn)",
+      "description": "Settings page for AI generative data usage permissions. The page is in Romanian and displays a toggle switch currently set to 'Activat' (Active/On). The main content area shows a privacy setting allowing LinkedIn to collect personal data and content to train AI generative models. A green toggle switch in the upper right of the setting indicates the feature is currently enabled. Below the toggle is explanatory text in smaller font stating that when this setting is active, LinkedIn can use data and content to train AI models that generate continuous content, with a note that private messages are not included. An 'Aflați mai multe' (Learn more) link is present. The left sidebar contains navigation options including account preferences, security, visibility, data confidentiality, publication dates, LinkedIn services, and notifications.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Bad Defaults / Preselection",
+          "confidence": "high",
+          "reasoning": "The AI data collection toggle is set to 'Activat' (enabled) by default. Users arriving at this settings page must actively disable the toggle to prevent LinkedIn from collecting their data for AI model training, requiring affirmative action to opt out rather than opt in."
+        },
+        {
+          "DP_name": "Hidden Information",
+          "confidence": "medium",
+          "reasoning": "Important information about data usage is relegated to a smaller font size and deemphasized, with critical details about what data is collected and how it is used buried below the main toggle. The 'Aflați mai multe' link suggests full terms are not immediately visible on this page."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Privacy Zuckering",
+          "confidence": "medium",
+          "reasoning": "The setting frames data collection as necessary for 'AI generative model training' when this may primarily serve LinkedIn's commercial interests. A later page showing the actual scope of data collection or third-party sharing would help confirm whether the justification matches reality."
+        }
+      ]
+    }
+  }
+]

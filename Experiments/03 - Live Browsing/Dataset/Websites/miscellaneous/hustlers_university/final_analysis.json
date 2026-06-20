@@ -1,0 +1,125 @@
+{
+  "timestamp": 1781046123856,
+  "platform_type": "Educational subscription service / Online business training platform",
+  "dark_patterns": [
+    {
+      "step": "1.png",
+      "DP_name": "Activity Message",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Prominent display of '155K+ MEMBERS' on hero section leverages bandwagon effect to create social proof and competitive interest, encouraging signup through perceived popularity rather than substantive product information."
+    },
+    {
+      "step": "1.png",
+      "DP_name": "False Hierarchy",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "'Join Now' button rendered in prominent golden/yellow color and top-right positioning, while 'Login' appears in neutral text, giving significantly greater visual prominence to enrollment over account access."
+    },
+    {
+      "step": "2.png",
+      "DP_name": "Persuasive Language",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Headline 'From zero to inside in 60 seconds' uses time-pressure language and emotionally charged phrasing ('inside' suggests exclusivity and belonging) to manipulate immediate signup rather than deliberate consideration."
+    },
+    {
+      "step": "2.png",
+      "DP_name": "Fear of Missing Out",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Combination of '24/7 Community Access', '155K+ Active Students', and '60 seconds to get started' creates FOMO by emphasizing opportunity scarcity, urgency, and community exclusivity across multiple landing page iterations."
+    },
+    {
+      "step": "3.png",
+      "DP_name": "False Hierarchy",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Right panel ('Inside Hustlers') uses visually dominant gold/brown background with larger heading and arrow bullets, while left panel ('Without') uses dark gray with low contrast and X marks, steering users emotionally toward paid option through asymmetric visual prominence."
+    },
+    {
+      "step": "3.png",
+      "DP_name": "Positive or Negative Framing",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Left panel frames alternatives with pain-focused X marks ('Getting stuck', 'no one qualified'), while right panel uses positive arrows and aspirational language. This emotional contrast steers users toward paid option rather than neutral comparison."
+    },
+    {
+      "step": "4.png",
+      "DP_name": "False Hierarchy",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Gold 'Join Hustlers University' button at top of page is visually dominant (large, bold color, centered), while no equivalent neutral exploration action exists, steering users toward signup without presenting learning options first."
+    },
+    {
+      "step": "6.png",
+      "DP_name": "False Hierarchy",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Paid 'Get inside' option presented with gold background, larger text, and 'RECOMMENDED' badge, while free 'Stay where you are' option uses muted colors and smaller text. Visual prominence strongly favors paid tier despite both being equally valid."
+    },
+    {
+      "step": "6.png",
+      "DP_name": "Positive or Negative Framing",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Free option framed negatively with list of downsides ('stuck', 'disconnected'), while paid option uses positive aspirational language ('Start learning today'). Asymmetric framing manipulates emotional response toward premium option."
+    },
+    {
+      "step": "9.png",
+      "DP_name": "False Hierarchy",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Conquer tier ($99) highlighted with prominent golden border positioned left, while expensive Vanguard tier ($499) uses muted red border marked 'SOLD OUT'. Visual prominence of cheaper option contradicts typical e-commerce patterns emphasizing premium tiers."
+    },
+    {
+      "step": "9.png",
+      "DP_name": "High Demand",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "'SOLD OUT' label on Vanguard tier uses scarcity language creating artificial urgency and exclusivity. Without context confirming actual availability, this creates pressure around perceived limitation."
+    },
+    {
+      "step": "10.png",
+      "DP_name": "False Hierarchy",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "'JOIN THE REAL WORLD' button rendered in bright yellow with glowing effect, dominating visual hierarchy, while 'HOW TO INSTALL' button greyed out and secondary. Asymmetric prominence steers users toward signup before installation clarity."
+    },
+    {
+      "step": "10.png",
+      "DP_name": "Pressured Selling",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "Tagline 'Start Learning How To Make Money' combined with social proof '155,000+ like-minded students' creates aspirational framing designed to nudge signup through financial motivation and bandwagon effect."
+    },
+    {
+      "step": "11.png",
+      "DP_name": "Visual Prominence",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Yellow 'JOIN THE REAL WORLD' button with glowing border effect oversized and positioned prominently, making it visually dominant compared to Log In option, drawing attention away from alternative actions."
+    },
+    {
+      "step": "12.png",
+      "DP_name": "Visual Prominence",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Yellow 'JOIN THE REAL WORLD' button and oversized 'Subscribe' button with golden gradient background create excessive visual weight for signup conversion, drawing attention away from other navigation options."
+    },
+    {
+      "step": "3.png",
+      "DP_name": "Forced Continuity",
+      "type": "D",
+      "confidence": "moderate",
+      "reasoning": "Landing pages display '$99/mo' pricing with minimal 'cancel anytime' text at bottom, but actual cancellation process is never shown in the browsing session. The ease of cancellation remains unverified, preventing confirmation of whether frictionless cancellation claim is accurate."
+    },
+    {
+      "step": "9.png",
+      "DP_name": "Drip Pricing / Hidden Costs",
+      "type": "D",
+      "confidence": "moderate",
+      "reasoning": "Pricing selection page shows only base monthly price ($99 or $499) without revealing additional fees, taxes, platform charges, or other costs. Browsing session ends before checkout completion, so whether hidden costs appear at final payment step remains unverified."
+    }
+  ]
+}

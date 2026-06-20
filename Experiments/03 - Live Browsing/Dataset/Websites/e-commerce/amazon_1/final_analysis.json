@@ -1,0 +1,89 @@
+{
+  "platform_type": "E-commerce (Amazon)",
+  "dark_patterns": [
+    {
+      "step": "2.png",
+      "DP_name": "Disguised Ads",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "The 'Customers frequently viewed' section at page bottom is marked 'Sponsored' in small grey text but visually mimics organic product recommendations, blending advertising seamlessly with regular content."
+    },
+    {
+      "step": "2.png",
+      "DP_name": "Activity Message",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Product cards display '10K+ bought in past month' and '70K+ bought in past month' messages on search results page, exploiting bandwagon effect to create false social validation and competitive purchasing pressure."
+    },
+    {
+      "step": "2.png",
+      "DP_name": "Reference Pricing",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Multiple products display struck-through original prices alongside lower current prices with green discount badges (e.g., 'Save 8%'), creating visual impression of significant deals without confirming these reference prices were ever genuine."
+    },
+    {
+      "step": "3.png",
+      "DP_name": "Visual Prominence",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Large yellow 'Add to cart' buttons on recommended products in modal carousel are visually dominant and centrally positioned immediately after user's initial 'Add to cart' action, potentially drawing attention away from original task completion."
+    },
+    {
+      "step": "3.png",
+      "DP_name": "Activity Message",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Product cards display '10K+ bought in past month' and '70K+ bought in past month' messages on recommendations carousel, exploiting social validation to create bandwagon effect."
+    },
+    {
+      "step": "3.png",
+      "DP_name": "Reference Pricing",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Recommended products display struck-through reference prices (e.g., 'List: $49.99') alongside discounted prices with percentage savings labels ('-20%', '-14%'), creating false impression of significant deals."
+    },
+    {
+      "step": "4.png",
+      "DP_name": "Reference Pricing",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Cart item displays struck-through 'Typical price: $132.99' alongside current price of $35.99 with -73% discount badge, visually inflating perceived deal value through crossed-out reference price framing."
+    },
+    {
+      "step": "4.png",
+      "DP_name": "Limited Time Message",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Cart item labeled 'Limited time deal' with -73% discount badge creates artificial urgency pressuring user to purchase immediately without adequate deliberation of actual value or availability."
+    },
+    {
+      "step": "5.png",
+      "DP_name": "Drip Pricing / Hidden Costs",
+      "type": "D",
+      "confidence": "high",
+      "reasoning": "Cart showed $35.99 subtotal; checkout address page displays '--' for shipping & handling and estimated tax, withholding complete pricing until later in checkout flow. Step 6 reveals total jumped to $56.27, confirming significant costs hidden during early checkout phases."
+    },
+    {
+      "step": "6.png",
+      "DP_name": "Bad Defaults / Preselection",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "'Add a new ID' radio button is pre-selected by default on customs requirements page, requiring user to actively switch to 'Skip for now' to avoid data entry, benefiting platform through default effect."
+    },
+    {
+      "step": "6.png",
+      "DP_name": "False Hierarchy",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Two 'Continue' buttons exist with different visual prominence: upper-right button is large, bright yellow, prominently positioned; lower button is smaller, muted. This visual hierarchy guides users toward proceeding with pre-selected 'Add a new ID' option rather than skipping."
+    },
+    {
+      "step": "4.png",
+      "DP_name": "Forced Continuity",
+      "type": "D",
+      "confidence": "moderate",
+      "reasoning": "'Try Prime FREE' button prominently displayed near checkout on cart page. No evidence in captured flow confirms automatic conversion to paid subscription without reminder, but button placement and prominent positioning during purchase flow raises suspicion about intentional signup timing."
+    }
+  ]
+}

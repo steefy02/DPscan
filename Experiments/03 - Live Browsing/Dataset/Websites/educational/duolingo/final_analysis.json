@@ -1,0 +1,89 @@
+{
+  "platform_type": "Gamified Educational/Language Learning Platform (Duolingo)",
+  "dark_patterns": [
+    {
+      "step": "1.png",
+      "DP_name": "Addictive Design",
+      "type": "D",
+      "confidence": "high",
+      "reasoning": "Multiple reinforcing engagement mechanics observed across steps 1-3: daily quests with time-limited windows (1 HOUR timer in step 3), leaderboard rankings with competitive pressure and demotion messaging ('dropped down to Gold League'), achievement badges, XP progression bars, and locked content gates. These elements combine into a continuous reward loop designed to maintain recurring engagement and compulsive return visits."
+    },
+    {
+      "step": "1.png",
+      "DP_name": "Playing by Appointment",
+      "type": "D",
+      "confidence": "high",
+      "reasoning": "Daily quests displayed in steps 1 and 3 feature explicit time-gating ('1 HOUR' timer, 'More quests unlock soon'). Leaderboard system in step 1 shows demotion mechanics ('dropped down to Gold League'), indicating that missing engagement windows results in forfeited progress/rank penalties, creating compulsive obligation to engage on platform's schedule."
+    },
+    {
+      "step": "2.png",
+      "DP_name": "Forced Continuity",
+      "type": "D",
+      "confidence": "high",
+      "reasoning": "Step 2 displays subscription prompt 'Free Super preview ending in 1 day' with prominent 'GET SUPER DUOLINGO' button. The structure implies automatic charging after trial expiration unless user explicitly subscribes or declines, without clear cancellation information disclosed at point of entry."
+    },
+    {
+      "step": "2.png",
+      "DP_name": "Intermediate Currency",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Virtual 'gems' currency prominently displayed (355 shown) in step 2, with 'GO TO SHOP' navigation. Users must purchase and spend gems instead of direct real-money transactions, abstracting the true monetary value of what they are spending."
+    },
+    {
+      "step": "2.png",
+      "DP_name": "Visual Prominence",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Step 2 shows large modal overlay with gradient background and bright-colored mascot dominating screen center, with white 'GET SUPER DUOLINGO' button given far greater visual weight than other interface elements, steering attention toward subscription conversion rather than neutral feature presentation."
+    },
+    {
+      "step": "2.png",
+      "DP_name": "Fear of Missing Out",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Step 2 displays countdown timer 'Free preview ending in 1 day' combined with subscription benefits framing and prominent call-to-action button, creating urgency that pressures immediate action without reflection on actual value of subscription."
+    },
+    {
+      "step": "1.png",
+      "DP_name": "Positive or Negative Framing",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Step 1 leaderboard message 'Better luck next time!' with demotion framing 'You finished #18 and dropped down to Gold League' uses negative emotional language to create disappointment rather than neutral achievement reporting, pressuring renewed engagement to recover status."
+    },
+    {
+      "step": "3.png",
+      "DP_name": "Grinding",
+      "type": "D",
+      "confidence": "moderate",
+      "reasoning": "Steps 1 and 3 show quest progression '0/10' XP with locked subsequent quests ('More quests unlock soon'), suggesting deliberately gated content and grinding mechanics. Combined with daily time-limits in step 3, this creates disproportionate effort-to-reward ratio pressuring monetization bypasses."
+    },
+    {
+      "step": "3.png",
+      "DP_name": "Cuteness",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Step 3 features large, endearing mascot character (green owl with big eyes) prominently in welcome banner with sparkling effects, designed to create emotional attachment and trust that may influence engagement and spending decisions."
+    },
+    {
+      "step": "5.png",
+      "DP_name": "Bad Defaults / Preselection",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Step 5 privacy settings page shows all three privacy controls ('Make my profile public', 'Personalized ads', 'Friend Streaks') toggled ON by default. Each setting benefits the platform through data sharing or privacy reduction, requiring users to actively opt out rather than opt in."
+    },
+    {
+      "step": "6.png",
+      "DP_name": "Immortal Accounts",
+      "type": "D",
+      "confidence": "moderate",
+      "reasoning": "Step 6 displays DELETE MY ACCOUNT link positioned at bottom of page, but no information about the deletion process, grace periods, or data retention is disclosed here. Cannot confirm actual deletion difficulty without observing the next step, but positioning suggests potential burial of account termination flow."
+    },
+    {
+      "step": "6.png",
+      "DP_name": "False Hierarchy",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Step 6 DELETE MY ACCOUNT link is displayed in red text at bottom of profile page, visually emphasized through color contrast against neutral grey text of other options, making account deletion appear more prominent than appropriate relative to standard account management functions."
+    }
+  ]
+}

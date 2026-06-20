@@ -1,0 +1,136 @@
+[
+  {
+    "image_name": "1.png",
+    "image_id": 1,
+    "url": "https://www.auto24h.ro/",
+    "trigger": {
+      "type": "click",
+      "text": "Manage Cookies"
+    },
+    "ground_truth": ["Bad Defaults / Preselection", "False Hierarchy"],
+    "model_response": {
+      "platform_type": "E-commerce / Automotive Dealership",
+      "description": "Cookie consent management modal on a Romanian automotive dealership website. The modal presents cookie category options with checkboxes and action buttons. User arrived here via explicit 'Manage Cookies' navigation.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Bad Defaults / Preselection",
+          "confidence": "high",
+          "reasoning": "Non-functional cookies ('Preferinte', 'Statistici', 'Marketing') are pre-checked by default, requiring active opt-out. Only 'Functional' is unchecked, inverting the principle that non-essential tracking should require explicit opt-in."
+        },
+        {
+          "DP_name": "False Hierarchy",
+          "confidence": "high",
+          "reasoning": "The 'Accept tot' (Accept All) button is styled prominently in dark blue with strong visual weight, while 'Refuză' (Refuse) is styled as plain text link, making acceptance visually dominant and refusal de-emphasized."
+        },
+        {
+          "DP_name": "Trick Questions",
+          "confidence": "medium",
+          "reasoning": "The interface frames cookie consent using double-meaning language: 'Gestionare Cookie-uri' (Manage Cookies) could imply user control, but the pre-checked non-essential categories suggest the platform assumes consent through inaction."
+        }
+      ],
+      "suspicions": []
+    }
+  },
+  {
+    "image_name": "2.png",
+    "image_id": 2,
+    "url": "https://www.auto24h.ro/parc-auto-sibiu",
+    "trigger": {
+      "type": "click",
+      "text": "Vezi stocul"
+    },
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "E-commerce (used car sales)",
+      "description": "Landing page showing a car inventory listing for 'Parc Auto Sibiu' (car dealership). The page displays filtered results with three visible car listings showing price, model, and 'Vezi stocul' (View stock) buttons. Left sidebar contains filtering options for price range, manufacturing year, and car brands (checkboxes for Audi, Citroën, Dacia, Fiat visible). A 'Sortare' (Sort) dropdown is set to 'Implicita' (Implicit/Default). Header contains site logo, search bar, and main navigation menu.",
+      "dark_patterns_found": false,
+      "detections": [],
+      "suspicions": [
+        {
+          "DP_name": "Price Comparison Prevention",
+          "confidence": "low",
+          "reasoning": "Cars displayed in a grid format showing individual prices; unclear if side-by-side comparison of specifications or pricing across models is easily available or if users must click each listing separately."
+        },
+        {
+          "DP_name": "Hidden Information",
+          "confidence": "low",
+          "reasoning": "Filter sidebar present but extent of available filters unknown; additional product details (mileage, transmission, fuel type) not visible in grid view, requiring clicks to individual listings."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "3.png",
+    "image_id": 3,
+    "url": "https://www.auto24h.ro/comandaauto",
+    "trigger": null,
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "Automotive e-commerce / classified listing platform (Romanian language)",
+      "description": "This is a form page for submitting a used car listing ('Comandă mașina dorită' = 'Order desired car'). The page presents a multi-field form collecting vehicle specifications including vehicle type, brand, model, mileage, year of manufacture, cylinder capacity, top speed, fuel type, desired colors, and additional details. The form uses dropdown selectors and text input fields. Navigation menu at top includes sections for car park, used car orders, leasing/credit, about, and contact. A chat widget appears in the bottom right corner.",
+      "dark_patterns_found": false,
+      "detections": [],
+      "suspicions": [
+        {
+          "DP_name": "Choice Overload",
+          "confidence": "low",
+          "reasoning": "The form presents 11 distinct input fields with multiple dropdown menus and text fields. While the number of fields is not excessive for a vehicle specification form, the cognitive load could nudge users toward accepting defaults rather than carefully filling each field."
+        },
+        {
+          "DP_name": "Hidden Information",
+          "confidence": "low",
+          "reasoning": "The form includes a text area labeled 'Dotări, alte detalii' (Additional details) with placeholder text, but no visible guidance on what information is required, optional, or how it will be used, potentially obscuring expectations."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "4.png",
+    "image_id": 4,
+    "url": "https://www.auto24h.ro/despre-noi",
+    "trigger": {
+      "type": "click",
+      "text": "Despre noi"
+    },
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "Business website / Auto dealership",
+      "description": "Landing page for Automobile Hermannstadt - Parc Auto Sibiu, a used car dealership in Romania. Page displays company information ('About Us'), specialization in importing German vehicles, and services offered. Layout includes navigation menu, header with search bar, main content with company description in Romanian, two large images (car lot and engine parts), and a section advertising auto parts magazine.",
+      "dark_patterns_found": false,
+      "detections": [],
+      "suspicions": []
+    }
+  },
+  {
+    "image_name": "5.png",
+    "image_id": 5,
+    "url": "https://www.auto24h.ro/despre-noi",
+    "trigger": null,
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "Business/Service Website - Automotive Finance",
+      "description": "Landing page for an automotive dealership/finance company (Automobile Hermannstadt) offering comprehensive documentation support, financing, and leasing services. The page displays service descriptions with supporting imagery and a footer containing contact information, quick links, legal information, and social media.",
+      "dark_patterns_found": false,
+      "detections": [],
+      "suspicions": []
+    }
+  },
+  {
+    "image_name": "6.png",
+    "image_id": 6,
+    "url": "https://www.auto24h.ro/contact",
+    "trigger": {
+      "type": "click",
+      "text": "Contact"
+    },
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "Business website (automotive dealership/rental service)",
+      "description": "Contact page for Automobile Hermannstadt, a Romanian car sales/rental business. Page displays company contact information (phone, fax, address, email) on the left side and an embedded Google Map on the right showing the business location. Footer contains navigation links and social media icons. Page is primarily informational with no apparent interactive flows that would trigger dark patterns.",
+      "dark_patterns_found": false,
+      "detections": [],
+      "suspicions": []
+    }
+  }
+]

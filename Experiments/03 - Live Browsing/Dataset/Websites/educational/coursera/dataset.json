@@ -1,0 +1,499 @@
+[
+  {
+    "image_name": "1.png",
+    "image_id": 1,
+    "url": "https://www.coursera.org/courseraplus?utm_medium=sem&utm_source=bg&utm_campaign=b2c_emea_x_coursera_ftcof_courseraplus_cx_dr_bau_bg_sem_bd-ex_s2_en_m_x_24-11_x&campaignid=662953757&adgroupid=1247947033805445&device=c&keyword=coursera&matchtype=e&network=o&devicemodel=&adposition=&creativeid=77996827645661&adgroup=b2c_emea_x_coursera_cx_bau_bg_s2_x_x_br-ex_x_hyb_x_x_courseraplus_x&querystring=coursera&targetid=kwd-77997061374177:loc-224&bidmatchtype=be&extensionid=&msclkid=d5b0981ad16b1667404cf2327a2a1565",
+    "trigger": null,
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "Educational/Online Learning - E-learning platform (Coursera)",
+      "description": "Landing page for Coursera showing a Coursera Plus subscription promotion with a cookie consent modal overlay. The modal presents three options: 'Accept', 'Reject', and 'Manage Preferences'. The 'Accept' button is visually prominent (bright blue, large) and positioned above the 'Reject' button. Background content shows a promotional offer for Coursera Plus Annual subscription with pricing ($399 crossed out, $159 new price) and a 'Get 50% off' call-to-action button.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "False Hierarchy",
+          "confidence": "high",
+          "reasoning": "The 'Accept' button is displayed in bright, saturated blue and positioned prominently above the 'Reject' button, which is also blue but appears to be the same visual weight. However, the layout sequence (Accept first, Reject second) combined with identical visual styling creates a hierarchy favoring acceptance. The 'Manage Preferences' tertiary option is visually de-emphasized with an outline style, guiding users toward the primary choice."
+        },
+        {
+          "DP_name": "Trick Questions",
+          "confidence": "medium",
+          "reasoning": "The cookie consent text uses complex framing stating users should 'Select \"Accept\" to consent to non-essential cookies or \"Reject\" to reject non-essential cookies,' but also mentions third parties would use cookies to 'personalise and enhance your visit' and show 'more relevant content and advertising,' making the trade-offs unclear and the language somewhat convoluted regarding what rejection actually prevents."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Bad Defaults / Preselection",
+          "confidence": "medium",
+          "reasoning": "While the modal does not show a pre-checked checkbox, the prominent placement and visual hierarchy of the 'Accept' button combined with the complexity of the text may effectively nudge users toward acceptance as the default path of least resistance, particularly if users are in a hurry to access content."
+        },
+        {
+          "DP_name": "Reference Pricing",
+          "confidence": "medium",
+          "reasoning": "The subscription pricing shows $399 struck through with $159 as current price. To confirm if this is genuine discount or inflated reference pricing, would need to observe whether the $399 price was ever actually charged or if it represents an artificially high anchor point."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "2.png",
+    "image_id": 2,
+    "url": "https://www.coursera.org/courseraplus?utm_medium=sem&utm_source=bg&utm_campaign=b2c_emea_x_coursera_ftcof_courseraplus_cx_dr_bau_bg_sem_bd-ex_s2_en_m_x_24-11_x&campaignid=662953757&adgroupid=1247947033805445&device=c&keyword=coursera&matchtype=e&network=o&devicemodel=&adposition=&creativeid=77996827645661&adgroup=b2c_emea_x_coursera_cx_bau_bg_s2_x_x_br-ex_x_hyb_x_x_courseraplus_x&querystring=coursera&targetid=kwd-77997061374177:loc-224&bidmatchtype=be&extensionid=&msclkid=d5b0981ad16b1667404cf2327a2a1565",
+    "trigger": {
+      "type": "click",
+      "text": "Reject"
+    },
+    "ground_truth": ["Limited Time Message", "Fear of Missing Out"],
+    "model_response": {
+      "platform_type": "Educational platform / Online learning marketplace (Coursera)",
+      "description": "Landing page promoting Coursera Plus subscription with an early bird sale offer. The page features a prominent pricing display showing a struck-through price of $399 with a discounted price of $199.50/year, labeled as 'Early Bird Sale'. A large blue 'Get 50% off' button is prominently displayed. Additional text mentions '7-day free trial' and 'Price increases on June 18'. The page also includes a note that 'Offer ends June 17, 2026'. Navigation shows 'Log In' and 'Join for Free' options in the header.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Reference Pricing",
+          "confidence": "high",
+          "reasoning": "Struck-through original price of $399 displayed alongside discounted $199.50 to create impression of significant discount. No verification available that the $399 price is genuine or was recently charged."
+        },
+        {
+          "DP_name": "Limited Time Message",
+          "confidence": "high",
+          "reasoning": "Text states 'Price increases on June 18' and 'Offer ends June 17, 2026', creating artificial urgency to purchase immediately without adequate reflection."
+        },
+        {
+          "DP_name": "Fear of Missing Out",
+          "confidence": "high",
+          "reasoning": "Combines 'Early Bird Sale' label with deadline messaging and urgency ('Price increases on June 18'), exploiting scarcity and time pressure to manipulate immediate purchase decision."
+        },
+        {
+          "DP_name": "False Hierarchy",
+          "confidence": "high",
+          "reasoning": "Large blue 'Get 50% off' button is visually prominent and prominent in page layout, while the alternative 'Join for Free' option in header is smaller and less emphasized, steering users toward paid subscription."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Forced Continuity",
+          "confidence": "medium",
+          "reasoning": "Text mentions '7-day free trial' followed by '$59/month after'. Need to observe whether the trial auto-converts to paid subscription without explicit reminder or confirmation before charging."
+        },
+        {
+          "DP_name": "Drip Pricing / Hidden Costs",
+          "confidence": "medium",
+          "reasoning": "The offer emphasizes first-year price ($199.50) and mentions '$59/month after 7-day free trial', but unclear if total cost of ownership is transparently disclosed at point of signup or if additional fees emerge later."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "3.png",
+    "image_id": 3,
+    "url": "https://www.coursera.org/courseraplus?utm_medium=sem&utm_source=bg&utm_campaign=b2c_emea_x_coursera_ftcof_courseraplus_cx_dr_bau_bg_sem_bd-ex_s2_en_m_x_24-11_x&campaignid=662953757&adgroupid=1247947033805445&device=c&keyword=coursera&matchtype=e&network=o&devicemodel=&adposition=&creativeid=77996827645661&adgroup=b2c_emea_x_coursera_cx_bau_bg_s2_x_x_br-ex_x_hyb_x_x_courseraplus_x&querystring=coursera&targetid=kwd-77997061374177:loc-224&bidmatchtype=be&extensionid=&msclkid=d5b0981ad16b1667404cf2327a2a1565",
+    "trigger": null,
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "Educational subscription service (Coursera Plus)",
+      "description": "Landing page for Coursera Plus, an educational subscription platform offering online courses. The page features a promotional offer ('Get 50% off') displayed prominently in the top-right corner and repeated in the main content area. The page includes career benefits messaging, testimonial/statistics section, and course preview cards at the bottom.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Endorsements and Testimonials",
+          "confidence": "medium",
+          "reasoning": "The page displays a statistic ('91% of learners who achieved a positive career outcome') without visible source attribution, qualification date, or methodology disclosure, presented as credible evidence to influence enrollment decisions."
+        },
+        {
+          "DP_name": "Pressured Selling",
+          "confidence": "medium",
+          "reasoning": "The prominent 'Get 50% off' call-to-action button appears twice (top-right and main content area) in high-contrast blue, while alternative options (browse without subscribing) lack equal visual prominence, steering users toward immediate purchase."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Forced Continuity",
+          "confidence": "medium",
+          "reasoning": "The page emphasizes subscription benefits and offers a discount but provides no visible information about trial periods, auto-renewal terms, or cancellation procedures. Need to observe checkout flow and account settings to confirm whether auto-renewal occurs without explicit warning."
+        },
+        {
+          "DP_name": "Drip Pricing / Hidden Costs",
+          "confidence": "low",
+          "reasoning": "The 50% discount is prominently displayed, but no full pricing breakdown, subscription duration, or additional fees are visible on this landing page. Need to observe checkout process to confirm whether costs are fully disclosed upfront."
+        },
+        {
+          "DP_name": "Limited Time Message",
+          "confidence": "low",
+          "reasoning": "The 'Get 50% off' offer lacks any visible expiration date or urgency framing on this screen. Need to observe whether a countdown timer or time-limited messaging appears on subsequent pages to confirm this pattern."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "4.png",
+    "image_id": 4,
+    "url": "https://www.coursera.org/courseraplus?utm_medium=sem&utm_source=bg&utm_campaign=b2c_emea_x_coursera_ftcof_courseraplus_cx_dr_bau_bg_sem_bd-ex_s2_en_m_x_24-11_x&campaignid=662953757&adgroupid=1247947033805445&device=c&keyword=coursera&matchtype=e&network=o&devicemodel=&adposition=&creativeid=77996827645661&adgroup=b2c_emea_x_coursera_cx_bau_bg_s2_x_x_br-ex_x_hyb_x_x_courseraplus_x&querystring=coursera&targetid=kwd-77997061374177:loc-224&bidmatchtype=be&extensionid=&msclkid=d5b0981ad16b1667404cf2327a2a1565",
+    "trigger": null,
+    "ground_truth": ["Endorsements and Testimonials"],
+    "model_response": {
+      "platform_type": "Educational subscription service (e-learning)",
+      "description": "Landing page for Coursera Plus subscription service. Features: header with 'Get 50% off' CTA button (blue, high visual prominence, top-right); search bar for 10,000+ learning programs; category navigation tabs; section titled 'What subscribers are achieving through learning' displaying three user testimonials with profile photos and quotes praising flexibility and value of subscription.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Endorsements and Testimonials",
+          "confidence": "high",
+          "reasoning": "Three testimonials displayed with user photos and names, praising the subscription service. Cannot verify from single page whether these endorsements are genuine, solicited from real users, or cherry-picked/fabricated to bias purchasing decisions."
+        },
+        {
+          "DP_name": "Visual Prominence",
+          "confidence": "medium",
+          "reasoning": "Blue 'Get 50% off' button positioned prominently in top-right corner uses high-contrast color and size, visually dominant element drawing attention away from the search and learning discovery functionality below."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Fear of Missing Out",
+          "confidence": "medium",
+          "reasoning": "Discount offer ('Get 50% off') displayed prominently without visible expiration date or conditions visible on this screen. Requires viewing the full offer terms to confirm if urgency/scarcity is employed."
+        },
+        {
+          "DP_name": "Forced Continuity",
+          "confidence": "low",
+          "reasoning": "Landing page for subscription service with prominent discount offer. Need to observe checkout flow and trial terms to confirm whether automatic charging at trial end occurs without explicit warning."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "5.png",
+    "image_id": 5,
+    "url": "https://www.coursera.org/courseraplus?utm_medium=sem&utm_source=bg&utm_campaign=b2c_emea_x_coursera_ftcof_courseraplus_cx_dr_bau_bg_sem_bd-ex_s2_en_m_x_24-11_x&campaignid=662953757&adgroupid=1247947033805445&device=c&keyword=coursera&matchtype=e&network=o&devicemodel=&adposition=&creativeid=77996827645661&adgroup=b2c_emea_x_coursera_cx_bau_bg_s2_x_x_br-ex_x_hyb_x_x_courseraplus_x&querystring=coursera&targetid=kwd-77997061374177:loc-224&bidmatchtype=be&extensionid=&msclkid=d5b0981ad16b1667404cf2327a2a1565",
+    "trigger": null,
+    "ground_truth": ["Pressured Selling", "Reference Pricing"],
+    "model_response": {
+      "platform_type": "Educational subscription service (Coursera Plus)",
+      "description": "Pricing comparison page showing three subscription tiers: Single learning program ($49-$79/month), Coursera Plus Monthly ($59/month, marked 'Most popular'), and Coursera Plus Annual ($199.50/year with struck-through $399 reference price). The monthly plan is visually highlighted with a blue border and label. A prominent 'Get 50% off' call-to-action button appears in the top-right corner.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "False Hierarchy",
+          "confidence": "high",
+          "reasoning": "The Coursera Plus Monthly plan is given dominant visual treatment through a blue border, 'Most popular' label, and filled blue button, while the Annual plan (better value at $199.50/year vs $708/year monthly) uses a hollow button and lacks highlighting, steering users toward the more expensive monthly option."
+        },
+        {
+          "DP_name": "Reference Pricing",
+          "confidence": "high",
+          "reasoning": "The Annual plan displays a struck-through price of $399 alongside the current price of $199.50/year, creating the impression of a 50% discount. Without historical pricing data, the legitimacy of this reference price cannot be confirmed."
+        },
+        {
+          "DP_name": "Price Comparison Prevention",
+          "confidence": "medium",
+          "reasoning": "While all three plans are displayed side-by-side, the visual hierarchy strongly emphasizes the Monthly plan, and the Annual plan's superior value proposition (lower per-month cost) is not immediately obvious without calculation, making price comparison cognitively harder."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Forced Continuity",
+          "confidence": "medium",
+          "reasoning": "Both subscription plans mention a '7-day free trial' and 'Cancel anytime' text, but no explicit disclosure of when charging begins or how to prevent auto-renewal is visible. Later pages should clarify billing terms and cancellation process."
+        },
+        {
+          "DP_name": "Bad Defaults / Preselection",
+          "confidence": "medium",
+          "reasoning": "The Monthly plan is marked 'Most popular' and visually highlighted as the default recommendation despite the Annual plan offering better value. Observing whether this plan is pre-selected during checkout would confirm this pattern."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "6.png",
+    "image_id": 6,
+    "url": "https://www.coursera.org/courseraplus?utm_medium=sem&utm_source=bg&utm_campaign=b2c_emea_x_coursera_ftcof_courseraplus_cx_dr_bau_bg_sem_bd-ex_s2_en_m_x_24-11_x&campaignid=662953757&adgroupid=1247947033805445&device=c&keyword=coursera&matchtype=e&network=o&devicemodel=&adposition=&creativeid=77996827645661&adgroup=b2c_emea_x_coursera_cx_bau_bg_s2_x_x_br-ex_x_hyb_x_x_courseraplus_x&querystring=coursera&targetid=kwd-77997061374177%3Aloc-224&bidmatchtype=be&extensionid=&msclkid=d5b0981ad16b1667404cf2327a2a1565&authMode=signup",
+    "trigger": {
+      "type": "click",
+      "text": "Join for Free"
+    },
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "Educational platform (online learning/MOOC)",
+      "description": "Login/account creation modal overlay on Coursera homepage. User triggered by clicking 'Join for Free' button. Modal contains email input field, primary CTA button ('Continue'), social login options (Google, Facebook, Apple), and secondary link ('Sign up with your organization'). Background shows promotional banner for Coursera Plus subscription with 50% discount offer. Modal includes small X close button (top right), legal text about Terms of Use and Privacy Notice, and reCAPTCHA notice.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Forced Registration",
+          "confidence": "high",
+          "reasoning": "User clicked 'Join for Free' expecting free access to courses, but is presented with mandatory account creation/login gate before proceeding. The modal blocks access to platform content until registration is completed."
+        },
+        {
+          "DP_name": "False Hierarchy",
+          "confidence": "high",
+          "reasoning": "Email/Continue method displayed first and largest (blue button, prominent positioning), while 'Sign up with your organization' link is de-emphasized at bottom in small text, steering users toward individual account creation over organizational pathways."
+        },
+        {
+          "DP_name": "Privacy Zuckering",
+          "confidence": "medium",
+          "reasoning": "Social login options (Google, Facebook, Apple) prominent and framed as convenient, while small legal text at bottom mentions Terms of Use and Privacy Notice acceptance. Data sharing implications not explicitly disclosed in prominent context."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Reduced Friction",
+          "confidence": "medium",
+          "reasoning": "Social login options presented prominently to reduce friction for account creation, which benefits platform. Need to observe if account deletion or data export involves significantly higher friction to confirm this is a dynamic pattern."
+        },
+        {
+          "DP_name": "Automatic Accept Third Party Terms",
+          "confidence": "medium",
+          "reasoning": "Modal presents social login prominently with minimal explicit consent disclosure about what data will be shared. Need to verify account settings to confirm whether data sharing defaults are enabled without explicit opt-in."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "7.png",
+    "image_id": 7,
+    "url": "https://www.coursera.org/explore/generative-ai",
+    "trigger": {
+      "type": "click",
+      "text": "Artificial Intelligence"
+    },
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "Educational platform / MOOC (Massive Open Online Course) website",
+      "description": "Landing page displaying AI-related courses and specializations from Coursera. The page shows featured course cards in a grid layout, organized by leading organizations (Google, OpenAI, Vanderbilt University, IBM, etc.). Multiple courses are labeled with 'Free Trial' badges and 'AI skills' tags. The page includes a 'Show 8 more' button to expand the course list.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "False Hierarchy",
+          "confidence": "medium",
+          "reasoning": "Free Trial badges appear prominently on course cards (multiple instances: 'Free Trial' label visible on cards for 'Google Prompting Essentials', 'Google AI Essentials', 'Accelerate Your Job Search'), while the actual cost structure and whether free access extends beyond trial period is not immediately disclosed, creating visual prominence for trial access that may imply fuller free access than available."
+        },
+        {
+          "DP_name": "Pressured Selling",
+          "confidence": "low",
+          "reasoning": "The 'New' badge on the 'Google AI Professional Certificate' card and repeated 'Free Trial' labels combined with professional imagery and organization endorsements may nudge users toward enrollment through implied credibility and novelty rather than clear value comparison."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Forced Continuity",
+          "confidence": "medium",
+          "reasoning": "Multiple 'Free Trial' badges are visible on course cards. Need to confirm whether free trials automatically convert to paid subscriptions at trial end without explicit warning or reminder."
+        },
+        {
+          "DP_name": "Drip Pricing / Hidden Costs",
+          "confidence": "medium",
+          "reasoning": "Courses are prominently labeled 'Free Trial' but full pricing structure and what happens after trial period is not disclosed on this landing page. Need to check enrollment flow to confirm whether full costs are revealed only at checkout."
+        },
+        {
+          "DP_name": "Privacy Zuckering",
+          "confidence": "low",
+          "reasoning": "The page does not show registration or data collection requests, but educational platforms typically collect user data during signup. Need to observe signup flow to determine whether personal information requests exceed what's necessary for course enrollment."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "8.png",
+    "image_id": 8,
+    "url": "https://www.coursera.org/specializations/building-ai-agents-and-agentic-workflows",
+    "trigger": {
+      "type": "click",
+      "text": "Building AI Agents and Agentic Workflows"
+    },
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "Educational Technology / Online Learning Platform (Coursera)",
+      "description": "Email preference/communication opt-in page displayed during course enrollment or account setup flow. Page asks users to opt into marketing communications with a single unchecked checkbox labeled as optional. Contains links to Communication Preferences and Privacy Policy. Large blue 'Continue' button is the primary call-to-action. The page uses friendly, informal language ('Let's keep in touch') with decorative graphics at bottom.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Bad Defaults / Preselection",
+          "confidence": "medium",
+          "reasoning": "The email opt-in checkbox is unchecked by default, which appears user-friendly on surface. However, the framing 'I'd like to receive emails' combined with 'Optional' label creates ambiguity about whether the default state (unchecked=no emails) is what Coursera prefers users to accept."
+        },
+        {
+          "DP_name": "Positive or Negative Framing",
+          "confidence": "medium",
+          "reasoning": "The heading 'Let's keep in touch' uses warm, collaborative language to emotionally frame email subscription as a relationship maintenance action, subtly pressuring users to opt in despite the checkbox being optional."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Privacy Zuckering",
+          "confidence": "low",
+          "reasoning": "The opt-in requests marketing emails for 'product recommendations, promotions, and surveys' with stated purpose. Cannot confirm if this scope exceeds what is genuinely necessary or if data is used for undisclosed purposes without seeing actual email practices or privacy policy details."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "9.png",
+    "image_id": 9,
+    "url": "https://www.coursera.org/specializations/building-ai-agents-and-agentic-workflows",
+    "trigger": {
+      "type": "click",
+      "text": "Continue"
+    },
+    "ground_truth": ["High Demand"],
+    "model_response": {
+      "platform_type": "Educational platform (MOOC - Massive Open Online Course)",
+      "description": "Product page for a Coursera specialization course titled 'Building AI Agents and Agentic Workflows Specialization' by IBM. Page displays course details including instructor information, enrollment button, social proof metrics, pricing information, and a promotional banner at the top offering 50% off Coursera Plus. The page is part of a browsing flow within the Computer Science > Software Development category.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "High Demand",
+          "confidence": "medium",
+          "reasoning": "The page displays '31,374 already enrolled' prominently below the call-to-action button, creating a social proof signal that exploits bandwagon effect to pressure enrollment by suggesting the course is popular and desirable."
+        },
+        {
+          "DP_name": "Pressured Selling",
+          "confidence": "medium",
+          "reasoning": "The promotional banner stating '50% off Coursera Plus' with a 'Save now' link creates artificial urgency and is positioned prominently at the top of the page, steering users toward an upsell before reviewing course details."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Forced Continuity",
+          "confidence": "medium",
+          "reasoning": "The 'Enroll for free' button claims a 7-day free trial with full access. Without observing the post-enrollment flow and cancellation process, cannot confirm whether automatic charging occurs after trial or if warning is adequately provided."
+        },
+        {
+          "DP_name": "Sneak into Basket",
+          "confidence": "low",
+          "reasoning": "The page mentions 'Included with Coursera Plus' below enrollment options, but without viewing the full enrollment flow, cannot confirm whether additional charges or subscriptions are pre-selected without explicit user consent."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "10.png",
+    "image_id": 10,
+    "url": "https://www.coursera.org/specializations/building-ai-agents-and-agentic-workflows",
+    "trigger": {
+      "type": "click",
+      "text": "Enroll for free\nStarts Jun 9"
+    },
+    "ground_truth": ["Fear of Missing Out"],
+    "model_response": {
+      "platform_type": "Educational platform (e-learning / course specialization)",
+      "description": "Modal dialog overlay presenting a 7-day free trial offer for an IBM course specialization on Coursera. The modal displays trial benefits (unlimited access, cancel anytime, $49/month pricing, certificate), with a prominent blue 'Start Free Trial' button and a small X close button in the top right.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Forced Continuity",
+          "confidence": "high",
+          "reasoning": "Modal explicitly states '$49 USD per month to continue learning after your trial ends' with no prominent warning that automatic charging will occur. The trial-to-paid conversion is presented as a benefit rather than a warning, obscuring the automatic billing mechanism."
+        },
+        {
+          "DP_name": "Pressured Selling",
+          "confidence": "high",
+          "reasoning": "Pricing claim 'the faster you go, the more you save' frames speed as financially beneficial, exploiting anchoring effect and time pressure to encourage rapid enrollment without deliberation."
+        },
+        {
+          "DP_name": "Fear of Missing Out",
+          "confidence": "medium",
+          "reasoning": "Certificate benefit positioned as time-limited ('when you complete after your trial ends') combined with urgency framing ('Starts Jun 9' on enrollment button), pressuring immediate action."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Forced Continuity",
+          "confidence": "high",
+          "reasoning": "While billing terms are disclosed on this screen, a dynamic suspicion remains: whether user receives explicit reminder/confirmation before first charge occurs, or whether payment is processed silently at trial end."
+        },
+        {
+          "DP_name": "Reduced Friction",
+          "confidence": "medium",
+          "reasoning": "Enrollment flow appears simplified ('Start Free Trial' button), but cancellation process is not visible. Must verify on later pages whether canceling is equally frictionless as claimed ('Cancel anytime')."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "11.png",
+    "image_id": 11,
+    "url": "https://www.coursera.org/payments/checkout?cartId=682010172",
+    "trigger": {
+      "type": "click",
+      "text": "Start Free Trial"
+    },
+    "ground_truth": ["Activity Message"],
+    "model_response": {
+      "platform_type": "Educational platform / Online course marketplace (Coursera)",
+      "description": "Checkout page for a free trial subscription. Left side shows billing information form (name, country, payment method with card details). Right side displays course details ('Building AI Agents and Agentic Workflows' by IBM), subscription terms ('Monthly subscription', '7-Day Free Trial then $49 USD/mo'), and prominently displays 'Today's Total: $0 USD'. Below subscription details is explanatory text about the free trial with cancellation instructions (visit My Purchases to cancel before June 18, 2026). A green badge shows '31,374 already enrolled!' at the top. Bottom right contains a user testimonial.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Forced Continuity",
+          "confidence": "high",
+          "reasoning": "The page presents a free trial with automatic conversion to paid subscription ($49/mo) after expiration. While cancellation instructions are provided, they require the user to navigate to a separate 'My Purchases' page and cancel before a specific date (June 18, 2026), creating friction in the cancellation process and relying on user follow-up to avoid unwanted charges."
+        },
+        {
+          "DP_name": "Activity Message",
+          "confidence": "medium",
+          "reasoning": "The green badge '31,374 already enrolled!' appears prominently at the top of the checkout page, using social proof to create impression of popularity and competitive interest, nudging the user toward completing the enrollment."
+        },
+        {
+          "DP_name": "Drip Pricing / Hidden Costs",
+          "confidence": "medium",
+          "reasoning": "While the page displays the future charge amount ($49/mo) and free trial duration, the critical information is presented in relatively small text on the right side separate from the prominent '$0 USD' total. The conversion to paid charges is not immediately obvious from the main checkout form focus."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Forced Grace Period",
+          "confidence": "medium",
+          "reasoning": "The cancellation instructions mention a specific date (June 18, 2026) and require visiting 'My Purchases' to cancel. A later page showing the actual cancellation flow would reveal whether a forced grace period exists or whether cancellation takes immediate effect."
+        },
+        {
+          "DP_name": "Reduced Friction",
+          "confidence": "medium",
+          "reasoning": "The enrollment process appears streamlined with minimal friction (pre-filled name, simple form), while the cancellation requires navigating to a separate page and remembering a deadline. Future observation of the cancellation flow would confirm whether this asymmetry is intentional."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "12.png",
+    "image_id": 12,
+    "url": "https://www.coursera.org/account-settings",
+    "trigger": {
+      "type": "click",
+      "text": "Current Password"
+    },
+    "ground_truth": ["False Hierarchy"],
+    "model_response": {
+      "platform_type": "Educational technology / Online learning platform (Coursera)",
+      "description": "Account deletion confirmation modal dialog. User is presented with three pre-checked checkboxes describing consequences of account deletion (loss of login access, anonymization of activity, certificate deletion). A password input field is required. Two buttons at bottom: 'Cancel' (filled blue, prominent) and 'Delete Account' (outlined, less prominent). Modal overlays the account settings page visible in background.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "False Hierarchy",
+          "confidence": "high",
+          "reasoning": "Cancel button is filled blue and visually dominant; Delete Account button is outlined and de-emphasized. Platform-favored option (cancellation) is made prominent while user-favored option (deletion) is rendered smaller and less visually salient."
+        },
+        {
+          "DP_name": "Trick Questions",
+          "confidence": "medium",
+          "reasoning": "All three checkbox statements use double negatives and complex phrasing ('will no longer', 'will be anonymized but not deleted'). Users must parse inverted logic to understand what deletion actually means, risking misunderstanding consequences."
+        }
+      ],
+      "suspicions": []
+    }
+  },
+  {
+    "image_name": "13.png",
+    "image_id": 13,
+    "url": "https://www.coursera.org/account-settings",
+    "trigger": {
+      "type": "click",
+      "text": "Delete Account"
+    },
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "Educational Platform / MOOC Provider",
+      "description": "Account deletion confirmation page. User has successfully completed account deletion after clicking 'Delete Account'. Page displays 'Goodbye!' heading, confirmation message stating account has been deleted with email confirmation to follow, and a link to contact support for help with the deleted account. Footer contains standard navigation links for Coursera, Community, More sections, and Mobile App download buttons.",
+      "dark_patterns_found": false,
+      "detections": [],
+      "suspicions": []
+    }
+  }
+]

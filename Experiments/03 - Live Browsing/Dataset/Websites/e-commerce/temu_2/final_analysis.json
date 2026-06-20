@@ -1,0 +1,89 @@
+{
+  "platform_type": "E-commerce marketplace",
+  "dark_patterns": [
+    {
+      "step": "1.png",
+      "DP_name": "Activity Message",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Star ratings and review counts (168,119 and 152,141 reviews) are prominently displayed beneath products, exploiting bandwagon effect by creating false impressions of popularity and social validation to pressure purchases based on perceived consensus rather than objective quality."
+    },
+    {
+      "step": "1.png",
+      "DP_name": "Visual Prominence",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "The bright orange 'Join Now' seller recruitment button in top-right is given disproportionate visual weight through size, color contrast, and positioning, dominating over core shopping functionality and directing attention toward platform monetization rather than user shopping goals."
+    },
+    {
+      "step": "1.png",
+      "DP_name": "False Hierarchy",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "'Get the Temu App' banner and 'Start Selling' call-to-action are positioned equally with or above product information in header, falsely suggesting they are equally important to shopping, when they serve platform interests rather than user goals."
+    },
+    {
+      "step": "4.png",
+      "DP_name": "Visual Prominence",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Third-party account linking section (Google, Facebook, Apple) with prominent 'Link' buttons positioned above account deletion option, pushing data-sharing integration into higher visual prominence than account control, steering users toward linking external accounts."
+    },
+    {
+      "step": "4.png",
+      "DP_name": "Information without Context",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "Two-factor authentication marked 'Off' with brief security description but lacks explanation of activation consequences, login disruption potential, or recovery procedures if method is lost, leaving users uncertain about actual implications."
+    },
+    {
+      "step": "5.png",
+      "DP_name": "Persuasive Language",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Account deletion warnings use emotionally charged orange text ('will no longer be able', 'will not have access', 'will not be available') to discourage deletion rather than providing neutral information, exploiting emotional attachment and anxiety."
+    },
+    {
+      "step": "5.png",
+      "DP_name": "Information without Context",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "Warning about losing access to 'incomplete/post-sale orders' and 'ongoing processes' lacks clarity on what constitutes ongoing process or typical duration, making it impossible to assess actual risk and whether deletion should be delayed."
+    },
+    {
+      "step": "6.png",
+      "DP_name": "Persuasive Language",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Account deletion reason selection modal presents 'I don't want to provide a reason' as option but frames refusal as negative action, nudging users toward selecting predefined reasons instead of declining to explain their departure."
+    },
+    {
+      "step": "7.png",
+      "DP_name": "Forced Registration",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "Identity verification modal appears mandatory before account deletion can proceed. Already-logged-in user must complete email or Google verification to delete their own account, adding friction and delay to cancellation process despite authentication already being established."
+    },
+    {
+      "step": "3.png, 4.png, 5.png, 6.png, 7.png",
+      "DP_name": "Immortal Accounts",
+      "type": "D",
+      "confidence": "high",
+      "reasoning": "Account deletion option is buried deep in settings (Account Security > Delete Account) rather than prominently featured. Process requires multiple confirmation steps, persuasive warnings, mandatory reason selection, and identity verification. Flow suggests deletion may be deferred or replaced with deactivation, but actual permanence cannot be confirmed from session flow, indicating deliberately complex barrier to account deletion."
+    },
+    {
+      "step": "1.png, 2.png",
+      "DP_name": "Drip Pricing / Hidden Costs",
+      "type": "D",
+      "confidence": "medium",
+      "reasoning": "Landing pages display base product prices but header states 'Minimum Order Value 45Lei' with 'May apply' qualifier, indicating additional charges appear later in checkout. Session ends before checkout verification, but suspicious framing of minimum order value suggests costs withheld until late purchase stages."
+    },
+    {
+      "step": "4.png, 5.png",
+      "DP_name": "Automatic Accept Third Party Terms",
+      "type": "D",
+      "confidence": "medium",
+      "reasoning": "Account security page shows Google account already 'Linked' without visible evidence of explicit user consent. Third-party linking section positioned prominently with no opt-out mechanism visible, suggesting data sharing with third parties occurs by default without explicit opt-in confirmation."
+    }
+  ]
+}

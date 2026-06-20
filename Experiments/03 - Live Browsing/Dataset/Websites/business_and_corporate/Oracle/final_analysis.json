@@ -1,0 +1,20 @@
+{
+  "timestamp": 1781045784019,
+  "platform_type": "B2B SaaS / Enterprise Cloud Services Provider (Oracle)",
+  "dark_patterns": [
+    {
+      "step": "1.png",
+      "DP_name": "Bad Defaults / Preselection",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "Cookie consent modal presents advertising cookies as default-enabled content without explicit indication that users must actively opt out. The modal structure exploits the default effect by assuming user acceptance of all cookie categories unless the user navigates to preferences to decline."
+    },
+    {
+      "step": "1.png",
+      "DP_name": "False Hierarchy",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "'Accept all' and 'Decline all' buttons use identical green styling, but 'Accept all' appears first (left position), giving it subtle positional precedence. The 'View and change' option is visually de-emphasized in darker gray, reducing its discoverability compared to the two primary action buttons."
+    }
+  ]
+}

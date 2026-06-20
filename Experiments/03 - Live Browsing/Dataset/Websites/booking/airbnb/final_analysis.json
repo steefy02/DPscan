@@ -1,0 +1,104 @@
+{
+  "timestamp": 1781053594231,
+  "platform_type": "Airbnb - Booking/Accommodation Website",
+  "dark_patterns": [
+    {
+      "step": "2.png",
+      "DP_name": "Reference Pricing",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Struck-through price (L1,194 RON) displayed alongside lower current price (L1,018 RON) on product listing. Pattern persists across steps 2-6, consistently showing the same reference pricing without evidence of historical validity or actual prior charging at the higher rate."
+    },
+    {
+      "step": "3.png",
+      "DP_name": "High Demand",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Message 'Rare find! This place is usually booked' prominently displayed creates artificial scarcity pressure. Combined with heart icon emphasis, this pressures immediate booking without adequate reflection."
+    },
+    {
+      "step": "3.png",
+      "DP_name": "Activity Message",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "'Rare find! This place is usually booked' exploits bandwagon effect by fictitiously describing other users' booking behavior. Pattern reinforces demand perception across multiple product detail pages (steps 3-6)."
+    },
+    {
+      "step": "3.png",
+      "DP_name": "Visual Prominence",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Pink 'Reserve' button rendered in large, high-contrast styling while cancellation terms ('Free cancellation before July 5') appear in small, neutral text below. This hierarchy deliberately draws attention toward booking action while de-emphasizing important policy information."
+    },
+    {
+      "step": "3.png",
+      "DP_name": "Endorsements and Testimonials",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "'Guest favorite' badge with 5.0 stars and '13 Reviews' displayed prominently across product pages (steps 3-6). No disclosure of review sourcing, filtering, or collection bias. Creates illusion of overwhelming positive consensus without transparency."
+    },
+    {
+      "step": "1.png",
+      "DP_name": "Visual Prominence",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "'Experiences' and 'Services' tabs marked with prominent NEW badges in blue, creating excessive visual prominence compared to standard 'Homes' tab, encouraging exploration of less-developed product areas over core functionality."
+    },
+    {
+      "step": "3.png",
+      "DP_name": "Drip Pricing / Hidden Costs",
+      "type": "D",
+      "confidence": "high",
+      "reasoning": "Product pages (steps 2-6) display only total price (L1,018 RON) without itemization. Booking panel states 'You won't be charged yet', indicating additional charges (service fees, taxes, cleaning fees) are withheld until checkout. Pattern confirmed by consistent absence of cost breakdown across all product detail pages."
+    },
+    {
+      "step": "7.png",
+      "DP_name": "Nagging",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Unsolicited modal popup interrupts user's access to Profile page, forcing engagement with 'Create your profile' messaging before allowing access to profile settings. Modal appears without user action, blocking intended navigation."
+    },
+    {
+      "step": "7.png",
+      "DP_name": "False Hierarchy",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Black 'Create your profile' button styled with large, high-contrast, rounded corners and centered positioning, while 'Learn more' link below is minimally styled plain text. Visual hierarchy steers users toward CTA without considering alternatives."
+    },
+    {
+      "step": "11.png",
+      "DP_name": "Immortal Accounts",
+      "type": "D",
+      "confidence": "high",
+      "reasoning": "Account termination flow (steps 11-13) offers only 'deactivation' rather than permanent deletion. Step 13 confirms user data and reviews persist indefinitely ('reviews you've left or received are visible on other people's profiles'). No true deletion option exists, preventing permanent data removal."
+    },
+    {
+      "step": "12.png",
+      "DP_name": "False Hierarchy",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "'Yes, deactivate' rendered as prominent dark full-width button while 'No, go back' presented as small red text link. Visual prominence guides users toward deactivation despite potential hesitation, exploiting default effect through button styling."
+    },
+    {
+      "step": "13.png",
+      "DP_name": "Immortal Accounts",
+      "type": "D",
+      "confidence": "high",
+      "reasoning": "Deactivation completion (step 13) confirms data retention: user reviews remain visible on platform permanently, accounts cannot be truly deleted. This directly confirms the Immortal Accounts pattern suspected at step 10."
+    },
+    {
+      "step": "10.png",
+      "DP_name": "Immortal Accounts",
+      "type": "D",
+      "confidence": "high",
+      "reasoning": "Account settings page offers only 'Account deactivation' option with warning 'This action cannot be undone', but no permanent deletion alternative. Deactivation path (steps 11-13) confirms data retention rather than erasure."
+    },
+    {
+      "step": "10.png",
+      "DP_name": "Hidden Information",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "Deactivation warning 'This action cannot be undone' presented in small, low-contrast red text. Critical distinction between deactivation (reversible, data retained) vs. deletion (permanent, data removed) is not clearly explained on this screen."
+    }
+  ]
+}

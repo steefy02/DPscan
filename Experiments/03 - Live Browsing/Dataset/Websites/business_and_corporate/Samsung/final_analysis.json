@@ -1,0 +1,76 @@
+{
+  "timestamp": 1781045392715,
+  "platform_type": "E-commerce (Samsung Electronics Retailer)",
+  "dark_patterns": [
+    {
+      "step": "1.png",
+      "DP_name": "False Hierarchy",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Cookie consent modal presents 'Acceptati toate' button with solid dark blue fill (visually dominant), while 'Configurare' uses outline style (de-emphasized). This visual hierarchy steers users toward blanket cookie acceptance over granular control."
+    },
+    {
+      "step": "2.png",
+      "DP_name": "Reference Pricing",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Product tiles display struck-through reference prices (e.g., 30,999 lei crossed out with 18,999 lei current; 2,799 lei crossed out with 2,299 lei current) without establishing whether these reference prices were ever genuinely charged, creating false discount impression."
+    },
+    {
+      "step": "3.png",
+      "DP_name": "Reference Pricing",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Product listing page displays struck-through 'PR' (original price) alongside lower current prices (e.g., 3,009.00 lei vs 2,849.00 lei) without verification that reference prices represent authentic prior pricing."
+    },
+    {
+      "step": "3.png",
+      "DP_name": "Visual Prominence",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "The 'Bespoke AI' promotional overlay panel occupies significant screen real estate with high-contrast black background and large white text, visually dominating the product listing and drawing attention away from user's core goal of product comparison."
+    },
+    {
+      "step": "4.png",
+      "DP_name": "Sneak into Basket",
+      "type": "D",
+      "confidence": "medium",
+      "reasoning": "Extended warranty service (249.00 lei) appears in cart alongside the washing machine. User added only the washing machine in step 3, but warranty service appeared without explicit user consent or visible pre-ticked checkbox on prior page, indicating unauthorized basket addition."
+    },
+    {
+      "step": "4.png",
+      "DP_name": "Visual Prominence",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Blue discount text '(reducere: 100,00 lei)' is prominently displayed next to washing machine price, drawing visual attention to modest discount while potentially obscuring actual total cost and the presence of unadded warranty item."
+    },
+    {
+      "step": "5.png",
+      "DP_name": "Hidden Information",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Free shipping offer 'Ai livrare gratuita pentru toate comenzile de peste 550 de lei' buried in fine print with low contrast. Critical exclusion condition ('cu excepția comenzilor prin intermediul programului Rabla') is de-emphasized, obscuring limitations on the advertised free shipping benefit."
+    },
+    {
+      "step": "5.png",
+      "DP_name": "Drip Pricing / Hidden Costs",
+      "type": "D",
+      "confidence": "medium",
+      "reasoning": "Cart displays subtotal (3,899 lei), separate line items for 'Taxă verde' and TVA, and total (4,148 lei), but breakdown structure obscures full cost composition. Additional fees were not visible at product selection stage (step 3), confirming drip pricing revelation during checkout progression."
+    },
+    {
+      "step": "6.png",
+      "DP_name": "False Hierarchy",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Samsung Express button (for registered users) is styled in bright blue and positioned prominently above alternatives, while unregistered user option is greyed-out and disabled, artificially elevating registration as the preferred path despite both being equally valid checkout methods."
+    },
+    {
+      "step": "6.png",
+      "DP_name": "Forced Registration",
+      "type": "H",
+      "confidence": "medium",
+      "reasoning": "Platform frames Samsung Rewards points as exclusive benefit contingent on account creation ('Conecteaza-te acum pentru a castiga puncte Samsung Rewards'), making registration appear necessary to gain value. However, unregistered checkout pathway exists but is visually de-emphasized and functionally restricted, representing hybrid enforcement of account creation preference."
+    }
+  ]
+}

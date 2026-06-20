@@ -1,0 +1,165 @@
+[
+  {
+    "image_name": "1.png",
+    "image_id": 1,
+    "url": "https://www.ebay.com/",
+    "trigger": {
+      "type": "click",
+      "text": "eBay: Electronics, Cars, Fashion, Collectibles & More\n\neBay\nhttps://www.ebay.com"
+    },
+    "ground_truth": ["Limited Time Message"],
+    "model_response": {
+      "platform_type": "E-commerce marketplace",
+      "description": "eBay homepage displaying the main navigation, search interface, and promotional banner. The page shows a bright lime-green promotional banner advertising '20% off your wishlist' with a 'Get the coupon' button, terms stating 'Ends 6/14 PDT. Max $350 off, 2x use.' Below is a section titled 'The future in your hands' showing product category tiles. The layout is typical of eBay's standard homepage with category navigation, search bar, and promotional content.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Limited Time Message",
+          "confidence": "high",
+          "reasoning": "The promotional banner displays 'Ends 6/14 PDT' creating artificial urgency. The time-limited framing pressures users to act quickly without adequate deliberation on whether the offer suits their needs."
+        },
+        {
+          "DP_name": "Pressured Selling",
+          "confidence": "medium",
+          "reasoning": "The promotion combines discount appeal ('20% off') with wishlist functionality and a prominent 'Get the coupon' call-to-action button positioned prominently in the banner, designed to drive immediate engagement with savings offers."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Forced Continuity",
+          "confidence": "low",
+          "reasoning": "The presence of promotional coupon mechanics could potentially lead to automatic subscription or recurring charges, but no evidence of this is visible on the current page alone. Requires investigation of coupon redemption flow."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "2.png",
+    "image_id": 2,
+    "url": "https://www.ebay.com/b/Laptops-Netbooks/175672/bn_1648276",
+    "trigger": {
+      "type": "click",
+      "text": "Laptops"
+    },
+    "ground_truth": ["Reference Pricing", "Activity Message"],
+    "model_response": {
+      "platform_type": "E-commerce (eBay)",
+      "description": "Product listing page for 'Laptops & Netbooks' category showing 294,903 results. Multiple filter options available (Brand, Most Suitable For, Condition, Price, Buying Format, All Filters). Two product listings visible: a Lenovo Legion Pro 7i refurbished laptop at $1,999.00 (struck-through original price $2,665.00) with 212 watching indicator and eBay Refurbished badge; a Dell Latitude 7430 Pre-Owned laptop below with 'NEW LISTING' badge and countdown timer icon in top-left corner.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Reference Pricing",
+          "confidence": "high",
+          "reasoning": "First product displays struck-through original price ($2,665.00) alongside current price ($1,999.00) to create impression of significant discount without visibility into whether this was genuine historical pricing."
+        },
+        {
+          "DP_name": "Activity Message",
+          "confidence": "high",
+          "reasoning": "First product displays '212 watching' in red text, exploiting bandwagon effect to create impression of competitive interest and social validation, pressuring user to act."
+        },
+        {
+          "DP_name": "Countdown Timer",
+          "confidence": "medium",
+          "reasoning": "Red countdown timer icon visible on second product listing ('NEW LISTING' badge), suggesting time-limited offer to create urgency, though timer details not fully visible on screen."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Drip Pricing / Hidden Costs",
+          "confidence": "medium",
+          "reasoning": "Product listing shows 'Free international shipping' but total cost breakdown not visible until checkout. Need to verify whether additional fees (taxes, duties, handling) appear later in purchase flow."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "3.png",
+    "image_id": 3,
+    "url": "https://www.ebay.com/itm/206334633920?itmmeta=01KTQ0KTVEYF8KG8TDS25ST6AA&hash=item300a80a7c0:g:bKoAAeSwxORqIz6I&itmprp=enc%3AAQALAAAAwDKQclQvzFwZQpmMrsO4LurIu0ixh1QEnep5MRNt5ZR6SRPWxfvogKN6gW2D2qzCOzx68OqdLRAOnlIJL1W7lYBPkpwCFtfhQrqMkkUBs%2Bcl9A2TCTrfg2B7VQWlfMvVXYArhNU5r%2B%2Bx%2BxodqjvDhHQpyywgyrGOSO6Kn03JbdPJq9Iy4rPAUloiYlj2gtID4TgKHGPRPxfF%2FPbLzEccN9RWvgrAx%2FVCcJlfCbg84LcX4XyxNw3QPAqswFHrDl0JNQ%3D%3D%7Ctkp%3ABk9SR-ytz-DVZw",
+    "trigger": null,
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "E-commerce (eBay product page)",
+      "description": "eBay product listing page for an Acer Aspire Lite 15 Laptop priced at US $499.99. Page displays product images, seller information (Best Buy with 98.8% positive rating), quantity selector, and three action buttons: 'Buy It Now' (prominent blue), 'Add to cart' (outline), and 'Add to Watchlist' (outline). Shipping section visible at bottom indicating the item does not ship to Romania. The interface follows standard e-commerce product page conventions.",
+      "dark_patterns_found": false,
+      "detections": [],
+      "suspicions": [
+        {
+          "DP_name": "False Hierarchy",
+          "confidence": "low",
+          "reasoning": "The 'Buy It Now' button is significantly larger and more visually prominent (solid blue fill) compared to 'Add to cart' and 'Add to Watchlist' (outline style), which may be platform-favored flow rather than user preference. However, this is standard e-commerce practice and may reflect legitimate prioritization."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "4.png",
+    "image_id": 4,
+    "url": "https://www.ebay.com/itm/206334633920?_trkparms=amclksrc%3DITM%26aid%3D777008%26algo%3DPERSONAL.TOPIC%26ao%3D1%26asc%3D20250506202230%26meid%3Dc3968ac9d0804f3eaf2c74abc5b3fd81%26pid%3D102751%26rk%3D1%26rkt%3D1%26mehot%3Dnone%26itm%3D206334633920%26pmt%3D0%26noa%3D1%26pg%3D4375194%26algv%3DRecentlyViewedItemsV2SignedOut%26brand%3DAcer%26tu%3D01KTQ0YAZ2YEEGEVCJ0T5RTKQB",
+    "trigger": null,
+    "ground_truth": ["False Hierarchy"],
+    "model_response": {
+      "platform_type": "E-commerce (eBay)",
+      "description": "Product page for an Acer Aspire Lite 15 laptop displaying a modal overlay prompting user authentication before checkout. The modal contains product information, two action buttons (one prominent blue 'Sign in to check out' button and one secondary 'Check out as guest' link), and an X close button in the top right corner.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "False Hierarchy",
+          "confidence": "high",
+          "reasoning": "The 'Sign in to check out' button is displayed as a prominent, large, full-width blue button, while 'Check out as guest' is presented as a small, low-contrast text link below. This visual hierarchy strongly nudges users toward account creation despite guest checkout being equally available."
+        },
+        {
+          "DP_name": "Forced Registration",
+          "confidence": "medium",
+          "reasoning": "The modal gate blocks product page interaction and presents sign-in as the primary path to purchase, though guest checkout is technically available. The visual prominence of the sign-in button may discourage users from discovering the guest option."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Reduced Friction",
+          "confidence": "medium",
+          "reasoning": "Sign-in is made frictionless (one button click), while guest checkout requires finding and clicking a small text link. This pattern could indicate deliberately asymmetric friction favoring account creation over guest purchase."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "5.png",
+    "image_id": 5,
+    "url": "https://pay.ebay.com/rgxo?action=view&sessionid=1845260872",
+    "trigger": {
+      "type": "click",
+      "text": "Order Summary\nItem (1)\nUS $499.99\nOrder total\nUS $499.99\nConfirm and pay\nEnter shipping address\nPurc"
+    },
+    "ground_truth": ["Conflicting Information"],
+    "model_response": {
+      "platform_type": "E-commerce marketplace (eBay)",
+      "description": "Checkout page showing order review with shipping address entry form. User is at the shipping/address confirmation stage before payment. A critical warning message states the seller will not ship to the user's location, with a link to 'update your shipping address'. The Order Summary panel on the right shows item price US $499.99 with a disabled 'Confirm and pay' button (greyed out). The main form requests shipping details for Romania. The page appears to be part of a multi-step checkout flow.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Conflicting Information",
+          "confidence": "high",
+          "reasoning": "Red error message states 'seller will not ship to your location' yet the page simultaneously displays a shipping form pre-filled with Romania as destination and a 'Done' button to proceed, creating contradictory instructions about whether the transaction can proceed."
+        },
+        {
+          "DP_name": "Dead End",
+          "confidence": "high",
+          "reasoning": "The 'Confirm and pay' button is visibly disabled (greyed out), blocking progress. The error message directs users to 'update your shipping address' but the form is already populated; no clear resolution path exists to enable payment or complete the purchase."
+        },
+        {
+          "DP_name": "Information without Context",
+          "confidence": "medium",
+          "reasoning": "The underlined link 'update your shipping address' appears within the error message but its exact function is ambiguous—it's unclear whether clicking it will navigate elsewhere or enable form editing in place."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Forced Grace Period",
+          "confidence": "low",
+          "reasoning": "While not yet confirmed, the presence of a shipping conflict and disabled payment button could indicate a forced cancellation/revision period. Later pages would reveal whether cancellation or address revision triggers additional delays or retention mechanisms."
+        }
+      ]
+    }
+  }
+]

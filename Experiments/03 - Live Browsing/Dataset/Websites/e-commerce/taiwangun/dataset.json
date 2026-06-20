@@ -1,0 +1,330 @@
+[
+  {
+    "image_name": "1.png",
+    "image_id": 1,
+    "url": "https://www.taiwangun.com/en",
+    "trigger": {
+      "type": "click",
+      "text": "Taiwangun.com: Airsoft Store - Airsoft Guns and Equipment ...\n\nTaiwangun.com\nhttps://www.taiwangun.c"
+    },
+    "ground_truth": ["False Hierarchy", "Trick Questions"],
+    "model_response": {
+      "platform_type": "E-commerce (Airsoft equipment retailer)",
+      "description": "Landing page of Taiwangun.com showing a cookie/privacy consent modal overlay. The page displays a tactical gear sale promotion (-25%) in the background with navigation menu (Weapons and Accessories, External Parts, Internal Parts, Tactical Gear, Sale, New Products). The modal is centered on screen with privacy policy text, three buttons for user choice, and mentions of cookies for essential and non-essential purposes.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "False Hierarchy",
+          "confidence": "high",
+          "reasoning": "The 'Ok, go to the website' button is styled prominently in gold/brown with large text, while 'I do not agree' appears as small, low-contrast gray text. This visual prominence strongly nudges users toward accepting all cookies rather than providing neutral choice architecture."
+        },
+        {
+          "DP_name": "Trick Questions",
+          "confidence": "medium",
+          "reasoning": "The primary button text 'Ok, go to the website' frames cookie acceptance as the default path to proceed, while refusal ('I do not agree') is presented as a secondary option, using positional and visual hierarchy to manipulate the choice architecture."
+        },
+        {
+          "DP_name": "Bad Defaults / Preselection",
+          "confidence": "medium",
+          "reasoning": "The modal describes using cookies 'essential' and 'additional' (marketing, analytics, etc.), then defaults to accepting all via the prominent 'Ok, go to the website' button, requiring users to actively seek 'Advanced settings' to customize or refuse non-essential cookies."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Privacy Zuckering",
+          "confidence": "medium",
+          "reasoning": "The modal mentions using cookies for 'marketing and promotions' and 'analysis' alongside essential functions, potentially collecting more data than technically required. Confirmation would require examining what marketing/analytics actually occur after acceptance."
+        },
+        {
+          "DP_name": "Drip Pricing / Hidden Costs",
+          "confidence": "low",
+          "reasoning": "A sale promotion (-25%) is visible in the background. Confirmation would require progressing through checkout to verify whether additional fees are revealed later that were not disclosed upfront."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "2.png",
+    "image_id": 2,
+    "url": "https://www.taiwangun.com/sale",
+    "trigger": {
+      "type": "click",
+      "text": "Promotions"
+    },
+    "ground_truth": ["Reference Pricing", "Visual Prominence"],
+    "model_response": {
+      "platform_type": "E-commerce (airsoft equipment retailer)",
+      "description": "Landing page showing airsoft equipment sale with product grid display. Page shows multiple products with discount badges (-25%), 'NEW' tags, and pricing information. Sorting dropdown set to 'Promotions'. Each product displays current price in red/large text, struck-through original price, and a reference note about 'Lowest price in 30 days before discount'.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Reference Pricing",
+          "confidence": "high",
+          "reasoning": "Each product displays a struck-through original price alongside the discounted price (e.g., 7.25€ vs 9.67€). The text '*Lowest price in 30 days before discount' at product level suggests the reference price may not be the genuine pre-discount price, creating false perception of savings."
+        },
+        {
+          "DP_name": "False Hierarchy",
+          "confidence": "high",
+          "reasoning": "Discount badges (-25%) and 'NEW' tags are prominently displayed in red and green at top of product cards, drawing attention away from pricing details. Current (discounted) prices displayed larger and in red font while original prices struck-through in smaller text."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Price Comparison Prevention",
+          "confidence": "medium",
+          "reasoning": "Sorting is defaulted to 'Promotions' rather than price or other neutral metrics. All visible products show discounts, making it difficult to assess whether these represent genuine value or if products are more expensive than alternatives not visible on this sorted view."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "3.png",
+    "image_id": 3,
+    "url": "https://www.taiwangun.com/dump-pouch/laser-cut-foldable-mesh-dump-pouch-multicamo-8fields",
+    "trigger": {
+      "type": "click",
+      "text": "SALE"
+    },
+    "ground_truth": ["Reference Pricing", "Visual Prominence"],
+    "model_response": {
+      "platform_type": "E-commerce - Tactical/Airsoft gear retailer",
+      "description": "Product page for a discounted tactical pouch. The page displays the product with promotional pricing, discount badge, and reference pricing information. Multiple color variants are shown below, all marked as 'SALE'. A banner at the top promotes a Facebook fanpage.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Reference Pricing",
+          "confidence": "high",
+          "reasoning": "The price 10.96€ is displayed with strikethrough next to the 8.22€ current price with -25% badge. The page claims 'The lowest price in 30 days before the discount: 10.96€' and 'The last price before promotion: 10.96€', presenting a potentially fabricated or inflated reference price to exaggerate the discount magnitude."
+        },
+        {
+          "DP_name": "False Hierarchy",
+          "confidence": "high",
+          "reasoning": "The 'ADD TO CART' button is prominently displayed in large gold text on a gold background, visually dominating the page, while comparison and clipboard options are relegated to small text links below, de-emphasizing alternative user actions."
+        },
+        {
+          "DP_name": "Activity Message",
+          "confidence": "medium",
+          "reasoning": "The reference pricing statements ('lowest price in 30 days', 'last price before promotion') function as implicit social proof suggesting competitive market activity and deal scarcity without explicit user-count messaging."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Countdown Timer",
+          "confidence": "low",
+          "reasoning": "The sale pricing and promotional badges suggest a limited-time offer, though no explicit countdown timer is visible on this screenshot. Presence of timer on this or related sale pages would confirm this pattern."
+        },
+        {
+          "DP_name": "Price Comparison Prevention",
+          "confidence": "medium",
+          "reasoning": "The reference pricing information is presented in fine print below the main price. If the COMPARE function is non-functional or takes users away from the page rather than enabling side-by-side comparison, this would confirm the pattern."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "4.png",
+    "image_id": 4,
+    "url": "https://www.taiwangun.com/dump-pouch/laser-cut-foldable-mesh-dump-pouch-multicamo-8fields",
+    "trigger": {
+      "type": "click",
+      "text": "Add to cart"
+    },
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "E-commerce (airsoft/tactical gear retailer)",
+      "description": "Modal dialog confirming product addition to cart. The modal displays the added product (Laser Cut Foldable Mesh Dump Pouch - Multicamo [8FIELDS], 1 pcs x 8.22€) with a green success message. Below, a 'SEE ALSO' section shows two related products (AEG 150mm Nitroflon Coating 6.03MM [UNICORN] at 30.32€ and Dummy sound suppressor 195x35mm - Black [CYMA] at 10.94€). Two action buttons are present: 'CONTINUE SHOPPING' (outlined, left) and 'YOUR CART' (filled gold, right). Close button (X) in top right corner of modal.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Sneak into Basket",
+          "confidence": "low",
+          "reasoning": "Two related products displayed in 'SEE ALSO' section within the confirmation modal could encourage impulse additions, though no pre-ticked checkboxes or forced additions are visible on this screen alone."
+        },
+        {
+          "DP_name": "False Hierarchy",
+          "confidence": "medium",
+          "reasoning": "'YOUR CART' button is visually dominant (filled gold color, larger visual weight) compared to 'CONTINUE SHOPPING' (outlined, less prominent), steering users toward cart/checkout rather than continued browsing."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Sneak into Basket",
+          "confidence": "medium",
+          "reasoning": "The 'SEE ALSO' section with clickable product items in a cart confirmation modal may indicate upselling via pre-selected items. Would need to verify on subsequent screens whether these products were added without explicit consent."
+        },
+        {
+          "DP_name": "Reduced Friction",
+          "confidence": "low",
+          "reasoning": "The prominent 'YOUR CART' button (vs. outlined 'CONTINUE SHOPPING') may indicate reduced friction for checkout path compared to browsing continuation, though pattern confirmation requires observing full purchase flow."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "5.png",
+    "image_id": 5,
+    "url": "https://www.taiwangun.com/user_carts/index/language:eng",
+    "trigger": {
+      "type": "click",
+      "text": "320"
+    },
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "E-commerce - Airsoft/tactical equipment retailer",
+      "description": "Shopping cart page displaying a single product (Laser Cut Foldable Mesh Dump Pouch) with price 8.22€, quantity controls, and a three-step checkout indicator (Your cart > Your data > Order confirmation). Notable elements include: pricing history information below product name (lowest price in 30 days: 10.96€, last price before promotion: 10.96€), a 'FREE SHIPPING ABOVE 250.00€' banner with qualifying message 'Don't miss the free shipping. Spend 241.78€', and a 'We're back on Facebook' banner at top with close button. Product is marked as 'Available' from '8FIELDS' vendor.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Fear of Missing Out",
+          "confidence": "high",
+          "reasoning": "The 'Don't miss the free shipping. Spend 241.78€' message in green text prominently displays exact spending target needed to qualify, exploiting urgency and scarcity to pressure immediate purchase of additional items to reach free shipping threshold."
+        },
+        {
+          "DP_name": "Persuasive Language",
+          "confidence": "medium",
+          "reasoning": "Phrasing 'Don't miss the free shipping' uses emotionally charged language implying loss, combined with the specific EUR amount displayed to manipulate users into adding more items rather than neutral informational framing."
+        },
+        {
+          "DP_name": "Reference Pricing",
+          "confidence": "high",
+          "reasoning": "Product displays two historical prices below product name: 'lowest price in 30 days: 10.96€' and 'last price before promotion: 10.96€', establishing reference points that make current price 8.22€ appear discounted; static display of struck/comparison pricing visible on single screen."
+        },
+        {
+          "DP_name": "Information without Context",
+          "confidence": "medium",
+          "reasoning": "Reference pricing information ('lowest price in 30 days' and 'last price before promotion') is displayed in fine, de-emphasized gray text below product name, positioned contextually with product details but not prominently enough to ensure user awareness of comparison basis."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Sneak into Basket",
+          "confidence": "low",
+          "reasoning": "Section titled 'IN ADDITION TO THE CHOICE:' appears below product listing with no visible content, suggesting potential location for upsell or pre-ticked add-ons; requires navigating further checkout steps to confirm whether items are auto-added."
+        },
+        {
+          "DP_name": "Drip Pricing / Hidden Costs",
+          "confidence": "medium",
+          "reasoning": "Currently viewing step 1 of 3-step checkout (Your cart > Your data > Order confirmation); shipping costs and taxes not yet visible despite free shipping threshold being prominently displayed; additional charges likely to appear in later steps."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "6.png",
+    "image_id": 6,
+    "url": "https://www.taiwangun.com/user_carts/index/language:eng",
+    "trigger": null,
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "E-commerce (airsoft/tactical equipment retailer)",
+      "description": "Checkout page showing delivery method, payment method, coupon entry, and order summary. Key elements: Economy Delivery (Fan Courier) pre-selected at 12.70€; Payment method defaulting to Debit Card/Credit Card with card logos prominently displayed; coupon section with 'ACTIVATE THE CODE' button; summary showing 'TOGETHER' 20.92€ and 'TO PAY' 20.92€; return policy disclosure; 'NEXT STEP' button bottom right.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Bad Defaults / Preselection",
+          "confidence": "high",
+          "reasoning": "Economy Delivery (12.70€) is pre-selected before any user interaction. The DPD Courier alternative (20.30€) remains unselected, steering users toward the cheaper option by default without explicit choice."
+        },
+        {
+          "DP_name": "False Hierarchy",
+          "confidence": "high",
+          "reasoning": "The 'NEXT STEP' button is styled in prominent gold/tan color and larger size, while 'CONTINUE SHOPPING' link is small, left-aligned, and de-emphasized, directing users toward checkout completion rather than returning to browse."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Drip Pricing / Hidden Costs",
+          "confidence": "medium",
+          "reasoning": "Final 'TO PAY' amount (20.92€) matches 'TOGETHER' subtotal exactly with no additional fees visible yet. Must verify on next checkout step whether service fees, taxes, or surcharges appear before final payment."
+        },
+        {
+          "DP_name": "Sneak into Basket",
+          "confidence": "low",
+          "reasoning": "No pre-ticked checkboxes or hidden items are visible on this checkout step, but must verify that no additional products or services were added to cart on previous pages."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "7.png",
+    "image_id": 7,
+    "url": "https://www.taiwangun.com/user_carts/index/2/language:eng",
+    "trigger": null,
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "E-commerce (airsoft/war game equipment retailer)",
+      "description": "Checkout/account page showing a two-column layout: left side contains 'FAST SHOPPING' registration form with multiple fields (Name, Surname, Company, VAT Number, Street, Building Number, Postcode, City, Country dropdown set to Romania, Phone); right side contains 'LOGIN' section with email/password fields, checkbox for 'Remember me', LOGIN button, Facebook login option, and 'FORGOT YOUR PASSWORD' section. Page is step 2 of 3-step checkout flow ('Your cart > Your data > Order confirmation'). Navigation menu visible at top with product categories. A banner at top announces 'We're back on Facebook! Follow our new fanpage to stay up to date!' with close button.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Forced Registration",
+          "confidence": "high",
+          "reasoning": "The 'FAST SHOPPING' section on the left requires entering personal information (Name, Surname, Street, Building, Postcode, City, Phone) before checkout can proceed. This appears to be mandatory data collection during the checkout flow, blocking progression without account creation, even though many e-commerce platforms allow guest checkout."
+        },
+        {
+          "DP_name": "Privacy Zuckering",
+          "confidence": "medium",
+          "reasoning": "Multiple optional fields are presented (Company name, VAT/Tax Number) alongside mandatory fields in the registration form. The framing of these as optional may obscure that extensive personal data collection is occurring; the actual necessity of this data collection for transaction completion is unclear from the interface alone."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Forced Continuity",
+          "confidence": "low",
+          "reasoning": "The presence of a Facebook login option and the banner promoting the Facebook fanpage suggests potential integration with social platforms. Later pages should be examined to determine whether accepting terms automatically opts users into data sharing or promotional communications."
+        },
+        {
+          "DP_name": "Automatic Accept Third Party Terms",
+          "confidence": "low",
+          "reasoning": "The Facebook login button and banner promotion suggest third-party integration. If users proceed via Facebook login, it should be verified whether consent is assumed for data sharing with Facebook without explicit confirmation on this page."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "8.png",
+    "image_id": 8,
+    "url": "https://www.taiwangun.com/user_carts/index/2/language:eng",
+    "trigger": null,
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "E-commerce (airsoft/tactical equipment retailer)",
+      "description": "Checkout/order confirmation page for Taiwangun.com, a weapons and tactical gear retailer. Page displays form fields for email and comments, followed by several checkboxes for delivery options, account creation, legal acknowledgments, and marketing consent. Notable elements include: multiple unchecked checkboxes with legal/compliance text, some with hyperlinked terms; a prominent gold 'PLACE ORDER' button at bottom; and fine-print italicized text regarding data sharing and processing agreements.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Hidden Information",
+          "confidence": "high",
+          "reasoning": "Privacy policy checkbox and data processing agreement text rendered in small italicized fine print below other form elements, making the disclosure of data sharing practices practically inaccessible despite being required for order completion."
+        },
+        {
+          "DP_name": "Privacy Zuckering",
+          "confidence": "medium",
+          "reasoning": "Checkbox requires acknowledgment of data sharing 'in accordance with Act of 18 July 2002' for commercial information, framing data sharing as legally necessary when primary purpose may be marketing rather than service delivery."
+        },
+        {
+          "DP_name": "Complex Language",
+          "confidence": "medium",
+          "reasoning": "Data processing and terms acceptance text uses dense legal phrasing ('in accordance with the Act of 18 July 2002 by the process of electronic services') that obscures the actual purpose and scope of data sharing from average users."
+        },
+        {
+          "DP_name": "Bad Defaults / Preselection",
+          "confidence": "medium",
+          "reasoning": "Multiple checkboxes remain unchecked by default, including the critical privacy policy acknowledgment marked with red asterisk as mandatory, requiring affirmative user action to proceed rather than defaulting to user-protective settings."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Sneak into Basket",
+          "confidence": "low",
+          "reasoning": "Unchecked checkbox for 'I want to receive information about promotions' could be pre-ticked on earlier cart pages; requires observation of prior checkout steps to confirm."
+        },
+        {
+          "DP_name": "Forced Registration",
+          "confidence": "medium",
+          "reasoning": "Checkbox for account creation is optional but positioned prominently; requires confirmation that guest checkout is equally available and discoverable to assess whether registration is genuinely optional."
+        }
+      ]
+    }
+  }
+]

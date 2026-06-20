@@ -1,0 +1,279 @@
+[
+  {
+    "image_name": "1.png",
+    "image_id": 1,
+    "url": "https://www.udemy.com/?utm_campaign=BG-Brand-Udemy_la.EN_cc.ROW&utm_source=bing&utm_medium=paid-search&portfolio=BrandDirect&utm_audience=mx&utm_tactic=brand&utm_term=_._ag_1219358808134939_._ad__._kw_udemy%20in&utm_content=o&funnel=&test=&utm_campaign_id=382365147&msclkid=eca2d2459da510a67555b86d3087ceca",
+    "trigger": null,
+    "ground_truth": ["Limited Time Message", "Fear of Missing Out"],
+    "model_response": {
+      "platform_type": "Educational e-learning platform (Udemy)",
+      "description": "Landing page displaying a promotional offer for a Personal Plan subscription with 25% discount. A cookie consent banner is overlaid at the bottom of the page. The banner uses a dark background with white text and three action buttons: 'Settings', 'Reject all', and 'OK'. The page also contains urgency messaging ('4 days left!', 'Sale ends June 14') and a prominent purple 'Save now' CTA button.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Trick Questions",
+          "confidence": "high",
+          "reasoning": "Cookie consent banner uses confusing phrasing: 'By clicking OK, you agree to the storing of cookies...' The affirmative language masks that clicking 'OK' accepts broad data practices (site navigation, usage analysis, marketing). The phrasing inverts the user's intuitive expectation that 'OK' means minimal acceptance."
+        },
+        {
+          "DP_name": "False Hierarchy",
+          "confidence": "high",
+          "reasoning": "In the cookie consent banner, the 'OK' button is styled prominently in white with high contrast, while 'Reject all' uses similar styling but is positioned as the middle option. The button arrangement and styling subtly encourage acceptance over rejection through visual weight and default positioning conventions."
+        },
+        {
+          "DP_name": "Limited Time Message",
+          "confidence": "high",
+          "reasoning": "Header banner states '4 days left!' and promotional content includes 'Sale ends June 14'. These create artificial urgency to pressure immediate subscription purchase without adequate reflection."
+        },
+        {
+          "DP_name": "Fear of Missing Out",
+          "confidence": "high",
+          "reasoning": "Combination of countdown ('4 days left!'), scarcity framing ('Sale ends June 14'), and discount messaging ('Save 25%') exploits FOMO to pressure immediate purchase decision."
+        },
+        {
+          "DP_name": "Hidden Information",
+          "confidence": "medium",
+          "reasoning": "Cookie consent banner text is rendered in small white font on dark background with low contrast. The phrase 'View Privacy Policy' is a hyperlink but is visually de-emphasized, making it unlikely users will click to understand full implications before accepting."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Forced Continuity",
+          "confidence": "medium",
+          "reasoning": "The promotional messaging emphasizes a subscription plan ('Personal Plan') with a discount offer that ends soon. Need to observe checkout flow to determine if subscription automatically renews or if cancellation is obstructed after trial period."
+        },
+        {
+          "DP_name": "Roach Motel (Immortal Accounts / Reduced Friction exit)",
+          "confidence": "low",
+          "reasoning": "Udemy is a subscription platform. Need to verify whether account deletion or subscription cancellation is as frictionless as signup, or if it requires navigation through multiple steps or customer support."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "2.png",
+    "image_id": 2,
+    "url": "https://www.udemy.com/?utm_campaign=BG-Brand-Udemy_la.EN_cc.ROW&utm_source=bing&utm_medium=paid-search&portfolio=BrandDirect&utm_audience=mx&utm_tactic=brand&utm_term=_._ag_1219358808134939_._ad__._kw_udemy%20in&utm_content=o&funnel=&test=&utm_campaign_id=382365147&msclkid=eca2d2459da510a67555b86d3087ceca",
+    "trigger": {
+      "type": "click",
+      "text": "Reject all"
+    },
+    "ground_truth": ["Activity Message"],
+    "model_response": {
+      "platform_type": "E-learning / Online Courses Platform",
+      "description": "Landing page displaying a 'Trending Courses' section with four course cards laid out horizontally. Each card shows course thumbnail, title, instructor name, star rating, number of ratings, and price in Romanian currency (RON). All courses are marked as 'Bestseller'. At the bottom, a dark-themed promotional banner with text 'Reimagine your career in the AI era' is visible. User arrived via 'Reject all' action, suggesting a cookie consent interaction preceded this view.",
+      "dark_patterns_found": false,
+      "detections": [],
+      "suspicions": [
+        {
+          "DP_name": "Activity Message",
+          "confidence": "low",
+          "reasoning": "The 'Bestseller' badges on all four courses and high rating counts visible on each card may serve to create social proof and false scarcity perception, but cannot be confirmed as deceptive without knowing the actual bestseller status or rating accuracy."
+        },
+        {
+          "DP_name": "Reference Pricing",
+          "confidence": "low",
+          "reasoning": "Third course shows partial text '600.00...' which may indicate a struck-through reference price, but the full pricing information is truncated and cannot be assessed from this view alone. Requires viewing the full course details to confirm."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "3.png",
+    "image_id": 3,
+    "url": "https://www.udemy.com/join/passwordless-auth/?locale=en_US&next=https%3A%2F%2Fwww.udemy.com%2Fpersonal-plan%2F&response_type=html&action=signup&mode=marketplace-signup",
+    "trigger": {
+      "type": "click",
+      "text": "Sign up"
+    },
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "Educational e-learning platform (Udemy)",
+      "description": "Sign-up page with email registration form. User can register with full name and email, with a checkbox for marketing communications (unchecked by default). Three social sign-up alternatives (Google, Facebook, Apple) are available below. Terms of Use and Privacy Policy links appear at bottom.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Bad Defaults / Preselection",
+          "confidence": "medium",
+          "reasoning": "Checkbox for 'Send me special offers, personalized recommendations, and learning tips' is present and unchecked by default. However, the neutral default state here is appropriate and user-favorable, so this does not constitute a dark pattern in this instance."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Privacy Zuckering",
+          "confidence": "medium",
+          "reasoning": "Marketing checkbox requests consent for 'special offers, personalized recommendations, and learning tips' without clarity on whether this data will be sold to third parties or used for undisclosed purposes. Need to check if actual data collection practices exceed what is disclosed."
+        },
+        {
+          "DP_name": "Forced Registration",
+          "confidence": "medium",
+          "reasoning": "Sign-up form requires full name and email before accessing any platform content. Need to verify whether account creation is genuinely necessary or if browsing courses is possible without registration."
+        },
+        {
+          "DP_name": "Roach Motel (Immortal Accounts)",
+          "confidence": "low",
+          "reasoning": "Easy sign-up flow observed. Must check account deletion/deactivation process later to determine if accounts are difficult to remove."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "4.png",
+    "image_id": 4,
+    "url": "https://www.udemy.com/personal-plan/?signupsuccess=1",
+    "trigger": {
+      "type": "click",
+      "text": "Sign up"
+    },
+    "ground_truth": ["Limited Time Message"],
+    "model_response": {
+      "platform_type": "Educational subscription e-learning platform (Udemy)",
+      "description": "Landing page promoting Personal Plan subscription with a limited-time discount offer. Page displays urgency messaging at top ('4 days left!'), prominent call-to-action button ('Save now'), and small-print terms below. Key elements: purple 'Save now' button (high visual prominence), discount badge ('25% off for the first 1 year(s)'), countdown reference in banner, small-print disclosure of auto-renewal terms at bottom.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Countdown Timer",
+          "confidence": "high",
+          "reasoning": "Banner at top states '4 days left!' creating artificial urgency. Combined with discount offer, this pressures immediate purchase without adequate deliberation."
+        },
+        {
+          "DP_name": "Limited Time Message",
+          "confidence": "high",
+          "reasoning": "Multiple urgency cues: '4 days left' banner and small print '...only valid on June 8 - 14, 2026' reinforce time pressure to drive immediate conversion."
+        },
+        {
+          "DP_name": "Hidden Information",
+          "confidence": "high",
+          "reasoning": "Critical auto-renewal terms ('Subscription auto-renews at then-applicable regular yearly pricing after first year unless canceled') relegated to small, de-emphasized gray text below the call-to-action button."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Forced Continuity",
+          "confidence": "high",
+          "reasoning": "Auto-renewal clause disclosed in fine print. Must verify whether cancellation process is equally accessible and whether reminders are sent before charging."
+        },
+        {
+          "DP_name": "Roach Motel (Immortal Accounts / difficult cancellation)",
+          "confidence": "medium",
+          "reasoning": "Sign-up flow presented here, but terms mention auto-renewal 'unless canceled.' Must verify whether cancellation path is prominently offered in account settings or buried."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "5.png",
+    "image_id": 5,
+    "url": "https://www.udemy.com/course/web-dev-master/?couponCode=KEEPLEARNING",
+    "trigger": null,
+    "ground_truth": ["Reference Pricing", "Limited Time Message", "Activity Message"],
+    "model_response": {
+      "platform_type": "Educational E-learning Platform (Udemy)",
+      "description": "Product page for a web development course with subscription and individual purchase options. A promotional banner at the top advertises a limited-time discount. The page displays course details, instructor info, ratings, and two pricing options: a subscription plan (RON 37.50/month, struck-through original price RON 50.00) and individual course purchase (RON 67.99).",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Reference Pricing",
+          "confidence": "high",
+          "reasoning": "The subscription price displays a struck-through original price (RON 50.00) alongside the discounted price (RON 37.50). Without verifying historical pricing data, the reference price appears inflated to exaggerate the discount impression."
+        },
+        {
+          "DP_name": "Limited Time Message",
+          "confidence": "high",
+          "reasoning": "The banner at the top states '4 days left!' with an underlined 'Save 25%' offer, creating artificial urgency to pressure immediate subscription without deliberation."
+        },
+        {
+          "DP_name": "False Hierarchy",
+          "confidence": "high",
+          "reasoning": "The subscription option (purple button, prominent placement, higher visual weight) is positioned above the individual course purchase option (radio button, minimal visual emphasis), steering users toward the more profitable subscription despite both being equally available."
+        },
+        {
+          "DP_name": "Fear of Missing Out",
+          "confidence": "high",
+          "reasoning": "Combines countdown timer ('4 days left!') with scarcity framing ('25% savings') and discount messaging to exploit FOMO and pressure immediate commitment without adequate reflection."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Forced Continuity",
+          "confidence": "medium",
+          "reasoning": "The subscription plan emphasizes 'Cancel anytime' in small text, but lacks visible prominence or detail about billing cycles, auto-renewal mechanics, or ease of actual cancellation. This raises suspicion about whether cancellation is genuinely frictionless."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "6.png",
+    "image_id": 6,
+    "url": "https://www.udemy.com/course/web-dev-master/?couponCode=KEEPLEARNING",
+    "trigger": null,
+    "ground_truth": ["Reference Pricing", "Endorsements and Testimonials", "Activity Message"],
+    "model_response": {
+      "platform_type": "Educational e-learning platform (course marketplace)",
+      "description": "Product page for a web development course on what appears to be Udemy or similar platform. Left side shows course title, rating (4.5 stars, 21K ratings), 74,540 students, and user reviews. Right side displays subscription pricing box with 'Subscribe and save' option prominently featured (RON 37.50/month with struck-through original price RON 50.00), followed by individual course purchase option (RON 67.99), and coupon application section.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Reference Pricing",
+          "confidence": "high",
+          "reasoning": "Struck-through price 'RON 50.00' displayed alongside lower price 'RON 37.50/month'. Creates impression of significant discount without evidence the reference price was genuine or recently charged."
+        },
+        {
+          "DP_name": "False Hierarchy",
+          "confidence": "high",
+          "reasoning": "Subscription option presented in large purple button ('Start subscription') positioned above individual purchase option. Subscription benefits the platform through recurring revenue and is given visual prominence via size, color contrast, and button styling."
+        },
+        {
+          "DP_name": "Endorsements and Testimonials",
+          "confidence": "medium",
+          "reasoning": "Four user reviews displayed with names, avatars, star ratings, and timestamps. Reviews appear positive but may be curated; only favorable reviews are shown. No indication of how reviews are selected or verified."
+        },
+        {
+          "DP_name": "Activity Message",
+          "confidence": "medium",
+          "reasoning": "Header displays '74,540 students' enrolled in course. Creates bandwagon effect suggesting popularity and social proof, potentially exaggerating or including inactive students to create impression of high demand."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Forced Continuity",
+          "confidence": "medium",
+          "reasoning": "Subscription option advertised as 'Subscribe and save' with monthly billing. Requires checking cancellation flow to confirm whether automatic renewal occurs at end of billing period without prominent reminder."
+        },
+        {
+          "DP_name": "Drip Pricing / Hidden Costs",
+          "confidence": "low",
+          "reasoning": "Subscription priced monthly but no information about total cost, binding terms, or auto-renewal conditions visible on this screen. Later pages may reveal additional fees or hidden charges."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "7.png",
+    "image_id": 7,
+    "url": "https://www.udemy.com/user/close-account/",
+    "trigger": {
+      "type": "click",
+      "text": "Close account"
+    },
+    "ground_truth": ["Persuasive Language", "Forced Grace Period"],
+    "model_response": {
+      "platform_type": "Educational streaming/e-learning platform (Udemy)",
+      "description": "Account closure/deletion confirmation page. User has navigated to settings and clicked 'Close account' option. Page displays warning information about consequences of account closure and a 14-day grace period before permanent deletion. Main action button 'Close account' is prominently displayed in purple.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Forced Grace Period",
+          "confidence": "high",
+          "reasoning": "Page explicitly states a mandatory 14-day waiting period before account deletion takes effect, during which user must contact privacy@udemy.com to cancel the request. This grace period is disclosed on the deletion screen itself (static version)."
+        },
+        {
+          "DP_name": "Persuasive Language",
+          "confidence": "medium",
+          "reasoning": "Warning text uses emotionally charged language ('Warning:', 'will lose access... forever', 'even if you choose to create a new account') to emphasize negative consequences and discourage account closure."
+        }
+      ],
+      "suspicions": []
+    }
+  }
+]

@@ -1,0 +1,178 @@
+[
+  {
+    "image_name": "1.png",
+    "image_id": 1,
+    "url": "https://japanos.ro/",
+    "trigger": null,
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "E-commerce / Food Delivery (Restaurant)",
+      "description": "Landing page of Japanos, a Japanese restaurant (ramen, bento, sushi) with a cookie consent banner overlay. The page displays hero imagery of Japanese cuisine, navigation elements (search, cart, account, menu), and a mandatory cookie consent dialog in Romanian asking users to accept cookies for personalization, marketing, and analytics.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "False Hierarchy",
+          "confidence": "high",
+          "reasoning": "The 'Acceptare' (Accept) button is styled with a white background and appears larger/more prominent than the 'Refuzare' (Reject) button, which has only a border. The 'Acceptare' button is positioned first and visually centered, while rejection is de-emphasized, guiding users toward acceptance."
+        },
+        {
+          "DP_name": "Bad Defaults / Preselection",
+          "confidence": "medium",
+          "reasoning": "The cookie consent banner describes cookie use for marketing purposes without explicit pre-selection visible, but the asymmetric button prominence suggests the platform expects/defaults to acceptance if users click the more visually prominent button."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Privacy Zuckering",
+          "confidence": "medium",
+          "reasoning": "The banner states cookies are used for 'personalization, marketing operations, and analytics collection.' The framing conflates personalization (user-beneficial) with marketing and analytics (platform-beneficial), potentially misleading users about the primary purpose of data collection."
+        },
+        {
+          "DP_name": "Forced Registration",
+          "confidence": "low",
+          "reasoning": "A user account icon is visible in the header, suggesting account functionality may exist. If the site requires registration to complete food orders, this could constitute forced registration, but cannot be confirmed from this landing page alone."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "2.png",
+    "image_id": 2,
+    "url": "https://japanos.ro/",
+    "trigger": {
+      "type": "click",
+      "text": "Refuzare"
+    },
+    "ground_truth": ["Nagging", "Privacy Zuckering", "Addictive Design"],
+    "model_response": {
+      "platform_type": "E-commerce (restaurant/food delivery)",
+      "description": "Modal overlay displaying a promotional wheel/gamification mechanism. The modal is titled in Romanian 'Învârte roata pentru a câștiga un premiu (vezi Termenii și Condițiile)' (Spin the wheel to win a prize - see Terms and Conditions). It contains an email input field, prominent magenta 'Învârte' (Spin) button, and a golden spinning wheel graphic with various prize segments. The user arrived here by clicking 'Refuzare' (Refuse), suggesting this is a persistent promotional overlay that reappears or blocks alternative actions. Close button (X) is present in top-right corner.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Nagging",
+          "confidence": "high",
+          "reasoning": "A modal popup has appeared that interrupts user browsing. The user clicked 'Refuzare' (Refuse), yet was still directed to this promotional screen, indicating the popup recurs or persists despite user dismissal attempts."
+        },
+        {
+          "DP_name": "Privacy Zuckering",
+          "confidence": "high",
+          "reasoning": "Email field requests personal information framed as necessary to participate in prize draw. Text states submission means agreement to 'Terms of Use and Sale' and receiving marketing emails, but the justification implies email is only for the promotion, not for unsolicited marketing."
+        },
+        {
+          "DP_name": "Trick Questions",
+          "confidence": "medium",
+          "reasoning": "The consent text conflates two distinct purposes: agreeing to Terms and consenting to receive marketing emails 'about products and services we think may be of interest.' This double-binding framing makes it difficult to consent to one without the other."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Forced Registration",
+          "confidence": "medium",
+          "reasoning": "The modal requires email submission to proceed with the wheel spin. Later pages should reveal whether email submission is genuinely required for the platform's core functionality or if this is a registration gate used purely for marketing capture."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "3.png",
+    "image_id": 3,
+    "url": "https://japanos.ro/collections/ramen-soups/products/naruto-ramen-pui-m",
+    "trigger": {
+      "type": "click",
+      "text": "1"
+    },
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "E-commerce / Food Delivery / Restaurant",
+      "description": "Product page for 'Naruto Ramen Pui L' (a ramen dish) on a Japanese restaurant website. The page displays the dish image on the left, product name and price (66,00 lei) prominently on the right, quantity selector with +/- buttons, an orange 'Adaugă în coș' (Add to Cart) button, and social sharing icons below. Two tabs at the bottom: 'Descriere' (Description) and 'Informatii livrare' (Delivery Information). The overall layout is clean and straightforward with no obvious obstructive overlays or popups visible.",
+      "dark_patterns_found": false,
+      "detections": [],
+      "suspicions": [
+        {
+          "DP_name": "Drip Pricing / Hidden Costs",
+          "confidence": "medium",
+          "reasoning": "The product page displays only the item price (66,00 lei) without showing delivery fees, taxes, or other charges that typically appear at checkout. These hidden costs may be revealed later in the purchase flow."
+        },
+        {
+          "DP_name": "Sneak into Basket",
+          "confidence": "low",
+          "reasoning": "The quantity selector is visible and appears to default to 1 unit. No obvious pre-ticked checkboxes or hidden additions are visible, but the actual basket addition process cannot be confirmed from this static view."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "4.png",
+    "image_id": 4,
+    "url": "https://japanos.ro/cart",
+    "trigger": {
+      "type": "click",
+      "text": "1"
+    },
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "e-commerce (food delivery/restaurant ordering)",
+      "description": "Shopping cart/review page for a Japanese restaurant (Japanos). The page displays a single ramen dish (Naruto Ramen Pui L) at 66.00 lei with quantity controls, a text field for order comments, terms & conditions checkbox, and a 'Finalize order' button. Orange banner at top shows restaurant contact info and hours. The header contains search, cart, account, and menu icons.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Bad Defaults / Preselection",
+          "confidence": "high",
+          "reasoning": "The 'Sunt de acord cu termenii și condițiile' (I agree with terms and conditions) checkbox is unchecked by default. Users must actively check it to proceed, but the phrasing and default state suggest the platform benefits from users forgetting this required step."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Drip Pricing / Hidden Costs",
+          "confidence": "medium",
+          "reasoning": "The cart shows 66.00 lei total, but the 'Finalize order' button typically leads to a checkout page where delivery fees, taxes, or service charges may be revealed. No mention of additional costs is visible on the current cart review page."
+        },
+        {
+          "DP_name": "Forced Registration",
+          "confidence": "low",
+          "reasoning": "Account icon visible in header suggests user may need to log in or create account to complete checkout. Cannot confirm from this page alone whether account creation is genuinely required or optional."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "5.png",
+    "image_id": 5,
+    "url": "https://japanos.ro/checkouts/cn/hWND9m0oMnczf0Yy8V9Rm98Y/ro-ro?_r=AQAByepCXSEOS6ABID-IhLjax9CiRcEC1CYpm_90bY6XoXA",
+    "trigger": {
+      "type": "click",
+      "text": "Finalizează comanda"
+    },
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "E-commerce (food delivery/restaurant ordering)",
+      "description": "Checkout page for Japanos restaurant displaying order summary (Naruto Ramen Pui L for 66.00 lei, shipping 15.00 lei, total 81.00 lei) on the right. Left side shows delivery/pickup options and a detailed contact information form requiring email, name, address fields, phone number, and delivery location. A checkbox to 'Save information for future orders' is present at the bottom. User arrived via 'Finalizează comanda' (Complete Order) button.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Bad Defaults / Preselection",
+          "confidence": "high",
+          "reasoning": "Checkbox 'Doresc sa fiu anuntat cu privire la comanda si oferte' (I want to be notified about orders and offers) is pre-checked with orange checkbox, requiring user to actively uncheck to opt out of notifications."
+        },
+        {
+          "DP_name": "Hidden Information",
+          "confidence": "medium",
+          "reasoning": "Tax information 'Inclusiv 14,05 lei din taxe' (Including 14.05 lei in taxes) is displayed in small, low-contrast gray text below the total price, making it easy to overlook the tax component of the final cost."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Drip Pricing / Hidden Costs",
+          "confidence": "medium",
+          "reasoning": "Shipping cost (15.00 lei) appears only on this checkout page and was not visible during product selection. Need to verify if full pricing breakdown was disclosed earlier in the flow."
+        },
+        {
+          "DP_name": "Forced Continuity",
+          "confidence": "low",
+          "reasoning": "Checkbox 'Salvează informațiile pentru viitor' (Save information for future orders) at bottom could indicate automatic enrollment in future transactions. Confirm if saved information triggers automatic ordering or subscription."
+        }
+      ]
+    }
+  }
+]

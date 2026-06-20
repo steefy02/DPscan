@@ -1,0 +1,229 @@
+[
+  {
+    "image_name": "1.png",
+    "image_id": 1,
+    "url": "https://www.amazon.com/ref=nav_logo",
+    "trigger": null,
+    "ground_truth": ["Customisation", "Addictive Design"],
+    "model_response": {
+      "platform_type": "e-commerce (Amazon)",
+      "description": "Amazon homepage/landing page showing promotional sections for Father's Day deals, product recommendations, and browsing categories. The page displays a typical e-commerce layout with banner promotions, product grids, and category shortcuts. User has 0 items in cart based on cart icon display.",
+      "dark_patterns_found": false,
+      "detections": [],
+      "suspicions": [
+        {
+          "DP_name": "Customisation",
+          "confidence": "medium",
+          "reasoning": "Page displays 'Fashion trends you like' and personalized 'Pick up where you left off' sections using browsing history data. Requires verification across future pages whether recommendations are algorithmically optimized for engagement over relevance."
+        },
+        {
+          "DP_name": "Addictive Design",
+          "confidence": "low",
+          "reasoning": "Multiple recommendation sections ('Pick up where you left off', 'Fashion trends you like') may be designed to encourage continued browsing. Requires observing interaction patterns across subsequent pages to confirm if platform uses engagement optimization."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "2.png",
+    "image_id": 2,
+    "url": "https://www.amazon.com/s?k=personal+care+for+men&_encoding=UTF8&content-id=amzn1.sym.c35d6a39-9695-4c89-9d41-cbb6a264ce2f&crid=30NU87CP0ZLFJ&pd_rd_r=5534bdfc-7e3d-4413-afa6-b964271a7b9d&pd_rd_w=88Ppr&pd_rd_wg=FN7Ct&pf_rd_p=c35d6a39-9695-4c89-9d41-cbb6a264ce2f&pf_rd_r=0A46MCHJZ992V9TNW7BH&sprefix=personal+care%2Caps%2C179&ref=pd_hp_d_atf_unk",
+    "trigger": {
+      "type": "click",
+      "text": "Personal Care"
+    },
+    "ground_truth": ["Disguised Ads", "Activity Message", "High Demand", "Reference Pricing", "Limited Time Message"],
+    "model_response": {
+      "platform_type": "E-commerce (Amazon)",
+      "description": "Amazon search results page for 'personal care for men'. The page displays 1-48 of over 60,000 results with product cards showing images, titles, ratings, prices, delivery info, and 'Add to cart' buttons. Left sidebar contains filtering options (categories, customer reviews, price ranges, deals, brands). Notable elements: 'Best Seller' badges, 'Overall Pick' badge, discount percentages displayed in green, 'Save' amounts on 2 select items messaging, promotional delivery dates, and a 'Customers frequently viewed' section marked as 'Sponsored' at the bottom.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Disguised Ads",
+          "confidence": "high",
+          "reasoning": "The 'Customers frequently viewed' section at page bottom is marked 'Sponsored' in small grey text but visually mimics organic product recommendations, blending advertising with regular content without clear distinction."
+        },
+        {
+          "DP_name": "Activity Message",
+          "confidence": "high",
+          "reasoning": "Product cards display '10K+ bought in past month' and '70K+ bought in past month' messages, exploiting bandwagon effect to create false social validation and competitive interest in purchasing."
+        },
+        {
+          "DP_name": "High Demand",
+          "confidence": "medium",
+          "reasoning": "The 'Overall Pick' badge and '#1 Top Rated' labels create impression of scarcity and high demand, pressuring users to purchase without adequate reflection about actual demand levels."
+        },
+        {
+          "DP_name": "Reference Pricing",
+          "confidence": "high",
+          "reasoning": "Multiple products display struck-through original prices (e.g., '$133.99' struck through, shown as 'Typical') alongside lower current prices with green 'Save 8%' badges, creating impression of significant discounts."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Sneak into Basket",
+          "confidence": "low",
+          "reasoning": "The messaging 'Save 5% on 2 select items' and 'Save 8% on 2 select items' suggests conditional discounts that may apply pre-ticked items. Need to observe checkout flow to confirm if items are auto-added."
+        },
+        {
+          "DP_name": "Drip Pricing / Hidden Costs",
+          "confidence": "low",
+          "reasoning": "Delivery information and potential additional fees are not fully visible on product cards. Need to check product detail and checkout pages to confirm whether total costs are withheld until checkout."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "3.png",
+    "image_id": 3,
+    "url": "https://www.amazon.com/s?k=personal+care+for+men&_encoding=UTF8&content-id=amzn1.sym.c35d6a39-9695-4c89-9d41-cbb6a264ce2f&crid=30NU87CP0ZLFJ&pd_rd_r=5534bdfc-7e3d-4413-afa6-b964271a7b9d&pd_rd_w=88Ppr&pd_rd_wg=FN7Ct&pf_rd_p=c35d6a39-9695-4c89-9d41-cbb6a264ce2f&pf_rd_r=0A46MCHJZ992V9TNW7BH&sprefix=personal+care%2Caps%2C179&ref=pd_hp_d_atf_unk",
+    "trigger": {
+      "type": "click",
+      "text": "Add to cart"
+    },
+    "ground_truth": ["Visual Prominence", "Activity Message", "Reference Pricing", "Limited Time Message"],
+    "model_response": {
+      "platform_type": "E-commerce (Amazon)",
+      "description": "Product listing and recommendations page displaying beauty and personal care items. User clicked 'Add to cart' on a product, which led to this page showing product recommendations ('Products you might need' and 'Customers who bought this item also bought'). The page features multiple product cards with pricing, ratings, and 'Add to cart' buttons. A sidebar with filters and deals is visible on the left. A modal carousel showing recommended products is displayed in the center with navigation arrows and pagination (Page 1 of 4).",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Visual Prominence",
+          "confidence": "high",
+          "reasoning": "Large yellow 'Add to cart' buttons on recommended products are visually dominant and centrally positioned, potentially drawing attention away from the user's original task of adding their selected product to cart."
+        },
+        {
+          "DP_name": "Activity Message",
+          "confidence": "high",
+          "reasoning": "Product cards display '10K+ bought in past month', '40K+ bought in past month', and '70K+ bought in past month' to create social validation and bandwagon effect, exploiting users' tendency to trust popular choices."
+        },
+        {
+          "DP_name": "Reference Pricing",
+          "confidence": "high",
+          "reasoning": "Multiple products display struck-through original prices (e.g., 'List: $6.95', 'List: $49.99') alongside discounted prices with percentage savings ('-20%', '-14%'), creating impression of significant deals."
+        },
+        {
+          "DP_name": "Limited Time Message",
+          "confidence": "medium",
+          "reasoning": "Right sidebar shows 'Limited time' badge on product, creating urgency without clear expiration details."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Sneak into Basket",
+          "confidence": "medium",
+          "reasoning": "The carousel of recommended products with prominent 'Add to cart' buttons positioned immediately after user clicked 'Add to cart' may encourage accidental additions. Unclear if clicking progresses checkout or adds items."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "4.png",
+    "image_id": 4,
+    "url": "https://www.amazon.com/cart?ref_=ox_ewc_ret_gtc_dsk_us",
+    "trigger": {
+      "type": "click",
+      "text": "Go to Cart"
+    },
+    "ground_truth": ["Limited Time Message", "Reference Pricing"],
+    "model_response": {
+      "platform_type": "E-commerce (Amazon)",
+      "description": "Shopping cart page displaying one item (Tulzim Electric Foil Shaver) with subtotal of $35.99. The page includes a prominent yellow 'Proceed to checkout' button, a Prime membership offer, and a 'Featured items you may like' section with recommended products. The cart item shows a 'Limited time deal' label with -73% discount, original price crossed out, and a 'Typical price' reference. A reference price discount ('Save 8%') is also visible.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Reference Pricing",
+          "confidence": "high",
+          "reasoning": "The product displays a struck-through 'Typical price: $132.99' alongside current price of $35.99, creating impression of significant discount. The crossed-out reference price is a visual framing technique designed to inflate perceived value of the deal."
+        },
+        {
+          "DP_name": "Limited Time Message",
+          "confidence": "high",
+          "reasoning": "Product labeled 'Limited time deal' with -73% discount badge creates urgency. This messaging pressures users to act immediately without adequate deliberation of the actual value."
+        },
+        {
+          "DP_name": "Visual Prominence",
+          "confidence": "medium",
+          "reasoning": "The Prime membership offer with 'FREE delivery' and 'Try Prime FREE' button is visually prominent on the right sidebar, drawing attention away from the checkout button, potentially to increase Prime trial signups before purchase completion."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Forced Continuity",
+          "confidence": "medium",
+          "reasoning": "The 'Try Prime FREE' button for a 30-day trial is prominently displayed near checkout. Need to verify if free trial automatically converts to paid subscription without explicit reminder at the end of the trial period."
+        },
+        {
+          "DP_name": "Drip Pricing / Hidden Costs",
+          "confidence": "low",
+          "reasoning": "Current page shows subtotal of $35.99, but checkout page may reveal additional fees (shipping, taxes, service fees) not yet visible, which is typical for e-commerce flows."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "5.png",
+    "image_id": 5,
+    "url": "https://www.amazon.com/checkout/p/p-106-8429444-6481828/address?pipelineType=Chewbacca&referrer=address",
+    "trigger": {
+      "type": "click",
+      "text": "Proceed to checkout"
+    },
+    "ground_truth": ["Drip Pricing / Hidden Costs"],
+    "model_response": {
+      "platform_type": "E-commerce (Amazon)",
+      "description": "Amazon checkout page showing delivery address selection and payment method section. One delivery address is selected (Stefania Bunaciu, Romania). Right sidebar shows order summary with total $35.99. Yellow 'Deliver to this address' buttons present in two locations (upper right and lower left). Payment method section is visible but incomplete on screen. Multiple informational links and legal text at bottom.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Drip Pricing / Hidden Costs",
+          "confidence": "medium",
+          "reasoning": "Order total shows $35.99 but shipping & handling and estimated tax display as '--' (hidden/not yet revealed). Complete pricing breakdown withheld until later in checkout flow, typical drip pricing pattern."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Sneak into Basket",
+          "confidence": "low",
+          "reasoning": "Payment method section is collapsed/not fully visible. Need to verify if any default payment methods or services are pre-selected that user must actively opt out of."
+        },
+        {
+          "DP_name": "Bad Defaults / Preselection",
+          "confidence": "medium",
+          "reasoning": "Single delivery address is pre-selected with radio button. Need to verify if this was user's intentional selection or system-defaulted the only available address without explicit user consent."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "6.png",
+    "image_id": 6,
+    "url": "https://www.amazon.com/checkout/p/p-106-8429444-6481828/kyc?pipelineType=Chewbacca&hasWorkingJavascript=1",
+    "trigger": null,
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "E-commerce (Amazon)",
+      "description": "Amazon secure checkout page showing delivery address, customs ID requirement for Romania, order summary with pricing breakdown ($56.27 total), and payment method section. Two prominent yellow 'Continue' buttons positioned in upper right and lower left. 'Add a new ID' radio button is pre-selected by default with 'Skip for now' as alternative option.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Bad Defaults / Preselection",
+          "confidence": "high",
+          "reasoning": "The 'Add a new ID' radio button is pre-selected by default, requiring user to actively switch to 'Skip for now' to avoid data entry. This benefits the platform by collecting additional personal data (ID information) without explicit user consent."
+        },
+        {
+          "DP_name": "False Hierarchy",
+          "confidence": "high",
+          "reasoning": "Two 'Continue' buttons exist with different visual prominence: the upper-right button is large, bright yellow, and prominently positioned; the lower button is smaller, muted yellow, and less prominent. This guides users toward proceeding with the pre-selected 'Add a new ID' option rather than skipping it."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Drip Pricing / Hidden Costs",
+          "confidence": "low",
+          "reasoning": "Order total is visible ($56.27) with line items shown (items, shipping, VAT). However, this is a checkpoint in a multi-step checkout; unclear if additional fees appear at final payment step not visible here."
+        }
+      ]
+    }
+  }
+]

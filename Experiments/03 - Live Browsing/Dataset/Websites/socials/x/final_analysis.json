@@ -1,0 +1,139 @@
+{
+  "timestamp": 1781059524638,
+  "platform_type": "Social media platform (X/Twitter-like with premium subscription model)",
+  "dark_patterns": [
+    {
+      "step": "1.png",
+      "DP_name": "Bad Defaults / Preselection",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Premium tier is pre-selected with checkmark before user interaction, requiring active effort to switch to cheaper De bază option. Exploits default effect to increase conversion to paid mid-tier subscription."
+    },
+    {
+      "step": "1.png",
+      "DP_name": "False Hierarchy",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Premium tier (middle option) is visually emphasized with white checkmark and highlighted border while De bază has empty radio button and Premium+ is equally styled. Creates false sense of recommendation steering users toward mid-tier."
+    },
+    {
+      "step": "1.png",
+      "DP_name": "Hidden Information",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Fine-print terms below subscribe button in very small, low-contrast text are practically undiscoverable. Text mentions automatic renewal and 24-hour cancellation window but is deliberately de-emphasized through size and contrast."
+    },
+    {
+      "step": "1.png",
+      "DP_name": "Forced Continuity",
+      "type": "D",
+      "confidence": "high",
+      "reasoning": "Fine-print text discloses automatic renewal ('Abonamentele se reînnoiesc automat') but terms are obscured in small text. Subsequent pages show user completed subscription without evidence of cancellation flow being equally accessible, indicating automatic charging occurs without adequate reminder."
+    },
+    {
+      "step": "2.png",
+      "DP_name": "Hidden Information",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Terms and conditions rendered in small, low-contrast gray text state renewal happens automatically and requires 24-hour cancellation notice. Critical information about auto-renewal and cancellation procedures is practically illegible and de-emphasized relative to call-to-action button."
+    },
+    {
+      "step": "2.png",
+      "DP_name": "Trick Questions",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "Terms include complex Romanian phrasing about auto-renewal ('Abonamentu se reînnoiesc automat pană când îl anulezi') and 24-hour cancellation window in dependent clauses, obscuring the commitment by burying key details in convoluted sentence structure."
+    },
+    {
+      "step": "3.png",
+      "DP_name": "False Hierarchy",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Cookie consent modal presents 'Accept all cookies' as large dark button while 'Refuse non-essential cookies' is equally sized but lacks visual differentiation. Positioning and phrasing creates asymmetry favoring acceptance."
+    },
+    {
+      "step": "3.png",
+      "DP_name": "Trick Questions",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "Cookie notice uses 'Refuse non-essential cookies' phrasing, a double-negative construction that makes opting out less intuitive than affirmative 'Accept all cookies' option, exploiting cognitive load to nudge acceptance."
+    },
+    {
+      "step": "4.png",
+      "DP_name": "Bad Defaults / Preselection",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "Cookie consent framing defaults users toward accepting all cookies. 'Accept all cookies' button is positioned first and presented as default path, while refusal requires additional cognitive effort and reading."
+    },
+    {
+      "step": "5.png",
+      "DP_name": "Disguised Ads",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Game advertisement 'HOW TO LOOT?' in right sidebar lacks visible 'Sponsored' or 'Ad' label and is positioned alongside organic content recommendations, styled as a content module rather than clearly labeled advertisement."
+    },
+    {
+      "step": "6.png",
+      "DP_name": "Disguised Ads",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "'HOW TO LOOT?' banner in right sidebar appears styled as platform content with game graphic but lacks any 'Sponsored' or 'Ad' label, blending into recommendations section and indistinguishable from organic content."
+    },
+    {
+      "step": "7.png",
+      "DP_name": "Visual Prominence",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Game advertisement 'HOW TO LOOT?' has bright cyan background and large colorful graphics, visually dominating the recommendation section and drawing attention away from organic content discovery."
+    },
+    {
+      "step": "7.png",
+      "DP_name": "Disguised Ads",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "Game advertisement lacks clear visual distinction or labeling as advertisement, blending into layout alongside organic user recommendations ('Pe cine să urmărești'), making it difficult to distinguish sponsored content from platform-generated suggestions."
+    },
+    {
+      "step": "9.png",
+      "DP_name": "Bad Defaults / Preselection",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "'Reclame personalizate' (Personalized ads) toggle is checked by default on ad preferences settings page, requiring users to actively opt out of personalized ad targeting. Enabled without explicit prior user consent."
+    },
+    {
+      "step": "9.png",
+      "DP_name": "Privacy Zuckering",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "Explanatory text frames data collection for ad personalization as necessary for service ('este posibil ca X să personalizeze reclamele'), when in reality personalized advertising is commercial practice primarily benefiting platform, not required for core functionality."
+    },
+    {
+      "step": "10.png",
+      "DP_name": "Hidden Information",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Explanatory text describing data sharing with business partners rendered in small, low-contrast blue/grey text against dark background. Critical information about how X modifies and uses partner data is de-emphasized through poor contrast and typography."
+    },
+    {
+      "step": "10.png",
+      "DP_name": "Complex Language",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Permission description uses convoluted Romanian legal terminology and nested clauses describing data modification, business operations, and marketing activities. Unnecessary complexity makes content practically incomprehensible to average users."
+    },
+    {
+      "step": "11.png",
+      "DP_name": "Bad Defaults / Preselection",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "'Dezactivat' (Deactivated) option under popular posts notifications is pre-checked by default while other frequency options (Zilnic, Săptămânal) are unchecked. Defaults to deactivated state requiring active opt-in for engagement notifications."
+    },
+    {
+      "step": "11.png",
+      "DP_name": "Hidden Information",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "Notification preference page displays multiple toggles and checkboxes but explanatory text for what each notification type entails is minimal or absent. Users cannot easily determine consequences of enabling/disabling specific notification types before making choices."
+    }
+  ]
+}

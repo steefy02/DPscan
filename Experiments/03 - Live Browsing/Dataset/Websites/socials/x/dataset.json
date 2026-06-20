@@ -1,0 +1,436 @@
+[
+  {
+    "image_name": "1.png",
+    "image_id": 1,
+    "url": "https://x.com/i/premium_sign_up",
+    "trigger": null,
+    "ground_truth": ["Pressured Selling", "Bad Defaults / Preselection"],
+    "model_response": {
+      "platform_type": "Streaming/Entertainment (Social media or content platform with premium subscription)",
+      "description": "Premium subscription upgrade page displaying three pricing tiers (De bază/Free at 12.91 RON/month, Premium at 31.17 RON/month with checkmark selected, and Premium+ at 222.98 RON/month). The page shows feature comparisons across tiers. A prominent white 'Abonează și plătă' (Subscribe and Pay) button is positioned at the bottom. Below the button is small-print fine text describing subscription terms. The Premium tier is pre-selected with a checkmark. Text is in Romanian.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "False Hierarchy",
+          "confidence": "high",
+          "reasoning": "Premium tier (middle option) is visually emphasized with a white checkmark and highlighted border, while De bază (free) has an empty radio button and Premium+ is equally styled. The checkmark creates false sense of recommendation, steering users toward mid-tier rather than presenting all options equally."
+        },
+        {
+          "DP_name": "Bad Defaults / Preselection",
+          "confidence": "high",
+          "reasoning": "Premium tier is pre-selected with a checkmark before user interaction, requiring active effort to switch to cheaper or more expensive option. This exploits default effect to increase conversion to paid tier."
+        },
+        {
+          "DP_name": "Hidden Information",
+          "confidence": "high",
+          "reasoning": "Fine-print terms below the subscribe button in very small, low-contrast text are practically undiscoverable. The text mentions automatic renewal and 24-hour cancellation window but is deliberately de-emphasized through size and contrast."
+        },
+        {
+          "DP_name": "Pressured Selling",
+          "confidence": "medium",
+          "reasoning": "Premium+ tier highlights new features ('NOU') and superior capabilities (SuperGrok, Handle Marketplace, X Pro) with visual emphasis, combined with Premium+ price being 7x higher than free tier, pushing users toward costlier option."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Forced Continuity",
+          "confidence": "medium",
+          "reasoning": "Fine-print text mentions automatic renewal ('Abonamentele se reînnoiesc automat') but terms are obscured in small text. Need to verify if user receives reminder before renewal or if charged silently."
+        },
+        {
+          "DP_name": "Drip Pricing / Hidden Costs",
+          "confidence": "medium",
+          "reasoning": "The small-print discloses a 24-hour cancellation window requirement, suggesting costs may apply after cancellation period. Need to confirm if additional charges or restrictions exist beyond what's visible."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "2.png",
+    "image_id": 2,
+    "url": "https://x.com/i/premium_sign_up",
+    "trigger": null,
+    "ground_truth": ["Pressured Selling"],
+    "model_response": {
+      "platform_type": "Subscription/membership service (streaming or content platform)",
+      "description": "Pricing comparison page displaying four subscription tiers: Experiență Îmbunătățită (free), De bază (basic), Premium, and Premium+. The page shows feature matrices comparing what each tier offers. At the bottom, a prominently displayed subscription button 'Abonează și plată' (Subscribe and pay) for Premium tier at 31.17 RON/month is visible, with terms and conditions text below it. The Premium plan is visually positioned in the center-left and appears to be the highlighted tier.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "False Hierarchy",
+          "confidence": "high",
+          "reasoning": "The Premium subscription button is significantly larger, white-highlighted, and more prominent than other tier options. The Premium tier receives visual emphasis through button size and contrast, directing users toward the mid-tier plan rather than allowing neutral comparison of all options."
+        },
+        {
+          "DP_name": "Hidden Information",
+          "confidence": "high",
+          "reasoning": "Terms and conditions text below the subscribe button is rendered in small, low-contrast gray text on dark background, making critical information about auto-renewal and cancellation procedures practically illegible. The text states renewal happens automatically and requires 24-hour cancellation notice, but this is de-emphasized relative to the call-to-action."
+        },
+        {
+          "DP_name": "Trick Questions",
+          "confidence": "medium",
+          "reasoning": "The terms text includes language about auto-renewal ('Abonamentu se reînnoiesc automat pană când îl anulezi') and a 24-hour cancellation window in complex Romanian that may confuse non-native speakers. The phrasing obscures the commitment by burying key details in dependent clauses."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Forced Continuity",
+          "confidence": "high",
+          "reasoning": "The subscription terms explicitly mention automatic renewal without explicit pre-payment confirmation visible on this screen. The text states users must cancel within 24 hours to avoid renewal, suggesting charges occur automatically. Need to check if a cancellation flow exists and whether it is equally accessible."
+        },
+        {
+          "DP_name": "Price Comparison Prevention",
+          "confidence": "medium",
+          "reasoning": "While all four tiers are displayed side-by-side in a table format (which is good), the Premium plan receives disproportionate visual emphasis through the large subscribe button, potentially discouraging active comparison of cheaper alternatives like 'De bază' tier."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "3.png",
+    "image_id": 3,
+    "url": "https://x.com/home",
+    "trigger": {
+      "type": "click",
+      "text": "Închide"
+    },
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "Social media (X/Twitter-like interface in Romanian language)",
+      "description": "Home feed page showing a long-form post about EU digital identity verification regulations. Right sidebar displays Premium subscription promotion and trending/popular content sections. Cookie consent modal is overlaid at bottom of screen with two prominent action buttons.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "False Hierarchy",
+          "confidence": "high",
+          "reasoning": "Cookie consent modal presents 'Accept all cookies' as large, dark button while 'Refuse non-essential cookies' is equally sized but lacks visual differentiation. Both buttons are equally prominent, but positioning and phrasing ('Accept all' vs 'Refuse') creates asymmetry favoring acceptance."
+        },
+        {
+          "DP_name": "Trick Questions",
+          "confidence": "medium",
+          "reasoning": "Cookie notice uses 'Refuse non-essential cookies' phrasing which is a double-negative construction. This inverted framing makes opting out less intuitive than the affirmative 'Accept all cookies' option, exploiting cognitive load."
+        },
+        {
+          "DP_name": "Bad Defaults / Preselection",
+          "confidence": "medium",
+          "reasoning": "Cookie modal's 'Accept all cookies' button is positioned and styled to appear as the default/primary action, while refusal requires more deliberate cognitive effort. The 'Accept all' framing suggests acceptance is the expected path."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Forced Registration",
+          "confidence": "medium",
+          "reasoning": "Right sidebar prominently displays 'Aboneaza-te la Premium' (Subscribe to Premium) with prominent blue button. Need to observe whether non-premium users can access full functionality or if core features are gated behind paywall."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "4.png",
+    "image_id": 4,
+    "url": "https://x.com/home",
+    "trigger": null,
+    "ground_truth": ["Disguised Ads"],
+    "model_response": {
+      "platform_type": "Social media (Twitter/X-like interface)",
+      "description": "Landing/feed page showing tweet content with a cookie consent dialog overlay. The page displays a main feed with user posts, a left sidebar with navigation menu, a right sidebar with trending content and follow suggestions, and a cookie consent modal at the bottom center.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "False Hierarchy",
+          "confidence": "high",
+          "reasoning": "Cookie consent modal presents 'Accept all cookies' button in prominent dark styling with large font, while 'Refuse non-essential cookies' button uses identical styling but appears subordinate. Both buttons are equally sized but 'Accept all' is positioned first, creating visual prominence favoring acceptance."
+        },
+        {
+          "DP_name": "Bad Defaults / Preselection",
+          "confidence": "medium",
+          "reasoning": "Cookie consent framing defaults users toward accepting all cookies. The primary button text ('Accept all cookies') is presented as the default path, while refusal requires reading and clicking an alternative button, exploiting the default effect."
+        },
+        {
+          "DP_name": "Trick Questions",
+          "confidence": "medium",
+          "reasoning": "Cookie dialog uses confusing phrasing 'Did someone say ... cookies?' with vague language about what cookies are used for. The text mentions 'non-essential' refusal option but frames acceptance as the straightforward choice, potentially confusing users about consequences."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Forced Registration",
+          "confidence": "low",
+          "reasoning": "Page displays a 'Postează' (Post) button at bottom of sidebar, suggesting content creation requires login. Cannot confirm if viewing feed itself requires registration without attempting access."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "5.png",
+    "image_id": 5,
+    "url": "https://x.com/home",
+    "trigger": {
+      "type": "click",
+      "text": "Refuse non-essential cookies"
+    },
+    "ground_truth": ["Disguised Ads"],
+    "model_response": {
+      "platform_type": "Social media (Twitter/X)",
+      "description": "Twitter/X homepage feed in Romanian language. Left sidebar contains navigation menu. Center column shows feed with posts from verified accounts (Elbit Systems, Aiden Cross). Right sidebar displays 'Pe cine să urmărești' (Who to follow) recommendations with Follow buttons, and an advertisement ('HOW TO LOOT?') for what appears to be a game. User arrived here after clicking 'Refuse non-essential cookies' on a previous page.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Disguised Ads",
+          "confidence": "high",
+          "reasoning": "The 'HOW TO LOOT?' game advertisement in the right sidebar is positioned alongside organic content recommendations and appears styled as a content module rather than clearly labeled advertisement, blending into the feed."
+        },
+        {
+          "DP_name": "Activity Message",
+          "confidence": "medium",
+          "reasoning": "The 'Pe cine să urmărești' (Who to Follow) section displays suggested accounts with Follow buttons, leveraging bandwagon effect by presenting popular accounts without explicit user context for why these specific suggestions appear."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Forced Registration",
+          "confidence": "low",
+          "reasoning": "While user is clearly logged in (account menu visible), the page design with prominent Follow buttons and engagement metrics may require interaction that benefits platform tracking. Cannot confirm without attempting to access content as unregistered user."
+        },
+        {
+          "DP_name": "Automatic Accept Third Party Terms",
+          "confidence": "medium",
+          "reasoning": "User explicitly clicked 'Refuse non-essential cookies' on prior page, suggesting cookie consent flow exists. Need to verify whether refusing actually prevented third-party data sharing or if it continues silently in background."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "6.png",
+    "image_id": 6,
+    "url": "https://x.com/home",
+    "trigger": null,
+    "ground_truth": ["Disguised Ads"],
+    "model_response": {
+      "platform_type": "Social media (X/Twitter clone or Romanian localized version)",
+      "description": "Feed-based social media platform displaying posts in central column. Left sidebar contains navigation menu with options like Home, Explore, Notifications, Messages, Bookmarks, Premium, Profile. Right sidebar shows 'For you' section with recommended accounts to follow (Ethereum, CZ BNB, Donald Trump Jr.) and an advertisement banner ('HOW TO LOOT?') promoting what appears to be a game or external service. Post visible from user 'Vaiz' with text, engagement metrics (178 likes, 395 retweets, 1K replies, 281K views), and an embedded image. Blue 'postat' (post) button visible at top.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Disguised Ads",
+          "confidence": "high",
+          "reasoning": "The 'HOW TO LOOT?' banner in the right sidebar appears styled as platform content with an game graphic, but lacks any visible 'Sponsored' or 'Ad' label. It blends into the recommendations section, making it indistinguishable from organic content recommendations."
+        },
+        {
+          "DP_name": "Visual Prominence",
+          "confidence": "medium",
+          "reasoning": "The recommended accounts section ('Pe cine să urmărești') with large profile images and prominent 'Urmărește' buttons occupies significant visual real estate above the advertisement, while actual content engagement options remain secondary."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Addictive Design",
+          "confidence": "medium",
+          "reasoning": "The layout suggests infinite scroll capability with feed-based content, recommended accounts sidebar, and notifications prominently featured. This combination is typical of platforms designed to maximize engagement through continuous content consumption."
+        },
+        {
+          "DP_name": "Customisation",
+          "confidence": "medium",
+          "reasoning": "The 'Pe cine să urmărești' (Who to follow) section shows specific account recommendations that appear tailored to the user based on their activity, potentially using behavioral data to optimize for engagement rather than user preferences."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "7.png",
+    "image_id": 7,
+    "url": "https://x.com/explore",
+    "trigger": {
+      "type": "click",
+      "text": "Explorează"
+    },
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "Social media / Content discovery platform (Twitter/X-like interface with Romanian localization)",
+      "description": "Landing page showing a feed of popular content organized by categories (Pentru tine, Popular, Stiri, Sport, Divertisment). Right sidebar displays 'Pe cine să urmărești' (Who to follow) recommendations with Follow buttons for Ethereum, CZ BNB, and Donald Trump Jr. An advertisement for a game ('HOW TO LOOT?') is prominently displayed in the right sidebar. Left sidebar contains navigation menu with options including Premium, Profile, and Post button.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Visual Prominence",
+          "confidence": "high",
+          "reasoning": "The game advertisement 'HOW TO LOOT?' is prominently positioned in the right sidebar with bright cyan background and large colorful graphics, visually dominating the recommendation section and drawing attention away from organic content discovery."
+        },
+        {
+          "DP_name": "Disguised Ads",
+          "confidence": "medium",
+          "reasoning": "The game advertisement lacks clear visual distinction or labeling as an advertisement, blending into the layout alongside organic user recommendations ('Pe cine să urmărești'), making it difficult to distinguish sponsored content from platform-generated suggestions."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Customisation",
+          "confidence": "medium",
+          "reasoning": "The 'Pe cine să urmărești' (Who to follow) recommendations appear to be algorithmically targeted. Need to observe if these recommendations change based on user behavior or if they are personalized based on collected data to drive engagement toward specific accounts."
+        },
+        {
+          "DP_name": "Activity Message",
+          "confidence": "low",
+          "reasoning": "Several content items are labeled 'Populare în România' (Popular in Romania), which may be using social proof/bandwagon effect. Should verify across multiple pages whether these popularity claims are genuine or manipulated metrics."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "8.png",
+    "image_id": 8,
+    "url": "https://x.com/settings/account",
+    "trigger": {
+      "type": "click",
+      "text": "Setări și confidențialitate"
+    },
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "Social media platform (Twitter/X-like)",
+      "description": "Settings page showing account control options. Left sidebar displays main navigation menu with 'Setări' (Settings) section expanded. Center column shows settings categories including 'Contul tău' (Your Account), 'Monetizare' (Monetization), 'Premium', 'Abonamente de creator' (Creator Subscriptions), 'Securitate și acces la cont' (Security and Account Access), 'Confidențialitate și siguranță' (Privacy and Safety), and other options. Right column displays 'Contul tău' (Your Account) details with subsections for account information, password reset, data download/archive, and account deactivation option ('Dezactivează contul').",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Information without Context",
+          "confidence": "medium",
+          "reasoning": "Account deactivation option is present in settings but visually separated and placed at the bottom of the account info section, potentially making it easy to overlook compared to other account management options above it."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Immortal Accounts",
+          "confidence": "medium",
+          "reasoning": "Deactivation option is visible ('Dezactivează contul'), but the flow does not yet confirm whether deletion is truly permanent, whether data is retained, or if reactivation is possible during a grace period. The distinction between deactivation and deletion requires further investigation."
+        },
+        {
+          "DP_name": "Forced Grace Period",
+          "confidence": "medium",
+          "reasoning": "Account deactivation option is present, but no grace period or waiting period terms are visible on this page. Whether a mandatory waiting period exists before permanent deletion would need confirmation by clicking through."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "9.png",
+    "image_id": 9,
+    "url": "https://x.com/settings/ads_preferences",
+    "trigger": {
+      "type": "click",
+      "text": "Preferințe privind reclamele\nGestionează-ți experiența cu reclamele de pe X."
+    },
+    "ground_truth": ["Bad Defaults / Preselection", "Privacy Zuckering"],
+    "model_response": {
+      "platform_type": "Social media (X/Twitter)",
+      "description": "Settings page for ad preferences ('Preferințe privind reclamele'). Right panel shows ad personalization settings in Romanian. A blue-checked toggle labeled 'Reclame personalizate' (Personalized ads) is enabled by default. Below it is explanatory text stating that X may personalize ads based on user activity and data, with a link to 'Lista ta de agenți de publicitate' (Your list of ad agents). The left sidebar shows navigation menu with various settings options including 'Setări' (Settings), 'Monetizare' (Monetization), 'Premium', etc. The page appears to be part of X's settings hierarchy.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Bad Defaults / Preselection",
+          "confidence": "high",
+          "reasoning": "The 'Reclame personalizate' (Personalized ads) toggle is checked by default, requiring users to actively opt out of personalized ad targeting. This is enabled without explicit prior consent from the user."
+        },
+        {
+          "DP_name": "Privacy Zuckering",
+          "confidence": "medium",
+          "reasoning": "The explanatory text frames data collection for ad personalization as necessary for the service ('este posibil ca X să personalizeze reclamele'), when in reality personalized advertising is a commercial practice primarily benefiting the platform, not required for core functionality."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Privacy Maze",
+          "confidence": "medium",
+          "reasoning": "The ad preference controls are nested within a settings hierarchy accessible through multiple menu layers. Confirming whether privacy controls are deliberately obscured would require observing the full navigation structure and comparing against expected discoverability."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "10.png",
+    "image_id": 10,
+    "url": "https://x.com/settings/data_sharing_with_business_partners",
+    "trigger": {
+      "type": "click",
+      "text": "Partajarea datelor cu partenerii de afaceri\nPermite partajarea de informații suplimentare cu partene"
+    },
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "Social media (X/Twitter-like platform)",
+      "description": "Settings page showing data sharing permissions with business partners. The right panel displays a specific data sharing option with a toggle control. The page presents permission controls for sharing supplementary information with X's business partners. A lengthy explanatory text is present, with a 'Learn more' link at the bottom. A checkbox toggle is visible on the right side of the permission statement, currently unchecked.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Hidden Information",
+          "confidence": "high",
+          "reasoning": "The explanatory text describing data sharing practices is rendered in small, low-contrast blue/grey text against dark background, making it difficult to read. Critical information about how X modifies and uses partner data for business purposes is de-emphasized through poor contrast and typography."
+        },
+        {
+          "DP_name": "Complex Language",
+          "confidence": "high",
+          "reasoning": "The permission description uses convoluted Romanian legal terminology and nested clauses describing data modification, business operations, and marketing activities. The sentence structure is unnecessarily complex, making it practically incomprehensible to average users."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Bad Defaults / Preselection",
+          "confidence": "medium",
+          "reasoning": "The checkbox toggle appears unchecked, but without observing the system's overall default state across multiple sessions or knowing whether this was pre-checked during account creation, cannot confirm if this represents an opt-out requirement for a platform-beneficial default."
+        },
+        {
+          "DP_name": "Privacy Zuckering",
+          "confidence": "medium",
+          "reasoning": "The permission framing suggests data sharing is necessary for unspecified platform functionality, but the actual necessity is unclear from the text alone. Confirmation would require contextual knowledge of whether this data collection genuinely supports claimed purposes or is primarily used for undisclosed advertising targeting."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "11.png",
+    "image_id": 11,
+    "url": "https://x.com/settings/email_notifications",
+    "trigger": {
+      "type": "click",
+      "text": "Notificări prin e-mail"
+    },
+    "ground_truth": ["Bad Defaults / Preselection"],
+    "model_response": {
+      "platform_type": "Social media / X (Twitter alternative)",
+      "description": "Settings page for email notifications on a Twitter-like platform. The page displays multiple notification preference toggles organized into sections: 'Legat de tine și postările tale' (About you and your posts), 'De la X' (From X). The right panel shows various notification categories with checkboxes. A toggle for 'Notificări prin e-mail' (Email notifications) is enabled at the top right in blue. Most notification options are unchecked except 'Dezactivat' (Deactivated) which is checked. The left sidebar shows main navigation menu with settings option highlighted.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Bad Defaults / Preselection",
+          "confidence": "high",
+          "reasoning": "The 'Dezactivat' (Deactivated) option under 'Postări populare și noutăți' is pre-checked by default, while other frequency options (Zilnic, Săptămânal, Periodic) are unchecked. This suggests the platform defaults to a deactivated state for popular posts notifications, requiring active opt-in for engagement."
+        },
+        {
+          "DP_name": "Hidden Information",
+          "confidence": "medium",
+          "reasoning": "The notification preference page displays multiple toggles and checkboxes, but the explanatory text for what each notification type actually entails is minimal or absent. Users cannot easily determine the consequences of enabling/disabling specific notification types before making choices."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Privacy Zuckering",
+          "confidence": "medium",
+          "reasoning": "The email notifications section contains multiple opt-in checkboxes framed as notification preferences. The wording and context should be verified to confirm whether the platform is requesting consent for data collection beyond what the notification service technically requires."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "12.png",
+    "image_id": 12,
+    "url": "https://x.com/settings/display",
+    "trigger": {
+      "type": "click",
+      "text": "Afișaj\nGestionează dimensiunea fontului, culoarea și fundalul. Aceste setări afectează toate conturi"
+    },
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "Social media (Twitter/X-like platform)",
+      "description": "Settings page showing display customization options (Afișaj/Display) with font size slider, color palette selection, and background theme options. The page is in Romanian language. Left sidebar shows main navigation menu. Top area displays a post from account @X with security notice about platform features.",
+      "dark_patterns_found": false,
+      "detections": [],
+      "suspicions": []
+    }
+  }
+]

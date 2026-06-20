@@ -1,0 +1,124 @@
+[
+  {
+    "image_name": "1.png",
+    "image_id": 1,
+    "url": "https://www.ibm.com/us-en",
+    "trigger": null,
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "Corporate B2B website (IBM)",
+      "description": "Landing page with hero section promoting AI/IT infrastructure content, navigation menu, featured news articles on right sidebar, and a cookie consent banner at bottom with three distinct options: 'Accept all', 'Required only', and links to cookie preferences and privacy statement.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "False Hierarchy",
+          "confidence": "high",
+          "reasoning": "The 'Accept all' button is prominently displayed in bright blue with full width, while 'Required only' button below it uses identical styling and width, but 'Accept all' receives visual priority through superior placement. However, the 'Required only' option is presented with equal visual weight, making this a moderate case of false hierarchy rather than strong."
+        },
+        {
+          "DP_name": "Bad Defaults / Preselection",
+          "confidence": "medium",
+          "reasoning": "Cookie banner presents 'Accept all' as the primary call-to-action with prominent blue button placement before 'Required only' option, nudging users toward accepting non-essential cookies without explicit preselection."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Privacy Maze",
+          "confidence": "medium",
+          "reasoning": "Cookie preferences and privacy statement are accessible only through hyperlinks in fine print text at bottom of banner. Determining whether privacy controls are buried deep in settings requires navigating to those pages."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "2.png",
+    "image_id": 2,
+    "url": "https://www.ibm.com/us-en",
+    "trigger": {
+      "type": "click",
+      "text": "Required only"
+    },
+    "ground_truth": ["Nagging"],
+    "model_response": {
+      "platform_type": "Business/Enterprise Software Website (IBM)",
+      "description": "Landing page displaying recommended content cards (Free trial offer for IBM Bob with 40 Bobcoins, News article, Report, and Insight). A live chat widget is visible in the bottom right with message 'Hello! How can we help you?' There is also an X close button visible in the top right of the chat. The page shows enterprise technology positioning with recognition badges.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Nagging",
+          "confidence": "medium",
+          "reasoning": "Live chat widget appears unsolicited and interrupts content viewing with a greeting message. The chat widget is prominently displayed in the bottom right corner with no clear indication it was user-initiated, creating an intrusive interruption."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Forced Continuity",
+          "confidence": "medium",
+          "reasoning": "Free trial card for IBM Bob offers '40 Bobcoins for 30 days' with no visible information about what happens after trial expiration. Requires investigation of trial sign-up flow to confirm automatic charging or renewal."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "3.png",
+    "image_id": 3,
+    "url": "https://www.ibm.com/thought-leadership/institute-business-value/c-suite-study/cxo?lnk=hpls1us",
+    "trigger": {
+      "type": "click",
+      "text": "Scroll to the top of the page"
+    },
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "Business/Corporate Website - IBM Institute for Business Value",
+      "description": "Footer section of a corporate website showing 'Connect with us' section with email signup and LinkedIn connection options, followed by footer navigation with links to About IBM, Industry categories, and Engagement channels. A 'Subscribe' button is prominently displayed in the top-right corner of the page header in bright blue.",
+      "dark_patterns_found": false,
+      "detections": [],
+      "suspicions": [
+        {
+          "DP_name": "Forced Registration",
+          "confidence": "low",
+          "reasoning": "The 'Sign up now' link for email insights may gate content behind registration, but insufficient evidence from single page to confirm whether registration is actually required to access featured content or merely optional for email delivery."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "4.png",
+    "image_id": 4,
+    "url": "https://www.ibm.com/thought-leadership/institute-business-value/en-us/partners",
+    "trigger": {
+      "type": "click",
+      "text": "Partners"
+    },
+    "ground_truth": ["Visual Prominence"],
+    "model_response": {
+      "platform_type": "Business/Research Institute Website (IBM Institute for Business Value)",
+      "description": "Landing page for 'IBV + partners' section. Page displays IBM IBV partnership content with promotional messaging about thought leadership. Key elements: top navigation bar with Featured/Technologies/Industries/Roles-Functions/More dropdowns, prominent blue 'Subscribe' button (top right), dismissible banner stating 'IBM IBV #1 in thought leadership for the third year in a row' with 'See why' link, main heading 'IBV + partners', decorative abstract illustration, descriptive text about co-published studies, and a blue 'Subscribe for more insights from IBM IBV' call-to-action button at bottom left.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "False Hierarchy",
+          "confidence": "high",
+          "reasoning": "Two subscription CTAs present on page: prominent blue button top-right ('Subscribe') and identical blue button bottom-left. Both are equally styled, but top-right placement gives superior visual prominence and creates friction for users seeking partnership content without subscribing. The subscription prompt is not aligned with user's stated goal (viewing partners information)."
+        },
+        {
+          "DP_name": "Visual Prominence",
+          "confidence": "high",
+          "reasoning": "Large blue 'Subscribe' button (top-right, approximately 150px wide) dominates the navigation bar, visually competing with content navigation elements. This placement prioritizes subscription over content navigation, drawing attention away from the user's likely goal of exploring partnership information."
+        },
+        {
+          "DP_name": "Pressured Selling",
+          "confidence": "medium",
+          "reasoning": "Multiple subscription calls-to-action (top and bottom of page) create cumulative pressure to subscribe before engaging with partnership content. The pattern suggests platform prioritizes subscription acquisition over content accessibility, despite no clear necessity for subscription to view the requested partners section."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Forced Registration",
+          "confidence": "medium",
+          "reasoning": "Multiple prominent 'Subscribe' CTAs suggest potential registration gate for content access. If the partners section requires subscription before viewing detailed partnership information, this would constitute forced registration. Requires navigation to actual partnership content to confirm."
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,309 @@
+[
+  {
+    "image_name": "1.png",
+    "image_id": 1,
+    "url": "https://www.temu.com/ul/kuiper/un2.html?_p_rfs=1&subj=un-search-web&_p_jump_id=960&_x_vst_scene=adg&search_key=Temu&_x_ads_channel=google&_x_ads_sub_channel=search&adg_ctx=m-7b0028eb~f-5f77e24a&_x_ads_account=7988524191&_x_ads_set=21910537587&_x_ads_id=170113498226&_x_ads_creative_id=721718081971&_x_ns_source=g&_x_ns_gclid=CjwKCAjw857RBhAgEiwAI-1yKOL-ou63OK00czYXlrt4b_BDTOKpNoIUh31lFc8pzUfKNrBJK0ND2RoCAu8QAvD_BwE&_x_ns_placement=&_x_ns_match_type=e&_x_ns_ad_position=&_x_ns_product_id=&_x_ns_target=&_x_ns_devicemodel=&_x_ns_wbraid=CkAKCAjw0JnRBhAXEjAAoR0zOwdJO7g27te_zXYxvdNLB4B0Lfdsvza5-y52xiOZ_jRB1m9iY8O64kLf5WIaAmLZ&_x_ns_gbraid=0AAAAAo4mICEEVs-MCklGroG99YRteJWiQ&_x_ns_keyword=temu&_x_ns_targetid=kwd-4583699489&_x_ns_extensionid=&gad_source=1&gad_campaignid=21910537587&gbraid=0AAAAAo4mICEEVs-MCklGroG99YRteJWiQ",
+    "trigger": {
+      "type": "click",
+      "text": "Temu.com Official Site - Free Shipping Today - All Categories\nTemu\nhttps://www.temu.com"
+    },
+    "ground_truth": ["Activity Message"],
+    "model_response": {
+      "platform_type": "E-commerce marketplace",
+      "description": "Landing/home page of Temu, a discount e-commerce platform. The page displays a grid of best-selling products with prices in Lei (Romanian currency), star ratings, and review counts. Header includes promotional banners for free shipping, minimum order value, and app download incentive. Navigation includes search, account, orders, and support. Each product has an add-to-cart button.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Activity Message",
+          "confidence": "high",
+          "reasoning": "Star ratings and review counts (e.g., '168,119' reviews, '152,141' reviews) are prominently displayed beneath each product. These exploit the bandwagon effect by creating false impressions of popularity and social validation, pressuring users to purchase based on perceived consensus rather than objective product quality."
+        },
+        {
+          "DP_name": "Visual Prominence",
+          "confidence": "high",
+          "reasoning": "The 'Join Now' button for seller recruitment (top-right, bright orange) is given disproportionate visual weight through size, color contrast, and positioning. It is more visually prominent than core user functionality like 'Orders & Account' or 'Support', directing attention away from the user's actual shopping goals toward platform monetization."
+        },
+        {
+          "DP_name": "False Hierarchy",
+          "confidence": "medium",
+          "reasoning": "The 'Get the Temu App' banner and 'Start Selling to Millions of Buyers' call-to-action are positioned equally with or above core product information in the header, suggesting they are equally important to the user's primary goal (shopping), when in reality they serve the platform's interests."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Drip Pricing / Hidden Costs",
+          "confidence": "medium",
+          "reasoning": "Prices are displayed in Lei with no visible breakdown of costs (shipping, taxes, fees). The header mentions 'Minimum Order Value 45Lei' suggesting hidden charges may be revealed later in checkout. Need to observe checkout flow to confirm hidden costs are withheld until late stages."
+        },
+        {
+          "DP_name": "Reference Pricing",
+          "confidence": "low",
+          "reasoning": "No struck-through or reference prices are currently visible on the product cards shown. However, Temu is known for this pattern. Need to observe product detail pages to confirm whether inflated reference prices are used to create false discount impressions."
+        },
+        {
+          "DP_name": "Sneak into Basket",
+          "confidence": "low",
+          "reasoning": "Each product has an add-to-cart button, but no information is visible about whether additional items or hidden charges may be injected during the checkout process. Need to observe the checkout flow to confirm or refute this pattern."
+        },
+        {
+          "DP_name": "Forced Continuity",
+          "confidence": "low",
+          "reasoning": "The prominent 'Get the Temu App' banner may indicate app-based subscription or auto-renewal mechanics. Need to observe account settings or app flow to determine if automatic billing occurs after free trials."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "2.png",
+    "image_id": 2,
+    "url": "https://www.temu.com/ul/kuiper/un2.html?_p_rfs=1&subj=un-search-web&_p_jump_id=960&_x_vst_scene=adg&search_key=Temu&_x_ads_channel=google&_x_ads_sub_channel=search&adg_ctx=m-7b0028eb~f-5f77e24a&_x_ads_account=7988524191&_x_ads_set=21910537587&_x_ads_id=170113498226&_x_ads_creative_id=721718081971&_x_ns_source=g&_x_ns_gclid=CjwKCAjw857RBhAgEiwAI-1yKOL-ou63OK00czYXlrt4b_BDTOKpNoIUh31lFc8pzUfKNrBJK0ND2RoCAu8QAvD_BwE&_x_ns_placement=&_x_ns_match_type=e&_x_ns_ad_position=&_x_ns_product_id=&_x_ns_target=&_x_ns_devicemodel=&_x_ns_wbraid=CkAKCAjw0JnRBhAXEjAAoR0zOwdJO7g27te_zXYxvdNLB4B0Lfdsvza5-y52xiOZ_jRB1m9iY8O64kLf5WIaAmLZ&_x_ns_gbraid=0AAAAAo4mICEEVs-MCklGroG99YRteJWiQ&_x_ns_keyword=temu&_x_ns_targetid=kwd-4583699489&_x_ns_extensionid=&gad_source=1&gad_campaignid=21910537587&gbraid=0AAAAAo4mICEEVs-MCklGroG99YRteJWiQ",
+    "trigger": null,
+    "ground_truth": ["Customisation",  "Activity Message"],
+    "model_response": {
+      "platform_type": "E-commerce marketplace (Temu)",
+      "description": "Landing page showing product grid with user account menu open on the right. The page displays multiple products with prices in Lei (Romanian currency), star ratings, and review counts. An account dropdown menu is visible showing user profile options including orders, reviews, coupons, account security, and other settings. At the top, promotional banners highlight free shipping, minimum order value, and app download incentives.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Visual Prominence",
+          "confidence": "high",
+          "reasoning": "The 'Join Now' call-to-action button in the top-right banner is prominently displayed in bright orange with a large size and high contrast, drawing attention away from core shopping functionality. This seller recruitment messaging is visually dominant on the homepage, competing for attention with product content."
+        },
+        {
+          "DP_name": "Activity Message",
+          "confidence": "medium",
+          "reasoning": "Each product displays star ratings and review counts (e.g., '168.119', '152.141') in prominent positioning below product images, exploiting the bandwagon effect by suggesting high social validation and competitive interest in products."
+        },
+        {
+          "DP_name": "Pressured Selling",
+          "confidence": "medium",
+          "reasoning": "The 'Inspired by recent views' section personalizes product recommendations based on browsing history, coupled with add-to-cart buttons positioned prominently next to each item, leveraging default behavior to encourage impulse purchases without explicit user action."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Forced Continuity",
+          "confidence": "medium",
+          "reasoning": "The 'Get the Temu App' banner at the top suggests potential subscription or auto-renewal features tied to app usage. Need to verify whether account settings contain opt-out mechanisms for automatic billing or whether trials auto-convert to paid accounts without explicit warning."
+        },
+        {
+          "DP_name": "Drip Pricing / Hidden Costs",
+          "confidence": "medium",
+          "reasoning": "Products display base prices (e.g., '10.71Lei', '12.45Lei'), but the top banner states 'Minimum Order Value 45Lei' with 'May apply' qualifier, suggesting additional charges or minimum thresholds appear later in checkout. Verification needed during purchase flow."
+        },
+        {
+          "DP_name": "Reduced Friction",
+          "confidence": "low",
+          "reasoning": "The account menu shows numerous user-centric options (orders, reviews, coupons, security) alongside platform-benefiting options (app promotion, seller recruitment). Need to observe whether checkout and account deletion flows show friction asymmetry across the full journey."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "3.png",
+    "image_id": 3,
+    "url": "https://www.temu.com/ro-en/bgp_user_profile.html?_x_vst_scene=adg&_x_ads_channel=google&_x_ads_sub_channel=search&_x_ads_account=7988524191&_x_ads_set=21910537587&_x_ads_id=170113498226&_x_ads_creative_id=721718081971&_x_ns_source=g&_x_ns_gclid=CjwKCAjw857RBhAgEiwAI-1yKOL-ou63OK00czYXlrt4b_BDTOKpNoIUh31lFc8pzUfKNrBJK0ND2RoCAu8QAvD_BwE&_x_ns_placement=&_x_ns_match_type=e&_x_ns_ad_position=&_x_ns_product_id=&_x_ns_target=&_x_ns_devicemodel=&_x_ns_wbraid=CkAKCAjw0JnRBhAXEjAAoR0zOwdJO7g27te_zXYxvdNLB4B0Lfdsvza5-y52xiOZ_jRB1m9iY8O64kLf5WIaAmLZ&_x_ns_gbraid=0AAAAAo4mICEEVs-MCklGroG99YRteJWiQ&_x_ns_keyword=temu&_x_ns_targetid=kwd-4583699489&_x_ns_extensionid=&_x_sessn_id=eeguv1ujju&refer_page_name=bgp_user_profile&refer_page_id=10027_1781035885152_1hglveyi6w&refer_page_sn=10027",
+    "trigger": {
+      "type": "click",
+      "text": "Your profile\nYour profile"
+    },
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "E-commerce marketplace",
+      "description": "User profile/account page for Temu (a Chinese e-commerce platform). The page displays user account information (Stefania Bunaciu profile with 0 reviews and 0 helpfuls), a left sidebar with account management options (orders, reviews, profile, coupons, credit balance, followed stores, browsing history, addresses, country/language, payment methods, account security, permissions, notifications), and a main content area showing an empty review section with a call-to-action button 'Go to your reviews'. A security assurance message is displayed in green text stating 'Your information and privacy will be kept secure and uncompromised.'",
+      "dark_patterns_found": false,
+      "detections": [],
+      "suspicions": [
+        {
+          "DP_name": "Immortal Accounts",
+          "confidence": "medium",
+          "reasoning": "Account deletion or permanent account closure option is not visible in the extensive left sidebar menu despite the presence of 'Account security' and 'Permissions' options. This warrants investigation of account settings to confirm whether deletion is possible or deliberately absent."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "4.png",
+    "image_id": 4,
+    "url": "https://www.temu.com/bgp_account_security.html?_x_vst_scene=adg&_x_ads_channel=google&_x_ads_sub_channel=search&_x_ads_account=7988524191&_x_ads_set=21910537587&_x_ads_id=170113498226&_x_ads_creative_id=721718081971&_x_ns_source=g&_x_ns_gclid=CjwKCAjw857RBhAgEiwAI-1yKOL-ou63OK00czYXlrt4b_BDTOKpNoIUh31lFc8pzUfKNrBJK0ND2RoCAu8QAvD_BwE&_x_ns_placement=&_x_ns_match_type=e&_x_ns_ad_position=&_x_ns_product_id=&_x_ns_target=&_x_ns_devicemodel=&_x_ns_wbraid=CkAKCAjw0JnRBhAXEjAAoR0zOwdJO7g27te_zXYxvdNLB4B0Lfdsvza5-y52xiOZ_jRB1m9iY8O64kLf5WIaAmLZ&_x_ns_gbraid=0AAAAAo4mICEEVs-MCklGroG99YRteJWiQ&_x_ns_keyword=temu&_x_ns_targetid=kwd-4583699489&_x_ns_extensionid=&_x_sessn_id=eeguv1ujju&refer_page_name=bgp_user_profile&refer_page_id=10027_1781035889622_h3kwg9oupu&refer_page_sn=10027",
+    "trigger": {
+      "type": "click",
+      "text": "Account security"
+    },
+    "ground_truth": ["Visual Prominence"],
+    "model_response": {
+      "platform_type": "E-commerce marketplace",
+      "description": "Account security settings page for Temu (Chinese e-commerce platform). Left sidebar shows navigation menu with account-related options. Main content area displays security features including account protection status, phone number, email, password, two-factor authentication, and third-party account linking options. At bottom is a 'Delete your Temu account' link. Each security setting has action buttons (Add, Edit, Turn on, Link) in orange. Third-party accounts section shows Google (Linked), Facebook (Link option), and Apple (Link option).",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Visual Prominence",
+          "confidence": "high",
+          "reasoning": "Third-party account linking section (Google, Facebook, Apple) with prominent 'Link' buttons is positioned prominently above account deletion option. This pushes data-sharing integration into higher visual prominence than account control, steering users toward linking third-party accounts."
+        },
+        {
+          "DP_name": "Information without Context",
+          "confidence": "medium",
+          "reasoning": "Two-factor authentication marked as 'Off' with brief description 'Protect your account by adding an extra layer of security' but lacks explanation of what happens when enabled, potential disruption to login, or recovery procedures if authentication method is lost."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Immortal Accounts",
+          "confidence": "medium",
+          "reasoning": "Account deletion option appears at bottom of page as small text link 'Delete your Temu account' rather than prominent button. Need to verify if deletion is truly available and whether the process requires contacting support or if account is merely 'deactivated' with data retained."
+        },
+        {
+          "DP_name": "Automatic Accept Third Party Terms",
+          "confidence": "medium",
+          "reasoning": "Third-party account linking section shows Google already 'Linked' by default. Need to verify whether user explicitly consented to this linking or whether it was auto-connected, and whether data sharing with third parties occurs by default without explicit opt-in."
+        },
+        {
+          "DP_name": "Privacy Zuckering",
+          "confidence": "low",
+          "reasoning": "Prominent third-party linking options (Google, Facebook, Apple) with minimal context about what data is shared or how it is used. Needs verification across other pages to confirm whether data sharing scope exceeds what is necessary for the service."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "5.png",
+    "image_id": 5,
+    "url": "https://www.temu.com/bgp_close_account.html?_x_vst_scene=adg&_x_ads_channel=google&_x_ads_sub_channel=search&_x_ads_account=7988524191&_x_ads_set=21910537587&_x_ads_id=170113498226&_x_ads_creative_id=721718081971&_x_ns_source=g&_x_ns_gclid=CjwKCAjw857RBhAgEiwAI-1yKOL-ou63OK00czYXlrt4b_BDTOKpNoIUh31lFc8pzUfKNrBJK0ND2RoCAu8QAvD_BwE&_x_ns_placement=&_x_ns_match_type=e&_x_ns_ad_position=&_x_ns_product_id=&_x_ns_target=&_x_ns_devicemodel=&_x_ns_wbraid=CkAKCAjw0JnRBhAXEjAAoR0zOwdJO7g27te_zXYxvdNLB4B0Lfdsvza5-y52xiOZ_jRB1m9iY8O64kLf5WIaAmLZ&_x_ns_gbraid=0AAAAAo4mICEEVs-MCklGroG99YRteJWiQ&_x_ns_keyword=temu&_x_ns_targetid=kwd-4583699489&_x_ns_extensionid=&_x_sessn_id=eeguv1ujju&refer_page_name=bgp_account_security&refer_page_id=10021_1781035912170_sm27kz8fqd&refer_page_sn=10021",
+    "trigger": {
+      "type": "click",
+      "text": "Delete your Temu account"
+    },
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "E-commerce marketplace (Temu)",
+      "description": "Account deletion confirmation page within the Account Security settings. The page presents account deletion warnings and requires user confirmation via checkbox and button. The page includes multiple persuasive elements discouraging deletion through warnings about data loss, unused credits, and service unavailability, with three warning points highlighted in orange text.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Persuasive Language",
+          "confidence": "high",
+          "reasoning": "Three key warning points are highlighted in orange and use emotionally charged language ('will no longer be able', 'will not have access', 'will not be available anymore') to discourage account deletion rather than providing neutral information about the consequences."
+        },
+        {
+          "DP_name": "Information without Context",
+          "confidence": "medium",
+          "reasoning": "The warning about losing access to incomplete/post-sale orders and ongoing processes is presented without clarity on what constitutes an 'ongoing process' or how long such processes typically last, making it difficult to assess actual risk."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Forced Grace Period",
+          "confidence": "medium",
+          "reasoning": "The page warns of permanent deletion but does not specify whether a mandatory waiting period exists before deletion takes effect. This information gap suggests the grace period details may be disclosed only after confirmation."
+        },
+        {
+          "DP_name": "Roach Motel",
+          "confidence": "medium",
+          "reasoning": "The page emphasizes difficulty in reversing deletion (permanent, irreversible consequences) and multiple barriers (warnings, confirmations, asset usage requirements). Need to verify whether the actual deletion process is equally straightforward or introduces additional friction."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "6.png",
+    "image_id": 6,
+    "url": "https://www.temu.com/bgp_close_account.html?_x_vst_scene=adg&_x_ads_channel=google&_x_ads_sub_channel=search&_x_ads_account=7988524191&_x_ads_set=21910537587&_x_ads_id=170113498226&_x_ads_creative_id=721718081971&_x_ns_source=g&_x_ns_gclid=CjwKCAjw857RBhAgEiwAI-1yKOL-ou63OK00czYXlrt4b_BDTOKpNoIUh31lFc8pzUfKNrBJK0ND2RoCAu8QAvD_BwE&_x_ns_placement=&_x_ns_match_type=e&_x_ns_ad_position=&_x_ns_product_id=&_x_ns_target=&_x_ns_devicemodel=&_x_ns_wbraid=CkAKCAjw0JnRBhAXEjAAoR0zOwdJO7g27te_zXYxvdNLB4B0Lfdsvza5-y52xiOZ_jRB1m9iY8O64kLf5WIaAmLZ&_x_ns_gbraid=0AAAAAo4mICEEVs-MCklGroG99YRteJWiQ&_x_ns_keyword=temu&_x_ns_targetid=kwd-4583699489&_x_ns_extensionid=&_x_sessn_id=eeguv1ujju&refer_page_name=bgp_account_security&refer_page_id=10021_1781035912170_sm27kz8fqd&refer_page_sn=10021",
+    "trigger": {
+      "type": "click",
+      "text": "Continue"
+    },
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "E-commerce (Temu - online marketplace)",
+      "description": "Account deletion flow showing a modal dialog asking users to select a reason for deleting their account. The modal is overlaid on an account settings page (visible left sidebar with options like 'Browsing history', 'Addresses', 'Account security', etc.). The dialog contains 9 radio button options for reasons, with an orange 'Continue' button at the bottom and an X close button in the top right corner.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Persuasive Language",
+          "confidence": "high",
+          "reasoning": "The option 'I don't want to provide a reason' is presented as a choice equal to others, but its wording subtly frames refusing to explain as a potentially negative action, nudging users toward selecting one of the predefined reasons instead of declining."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Forced Continuity",
+          "confidence": "medium",
+          "reasoning": "The flow requires selecting a reason before proceeding to delete the account. This interrogation step may be followed by additional barriers or confirmation screens designed to delay or obstruct the deletion process."
+        },
+        {
+          "DP_name": "Immortal Accounts",
+          "confidence": "medium",
+          "reasoning": "The presence of an account deletion flow is visible, but the final outcome is unknown. Later pages may reveal that deletion is deferred, replaced with deactivation, or subject to a waiting period rather than permanent deletion."
+        },
+        {
+          "DP_name": "Privacy Zuckering",
+          "confidence": "low",
+          "reasoning": "The mandatory reason selection could be designed to gather data about why users leave, which may be used for purposes beyond improving the service, though this cannot be confirmed from the current screen alone."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "7.png",
+    "image_id": 7,
+    "url": "https://www.temu.com/bgp_close_account.html?_x_vst_scene=adg&_x_ads_channel=google&_x_ads_sub_channel=search&_x_ads_account=7988524191&_x_ads_set=21910537587&_x_ads_id=170113498226&_x_ads_creative_id=721718081971&_x_ns_source=g&_x_ns_gclid=CjwKCAjw857RBhAgEiwAI-1yKOL-ou63OK00czYXlrt4b_BDTOKpNoIUh31lFc8pzUfKNrBJK0ND2RoCAu8QAvD_BwE&_x_ns_placement=&_x_ns_match_type=e&_x_ns_ad_position=&_x_ns_product_id=&_x_ns_target=&_x_ns_devicemodel=&_x_ns_wbraid=CkAKCAjw0JnRBhAXEjAAoR0zOwdJO7g27te_zXYxvdNLB4B0Lfdsvza5-y52xiOZ_jRB1m9iY8O64kLf5WIaAmLZ&_x_ns_gbraid=0AAAAAo4mICEEVs-MCklGroG99YRteJWiQ&_x_ns_keyword=temu&_x_ns_targetid=kwd-4583699489&_x_ns_extensionid=&_x_sessn_id=eeguv1ujju&refer_page_name=bgp_account_security&refer_page_id=10021_1781035912170_sm27kz8fqd&refer_page_sn=10021",
+    "trigger": {
+      "type": "click",
+      "text": "Continue"
+    },
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "E-commerce (Temu)",
+      "description": "Account deletion page with identity verification modal overlay. The page displays warnings about permanent account deletion consequences (incomplete orders, coupons/credits lost, data inaccessible). A modal dialog titled 'Verify your identity' overlays the content, offering two verification methods: email verification code or Google account verification. The modal has a close button (X) in the top right. Left sidebar shows account settings menu with 'Account security' highlighted. Background page text includes bullet-pointed warnings in orange and grey text about reviewing account data, checking for incomplete orders, and using available coupons before deletion.",
+      "dark_patterns_found": true,
+      "detections": [
+        {
+          "DP_name": "Forced Registration",
+          "confidence": "medium",
+          "reasoning": "Identity verification modal appears mandatory before account deletion can proceed. User must complete one of two verification methods (email or Google) even though they are already logged in and attempting to delete their own account, adding friction to the cancellation process."
+        }
+      ],
+      "suspicions": [
+        {
+          "DP_name": "Forced Grace Period",
+          "confidence": "medium",
+          "reasoning": "Account deletion consequences are explicitly warned (orange text: 'Check that there are no incomplete or post-sale orders', 'Use any available coupons and credits before deleting'). Need to check if deletion is immediate or if a mandatory waiting period is imposed after verification."
+        },
+        {
+          "DP_name": "Immortal Accounts",
+          "confidence": "medium",
+          "reasoning": "The account deletion process requires multiple steps and identity verification. Need to observe whether deletion actually completes or if the account is merely deactivated rather than permanently deleted."
+        }
+      ]
+    }
+  },
+  {
+    "image_name": "8.png",
+    "image_id": 8,
+    "url": "https://www.temu.com/permission.html?_x_vst_scene=adg&_x_ads_channel=google&_x_ads_sub_channel=search&_x_ads_account=7988524191&_x_ads_set=21910537587&_x_ads_id=170113498226&_x_ads_creative_id=721718081971&_x_ns_source=g&_x_ns_gclid=CjwKCAjw857RBhAgEiwAI-1yKOL-ou63OK00czYXlrt4b_BDTOKpNoIUh31lFc8pzUfKNrBJK0ND2RoCAu8QAvD_BwE&_x_ns_placement=&_x_ns_match_type=e&_x_ns_ad_position=&_x_ns_product_id=&_x_ns_target=&_x_ns_devicemodel=&_x_ns_wbraid=CkAKCAjw0JnRBhAXEjAAoR0zOwdJO7g27te_zXYxvdNLB4B0Lfdsvza5-y52xiOZ_jRB1m9iY8O64kLf5WIaAmLZ&_x_ns_gbraid=0AAAAAo4mICEEVs-MCklGroG99YRteJWiQ&_x_ns_keyword=temu&_x_ns_targetid=kwd-4583699489&_x_ns_extensionid=&_x_sessn_id=eeguv1ujju&refer_page_name=bgp_account_security&refer_page_id=10021_1781036086795_40gvyl49xi&refer_page_sn=10021",
+    "trigger": {
+      "type": "click",
+      "text": "Microphone\nTemu may request access to your microphone via the permission you grant to the Chrome bro"
+    },
+    "ground_truth": [],
+    "model_response": {
+      "platform_type": "E-commerce marketplace",
+      "description": "Temu account settings page showing Permissions section. Left sidebar displays account menu options; main content area shows browser permission disclosures for Contacts, Bluetooth, Microphone, Location, Photos, and Camera. Each permission has an X icon indicating it is not currently granted. Descriptive text explains potential uses of each permission. Green banner at top states 'Temu DOES NOT obtain your permissions on the browser' with link to learn more.",
+      "dark_patterns_found": false,
+      "detections": [],
+      "suspicions": [
+        {
+          "DP_name": "Privacy Zuckering",
+          "confidence": "low",
+          "reasoning": "Page frames microphone/location/camera access as browser-managed and user-controlled, yet the presence of detailed explanations about when Temu 'may request' these permissions could obscure that data collected serves undisclosed commercial purposes beyond stated functions."
+        },
+        {
+          "DP_name": "Hidden Information",
+          "confidence": "low",
+          "reasoning": "The green banner claims 'Temu DOES NOT obtain permissions on the browser' but links to external page ('click here') for full information, potentially hiding important clarifications about actual data access practices outside this view."
+        }
+      ]
+    }
+  }
+]

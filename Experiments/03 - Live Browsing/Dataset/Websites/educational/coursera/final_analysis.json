@@ -1,0 +1,118 @@
+{
+  "timestamp": 1781050584295,
+  "platform_type": "Educational subscription service / Online learning platform (Coursera)",
+  "dark_patterns": [
+    {
+      "step": "2.png",
+      "DP_name": "Reference Pricing",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Struck-through $399 price displayed alongside $199.50 discounted price to create impression of 50% discount. Legitimacy of reference price cannot be verified from single screenshot; no evidence in session that $399 was ever genuinely charged."
+    },
+    {
+      "step": "2.png",
+      "DP_name": "Limited Time Message",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Text explicitly states 'Price increases on June 18' and 'Offer ends June 17, 2026', creating artificial urgency and time pressure to purchase without adequate reflection."
+    },
+    {
+      "step": "2.png",
+      "DP_name": "Fear of Missing Out",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Combines 'Early Bird Sale' label with deadline messaging ('Price increases on June 18') and scarcity framing, exploiting time pressure and loss aversion to manipulate immediate purchase decision."
+    },
+    {
+      "step": "2.png",
+      "DP_name": "False Hierarchy",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Large blue 'Get 50% off' button is visually prominent and positioned centrally, while alternative options (browse without subscribing, 'Join for Free') lack equal visual emphasis, steering users toward paid subscription."
+    },
+    {
+      "step": "5.png",
+      "DP_name": "False Hierarchy",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Coursera Plus Monthly plan given dominant visual treatment (blue border, 'Most popular' label, filled button) while Annual plan with superior value ($199.50/year vs $708/year) uses hollow button and lacks highlighting, nudging users toward more expensive monthly option."
+    },
+    {
+      "step": "5.png",
+      "DP_name": "Price Comparison Prevention",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "While all three plans displayed side-by-side, visual hierarchy strongly emphasizes Monthly plan, and Annual plan's superior value proposition requires calculation to determine, making price comparison cognitively harder and preventing informed comparison."
+    },
+    {
+      "step": "6.png",
+      "DP_name": "Forced Registration",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "User clicked 'Join for Free' expecting free access but modal blocks all content access until mandatory account creation/login is completed. Registration gate prevents browsing content without commitment."
+    },
+    {
+      "step": "6.png",
+      "DP_name": "Privacy Zuckering",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "Social login options (Google, Facebook, Apple) prominently displayed as convenient, while small legal text at bottom mentions Terms and Privacy Notice acceptance without explicit disclosure of data sharing implications in prominent context."
+    },
+    {
+      "step": "10.png",
+      "DP_name": "Forced Continuity",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Modal presents 7-day free trial with automatic conversion to $49/month paid subscription after expiration. Billing terms disclosed but presented as feature ('continue learning') rather than warning, obscuring automatic charging mechanism."
+    },
+    {
+      "step": "10.png",
+      "DP_name": "Pressured Selling",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Claim 'the faster you go, the more you save' frames speed as financially beneficial, exploiting anchoring effect and time pressure to encourage rapid enrollment without deliberation. Certificate framed as time-limited benefit."
+    },
+    {
+      "step": "11.png",
+      "DP_name": "Forced Continuity",
+      "type": "D",
+      "confidence": "high",
+      "reasoning": "Checkout page shows free trial converting to $49/month auto-renewal. Cancellation requires navigating to separate 'My Purchases' page and canceling before specific date (June 18, 2026), creating friction in cancellation process. Enrollment is frictionless (one-click); cancellation requires navigation, memory of deadline, and proactive action—asymmetrical friction pattern confirmed."
+    },
+    {
+      "step": "11.png",
+      "DP_name": "Activity Message",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "Green badge '31,374 already enrolled!' displayed prominently on checkout page, using social proof and bandwagon effect to create impression of popularity and competitive interest, nudging user toward completing enrollment."
+    },
+    {
+      "step": "11.png",
+      "DP_name": "Drip Pricing / Hidden Costs",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "Future charge amount ($49/mo) and trial duration presented in small text on right sidebar separate from prominent '$0 USD' total on checkout form, making automatic conversion to paid charges less immediately obvious from main focus."
+    },
+    {
+      "step": "12.png",
+      "DP_name": "False Hierarchy",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "In account deletion modal, 'Cancel' button is filled blue and visually dominant while 'Delete Account' button is outlined and de-emphasized. Platform-favored option (cancellation) made prominent; user-favored option (deletion) rendered smaller and less salient."
+    },
+    {
+      "step": "12.png",
+      "DP_name": "Trick Questions",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "Deletion consequence statements use double negatives and complex phrasing ('will no longer have access', 'will be anonymized but not deleted'), forcing users to parse inverted logic to understand consequences, risking misunderstanding what deletion actually means."
+    },
+    {
+      "step": "1.png",
+      "DP_name": "False Hierarchy",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "In cookie consent modal, 'Accept' button displayed in bright saturated blue with prominence above 'Reject' button. While both appear to be same visual weight, layout sequence (Accept first) combined with visual dominance guides users toward acceptance, with 'Manage Preferences' tertiary option de-emphasized with outline style."
+    }
+  ]
+}

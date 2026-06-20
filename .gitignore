@@ -141,3 +141,43 @@ dist
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
 .vite/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# VS Code
+.vscode
+.vscode/*
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+
+# JetBrains
+.idea/
+
+# Chrome extension build
+*.crx
+*.pem
+dist/
+build/
+
+# Private Info
+key.json
+!key.example.json

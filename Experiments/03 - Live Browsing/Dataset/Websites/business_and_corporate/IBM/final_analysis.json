@@ -1,0 +1,48 @@
+{
+  "timestamp": 1781044215725,
+  "platform_type": "Corporate B2B Website (IBM)",
+  "dark_patterns": [
+    {
+      "step": "1.png",
+      "DP_name": "False Hierarchy",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Cookie consent banner presents 'Accept all' button with prominent blue styling and placement priority over 'Required only' option, nudging users toward accepting non-essential cookies despite both options having similar visual weight."
+    },
+    {
+      "step": "1.png",
+      "DP_name": "Bad Defaults / Preselection",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "'Accept all' is positioned as primary call-to-action in cookie banner before 'Required only' option, creating default bias toward accepting non-essential cookies without explicit preselection checkbox."
+    },
+    {
+      "step": "2.png",
+      "DP_name": "Nagging",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "Live chat widget appears unsolicited on landing page with greeting message 'Hello! How can we help you?' interrupting user's content consumption, though close button is available."
+    },
+    {
+      "step": "4.png",
+      "DP_name": "False Hierarchy",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Two identical blue 'Subscribe' buttons placed prominently at top-right and bottom-left of page give subscription CTAs visual and positional dominance over content navigation, creating hierarchy that prioritizes subscription over user's stated goal of exploring partner information."
+    },
+    {
+      "step": "4.png",
+      "DP_name": "Visual Prominence",
+      "type": "S",
+      "confidence": "high",
+      "reasoning": "Large blue 'Subscribe' button (approximately 150px) in top-right navigation bar dominates visual hierarchy and competes with content navigation elements, drawing attention away from user's goal of accessing partnership content."
+    },
+    {
+      "step": "4.png",
+      "DP_name": "Pressured Selling",
+      "type": "S",
+      "confidence": "medium",
+      "reasoning": "Multiple subscription CTAs positioned at top and bottom of page create cumulative pressure to subscribe before accessing partnership content. Platform prioritizes subscription acquisition over content accessibility despite no demonstrated necessity for subscription to view partners section."
+    }
+  ]
+}
